@@ -1,0 +1,38 @@
+[TX status]
+[TX status]
+COURSE6 DONE ENTRY TEST OK step=2/13 lane=6 complete=0 phase=ROW along=196/2600 cross=0 v=0 yaw_cdeg=56 F/B/L/R=528/2103/2914/405 entry=CH0v4
+[TX entrytest]
+R=529/2140/2883/407 entry=CH0v4
+COURSE6 RUN ENTRY BRAKE step=1/13 lane=6 complete=0 phase=ENTRY along=42/4200 cross=0 v=343 yaw_cdeg=2 F/B/L/R=527/2155/2729/361 entry=CH0v4
+[TX status]
+[TX status]
+COURSE6 RUN ENTRY BRAKE step=1/13 lane=6 complete=0 phase=ENTRY along=1079/4200 cross=0 v=486 yaw_cdeg=5 F/B/L/R=583/794/72/548 entry=CH0v4
+COURSE6 RUN ENTRY BRAKE step=1/13 lane=6 complete=0 phase=ENTRY along=1681/4200 cross=0 v=434 yaw_cdeg=40 F/B/L/R=561/-1/61/-1 entry=CH0v4
+[TX status]
+[TX status]
+COURSE6 RUN ENTRY BRAKE step=1/13 lane=6 complete=0 phase=ENTRY along=2492/4200 cross=0 v=465 yaw_cdeg=11 F/B/L/R=543/711/46/998 entry=CH0v4
+COURSE6 RUN TRAVEL step=1/13 lane=6 complete=0 phase=ENTRY along=3258/4200 cross=0 v=550 yaw_cdeg=0 F/B/L/R=697/747/47/626 entry=CH0v4
+[TX status]
+COURSE6 RUN ENTRY BRAKE step=1/13 lane=6 complete=0 phase=ENTRY along=3568/4200 cross=0 v=314 yaw_cdeg=-35 F/B/L/R=475/-1/49/128 entry=CH0v4
+COURSE6 RUN ENTRY COAST step=1/13 lane=6 complete=0 phase=ENTRY along=3867/4200 cross=0 v=0 yaw_cdeg=-17 F/B/L/R=181/788/46/630 entry=CH0v4
+[TX status]
+COURSE6 RUN ENTRY SET GAP step=1/13 lane=6 complete=0 phase=ENTRY along=3880/4200 cross=0 v=56 yaw_cdeg=-25 F/B/L/R=172/-1/52/665 entry=CH0v4
+COURSE6 RUN ENTRY SET GAP step=1/13 lane=6 complete=0 phase=ENTRY along=3905/4200 cross=0 v=33 yaw_cdeg=-11 F/B/L/R=145/654/46/580 entry=CH0v4
+COURSE6 RUN ENTRY SET GAP step=1/13 lane=6 complete=0 phase=ENTRY along=3919/4200 cross=0 v=20 yaw_cdeg=-2 F/B/L/R=129/608/47/643 entry=CH0v4
+COURSE6 RUN ENTRY AT WALL step=1/13 lane=6 complete=0 phase=ENTRY along=3928/4200 cross=0 v=0 yaw_cdeg=-4 F/B/L/R=119/642/44/636 entry=CH0v4
+COURSE6 RUN ENTRY STOP TO RIGHT step=2/13 lane=6 complete=0 phase=ROW along=0/2600 cross=0 v=0 yaw_cdeg=-3 F/B/L/R=118/637/44/689 entry=CH0v4
+COURSE6 RUN TEST RIGHT BRAKE step=2/13 lane=6 complete=0 phase=ROW along=22/2600 cross=1 v=280 yaw_cdeg=12 F/B/L/R=122/725/51/655 entry=CH0v4
+[TX status]
+COURSE6 RUN TEST RIGHT BRAKE step=2/13 lane=6 complete=0 phase=ROW along=86/2600 cross=2 v=237 yaw_cdeg=2 F/B/L/R=150/724/80/640 entry=CH0v4
+[TX status]
+COURSE6 STOPPED CAN step=2/13 lane=6 complete=0 phase=ROW along=186/2600 cross=-2 v=0 yaw_cdeg=287 F/B/L/R=154/670/137/692 entry=CH0v4
+[TX status]
+COURSE6 STOPPED CAN step=2/13 lane=6 complete=0 phase=ROW along=186/2600 cross=-2 v=0 yaw_cdeg=287 F/B/L/R=152/707/139/707 entry=CH0v4
+[TX trace]
+COURSE6 END step=1 lane=6 ENTRY mm=3928 ray=118 peak_fwd_mm_s=592 at_right_mm_s=0
+[TX status]
+COURSE6 STOPPED CAN step=2/13 lane=6 complete=0 phase=ROW along=186/2600 cross=-2 v=0 yaw_cdeg=287 F/B/L/R=153/702/138/678 entry=CH0v4
+[TX trace]
+COURSE6 END step=1 lane=6 ENTRY mm=3928 ray=118 peak_fwd_mm_s=592 at_right_mm_s=0
+[TX status]
+COURSE6 STOPPED CAN step=2/13 lane=6 complete=0 phase=ROW along=186/2600 cross=-2 v=0 yaw_cdeg=287 F/B/L/R=154/-1/140/655 entry=CH0v4

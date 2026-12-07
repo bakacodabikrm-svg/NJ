@@ -1,0 +1,88 @@
+
+[TX +0.000 status]
+
+[TX +0.856 status]
+ARC110 READY K0 phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=518/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=0 rev=H
+
+[TX +0.872 arctest]
+ARC110 RUN TRAVEL phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=518/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=0 rev=H
+ARC110 RUN WAIT WHEELS phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=518/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=1 rev=H
+ARC110 RUN ENTRY CRUISE phase=0 mm=37 cmdF=383 cmdR=0 peakF=179 peakR=0 exitF=-1 yaw_cdeg=5 F/B/L/R=531/-1/-1/-1 encF/R=179/0 exitR=0 center=0 t=501 rev=H
+
+[TX +1.481 status]
+ARC110 RUN ENTRY CRUISE phase=0 mm=54 cmdF=464 cmdR=0 peakF=218 peakR=0 exitF=-1 yaw_cdeg=-2 F/B/L/R=523/-1/-1/-1 encF/R=218/-1 exitR=0 center=0 t=599 rev=H
+ARC110 RUN ENTRY CRUISE phase=0 mm=186 cmdF=833 cmdR=0 peakF=410 peakR=7 exitF=-1 yaw_cdeg=-29 F/B/L/R=504/-1/-1/-1 encF/R=410/0 exitR=0 center=0 t=1001 rev=H
+A
+[TX +2.407 status]
+RC110 RUN ENTRY CRUISE phase=0 mm=475 cmdF=1100 cmdR=0 peakF=677 peakR=15 exitF=-1 yaw_cdeg=-52 F/B/L/R=500/-1/-1/-1 encF/R=677/-6 exitR=0 center=0 t=1501 rev=H
+ARC110 RUN ENTRY CRUISE phase=0 mm=475 cmdF=1100 cmdR=0 peakF=677 peakR=15 exitF=-1 yaw_cdeg=-55 F/B/L/R=500/-1/-1/-1 encF/R=677/-6 exitR=0 center=0 t=1526 rev=H
+
+[TX +3.368 status]
+ARC110 RUN ENTRY CRUISE phase=0 mm=1353 cmdF=1100 cmdR=0 peakF=1115 peakR=15 exitF=-1 yaw_cdeg=-86 F/B/L/R=526/-1/-1/-1 encF/R=1096/-15 exitR=0 center=0 t=2489 rev=H
+ARC110 RUN ENTRY CRUISE phase=0 mm=1399 cmdF=1100 cmdR=0 peakF=1135 peakR=15 exitF=-1 yaw_cdeg=-69 F/B/L/R=526/-1/-1/-1 encF/R=1135/7 exitR=0 center=0 t=2501 rev=H
+ARC110 RUN ENTRY CRUISE phase=0 mm=1925 cmdF=1100 cmdR=0 peakF=1135 peakR=30 exitF=-1 yaw_cdeg=53 F/B/L/R=546/-1/-1/-1 encF/R=1086/5 exitR=0 center=0 t=3001 rev=H
+
+[TX +4.292 status]
+ARC110 RUN ENTRY APPROACH phase=0 mm=2497 cmdF=1058 cmdR=0 peakF=1135 peakR=30 exitF=-1 yaw_cdeg=50 F/B/L/R=552/-1/-1/-1 encF/R=1109/-4 exitR=0 center=0 t=3501 rev=H
+ARC110 RUN ENTRY APPROACH phase=0 mm=2967 cmdF=763 cmdR=0 peakF=1135 peakR=30 exitF=-1 yaw_cdeg=62 F/B/L/R=665/-1/-1/-1 encF/R=885/-4 exitR=0 center=0 t=4001 rev=H
+
+[TX +5.217 status]
+ARC110 RUN ENTRY APPROACH phase=0 mm=3242 cmdF=569 cmdR=0 peakF=1135 peakR=30 exitF=-1 yaw_cdeg=17 F/B/L/R=692/-1/-1/-1 encF/R=689/-3 exitR=0 center=0 t=4345 rev=H
+ARC110 RUN ENTRY APPROACH phase=0 mm=3345 cmdF=480 cmdR=0 peakF=1135 peakR=30 exitF=-1 yaw_cdeg=74 F/B/L/R=638/-1/-1/-1 encF/R=610/-5 exitR=0 center=0 t=4501 rev=H
+ARC110 RUN ENTRY APPROACH phase=0 mm=3566 cmdF=280 cmdR=0 peakF=1135 peakR=94 exitF=-1 yaw_cdeg=36 F/B/L/R=439/-1/-1/-1 encF/R=102/93 exitR=0 center=0 t=5001 rev=H
+
+[TX +6.136 status]
+ARC110 RUN ENTRY APPROACH phase=0 mm=3700 cmdF=163 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=24 F/B/L/R=275/-1/-1/-1 encF/R=211/-5 exitR=0 center=0 t=6001 rev=H
+
+[TX +7.051 status]
+ARC110 RUN ENTRY APPROACH phase=0 mm=3731 cmdF=123 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-8 F/B/L/R=242/-1/-1/-1 encF/R=144/-3 exitR=0 center=0 t=6174 rev=H
+ARC110 RUN ENTRY APPROACH phase=0 mm=3763 cmdF=71 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-61 F/B/L/R=207/-1/-1/-1 encF/R=72/0 exitR=0 center=0 t=6501 rev=H
+ARC110 RUN ENTRY APPROACH phase=0 mm=3787 cmdF=24 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-61 F/B/L/R=172/-1/-1/-1 encF/R=24/-1 exitR=0 center=0 t=7001 rev=H
+
+[TX +7.976 status]
+ARC110 RUN ENTRY APPROACH phase=0 mm=3790 cmdF=19 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-60 F/B/L/R=168/-1/-1/-1 encF/R=21/-2 exitR=0 center=0 t=7097 rev=H
+ARC110 RUN ENTRY APPROACH phase=0 mm=3795 cmdF=7 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-59 F/B/L/R=165/-1/-1/-1 encF/R=11/0 exitR=0 center=0 t=7501 rev=H
+A
+[TX +8.904 status]
+RC110 RUN ENTRY APPROACH phase=0 mm=3797 cmdF=3 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-60 F/B/L/R=161/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=8001 rev=H
+ARC110 RUN ENTRY APPROACH phase=0 mm=3797 cmdF=3 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-60 F/B/L/R=161/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=8024 rev=H
+ARC110 RUN ENTRY APPROACH phase=0 mm=3798 cmdF=3 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-60 F/B/L/R=163/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=8501 rev=H
+
+[TX +9.861 status]
+ARC110 RUN WAIT CORNER FIX phase=0 mm=3798 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-61 F/B/L/R=160/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=8980 rev=H
+ARC110 RUN WAIT CORNER FIX phase=0 mm=3798 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-62 F/B/L/R=159/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=9501 rev=H
+
+[TX +10.787 status]
+ARC110 RUN WAIT CORNER FIX phase=0 mm=3798 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-62 F/B/L/R=161/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=9906 rev=H
+ARC110 RUN WAIT CORNER FIX phase=0 mm=3798 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-62 F/B/L/R=160/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=10001 rev=H
+ARC110 RUN ENTRY APPROACH phase=0 mm=3798 cmdF=1 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-62 F/B/L/R=161/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=10501 rev=H
+
+[TX +11.719 status]
+ARC110 RUN WAIT CORNER FIX phase=0 mm=3798 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-61 F/B/L/R=40/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=10842 rev=H
+ARC110 RUN FRONT OBSTACLE phase=0 mm=3798 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-59 F/B/L/R=11/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=11001 rev=H
+ARC110 RUN FRONT OBSTACLE phase=0 mm=3798 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=261 F/B/L/R=12/-1/-1/-1 encF/R=17/-15 exitR=0 center=0 t=11501 rev=H
+
+[TX +12.638 status]
+ARC110 RUN FRONT OBSTACLE phase=0 mm=3798 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-8 F/B/L/R=8/-1/-1/-1 encF/R=-1/0 exitR=0 center=0 t=12001 rev=H
+ARC110 RUN FRONT OBSTACLE phase=0 mm=3798 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-54 F/B/L/R=29/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=12501 rev=H
+
+[TX +13.567 status]
+ARC110 RUN FRONT OBSTACLE phase=0 mm=3800 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-13 F/B/L/R=37/-1/-1/-1 encF/R=3/-1 exitR=0 center=0 t=12692 rev=H
+ARC110 RUN FRONT OBSTACLE phase=0 mm=3798 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=24 F/B/L/R=6/-1/-1/-1 encF/R=-7/0 exitR=0 center=0 t=13501 rev=H
+
+[TX +14.483 status]
+ARC110 RUN FRONT OBSTACLE phase=0 mm=3798 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-39 F/B/L/R=2/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=14001 rev=H
+A
+[TX +15.399 status]
+RC110 RUN FRONT OBSTACLE phase=0 mm=3798 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-52 F/B/L/R=1/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=14501 rev=H
+ARC110 RUN FRONT OBSTACLE phase=0 mm=3798 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-52 F/B/L/R=1/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=14519 rev=H
+ARC110 RUN FRONT OBSTACLE phase=0 mm=3798 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=161 F/B/L/R=1/-1/-1/-1 encF/R=-2/3 exitR=0 center=0 t=15001 rev=H
+
+[TX +16.370 status]
+ARC110 RUN FRONT OBSTACLE phase=0 mm=3798 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-22 F/B/L/R=1/-1/-1/-1 encF/R=0/-1 exitR=0 center=0 t=15491 rev=H
+ARC110 RUN FRONT OBSTACLE phase=0 mm=3798 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=-25 F/B/L/R=1/-1/-1/-1 encF/R=2/0 exitR=0 center=0 t=15501 rev=H
+
+[TX +17.333 status]
+
+[TX +18.273 status]
+ARC110 STOPPED HEADING phase=0 mm=3799 cmdF=0 cmdR=0 peakF=1135 peakR=254 exitF=-1 yaw_cdeg=903 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=17397 rev=H

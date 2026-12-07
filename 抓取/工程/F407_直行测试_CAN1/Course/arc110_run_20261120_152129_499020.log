@@ -1,0 +1,35 @@
+
+[TX +0.000 status]
+
+[TX +0.845 status]
+ARC110 READY K0 phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=524/-1/2929/-1 encF/R=0/0 exitR=0 rev=D
+
+[TX +1.658 status]
+ARC110 READY K0 phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=529/-1/2802/-1 encF/R=0/0 exitR=0 rev=D
+
+[TX +2.526 status]
+ARC110 READY K0 phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=532/-1/2781/-1 encF/R=0/0 exitR=0 rev=D
+
+[TX +3.393 status]
+ARC110 READY K0 phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=523/-1/2758/-1 encF/R=0/0 exitR=0 rev=D
+
+[TX +4.263 status]
+ARC110 READY K0 phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=528/-1/2778/-1 encF/R=0/0 exitR=0 rev=D
+
+[TX +5.093 status]
+ARC110 READY K0 phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=531/-1/-1/-1 encF/R=0/0 exitR=0 rev=D
+
+[TX +5.898 status]
+ARC110 READY K0 phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=525/-1/2756/-1 encF/R=0/0 exitR=0 rev=D
+
+[TX +6.769 status]
+ARC110 READY K0 phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=523/-1/2762/-1 encF/R=0/0 exitR=0 rev=D
+
+[TX +7.576 status]
+ARC110 READY K0 phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=524/-1/2756/-1 encF/R=0/0 exitR=0 rev=D
+
+[TX +8.444 status]
+ARC110 READY K0 phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=528/-1/2783/-1 encF/R=0/0 exitR=0 rev=D
+
+[TX +9.252 status]
+ARC110 READY K0 phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=530/-1/-1/-1 encF/R=0/0 exitR=0 rev=D

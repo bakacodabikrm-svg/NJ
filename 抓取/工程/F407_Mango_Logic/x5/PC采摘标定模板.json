@@ -1,0 +1,13 @@
+{
+  "serial": "AY4J53100HG",
+  "extend_id": 3,
+  "sdk_dir": null,
+  "winrt_dir": null,
+  "mounts_file": null,
+  "body_from_camera": null,
+  "outward_body_y_sign": null,
+  "arm_plane_x_mm": null,
+  "retracted_jaw_y_mm": null,
+  "fruit_mark_z_mm": null,
+  "capture_center_tolerance_mm": null
+}

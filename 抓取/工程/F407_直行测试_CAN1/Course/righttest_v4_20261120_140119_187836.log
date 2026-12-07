@@ -1,0 +1,13 @@
+[TX status]
+COURSE6 READY K0 step=0/13 lane=0 complete=0 phase=BAY along=0/0 cross=0 v=0 yaw_cdeg=0 F/B/L/R=95/652/94/616 entry=CH0v4
+[TX righttest]
+[TX status]
+COURSE6 STOPPING ENTRY TEST OK step=2/13 lane=6 complete=0 phase=ROW along=196/2600 cross=0 v=0 yaw_cdeg=56 F/B/L/R=110/643/223/-1 entry=CH0v4
+COURSE6 DONE ENTRY TEST OK step=2/13 lane=6 complete=0 phase=ROW along=196/2600 cross=0 v=0 yaw_cdeg=56 F/B/L/R=110/611/227/711 entry=CH0v4
+[TX status]
+COURSE6 DONE ENTRY TEST OK step=2/13 lane=6 complete=0 phase=ROW along=196/2600 cross=0 v=0 yaw_cdeg=56 F/B/L/R=112/569/228/697 entry=CH0v4
+[TX trace]
+[TX status]
+COURSE6 DONE ENTRY TEST OK step=2/13 lane=6 complete=0 phase=ROW along=196/2600 cross=0 v=0 yaw_cdeg=56 F/B/L/R=112/562/226/778 entry=CH0v4
+[TX trace]
+[TX status]

@@ -1,0 +1,94 @@
+{
+  "fruit_mark": 2,
+  "camera_serial": "AY4J53100HG",
+  "last_grasp": {
+    "recorded_at": "2026-11-27T17:02:14.862+08:00",
+    "source_log": "C:\\Users\\zhoushuo\\AppData\\Local\\MangoRobot\\上层调试\\ID3_一键采摘_20261127_170148_528829.jsonl",
+    "lift_id": 1,
+    "lift_top_zero_deg": 0.0,
+    "lift_feedback_deg": 11000.1,
+    "slide_id": 3,
+    "slide_inner_zero_deg": 0.0,
+    "slide_feedback_deg": 11846.5,
+    "slide_stroke_mm": 194.2,
+    "jaw_id": 5,
+    "jaw_feedback_deg": 21.0,
+    "jaw_contact_current_ma": 1498,
+    "fruit_center_camera_mm": null,
+    "chassis_alignment_delta_mm": null,
+    "note": "低位果夹取时的驱动回读，记录到夹爪接触及整轮完成。此轮没有保存同步视觉果心或底盘位移。"
+  },
+  "manual_full_stroke_check": {
+    "recorded_at": "2026-11-27T17:17:02.099+08:00",
+    "lift_id": 1,
+    "lift_feedback_deg": 10999.9,
+    "slide_id": 3,
+    "slide_target_deg": 12200.0,
+    "slide_feedback_deg": 12200.6,
+    "slide_target_mm": 200.0,
+    "jaw_id": 5,
+    "jaw_feedback_deg_under_load": 17.9,
+    "jaw_current_ma_under_load": 1500,
+    "source_logs": [
+      "ID1_fruit-height_20261127_171625_893238.jsonl",
+      "ID3_out_20261127_171653_356235.jsonl",
+      "ID5_close_20261127_171700_639204.jsonl"
+    ],
+    "note": "随后手动走到低果高度和满行程再合爪的读数。此轮未保存夹住果实的同步画面，和前一次夹取参考分开。"
+  },
+  "current_view": {
+    "captured_at": "2026-11-27T17:06:46.427+08:00",
+    "rgb_size_px": [
+      640,
+      360
+    ],
+    "rgb_file": "现场彩色.png",
+    "native_depth_file": "现场原始深度.png",
+    "coordinate_frame": "camera_right_down_forward_mm",
+    "rgb_box_xyxy_px": [
+      379,
+      256,
+      428,
+      317
+    ],
+    "yolo_model": "green_mango_lower_20261127.onnx",
+    "yolo_score": 0.9353,
+    "yolo_boxes_in_evaluated_frames": 21,
+    "evaluated_frames": 21,
+    "pair_status_counts": {
+      "unsynchronized": 6,
+      "observed": 15
+    },
+    "pair_delta_ms": 5.45,
+    "surface_optical_z_mm": 316.0,
+    "surface_camera_mm": [
+      72.1,
+      92.0,
+      316.0
+    ],
+    "approximate_fruit_center_camera_mm": [
+      76.2,
+      97.3,
+      334.1
+    ],
+    "fruit_center_from_surface": true,
+    "estimated_fruit_height_mm": 358.7,
+    "estimated_stroke_mm": 212.5,
+    "capped_stroke_mm": 200,
+    "capped_slide_cw_deg": 12200,
+    "note": "这是之后新视角的视觉复测。果心由可见果面估算，此摆位没有下发电机动作。"
+  },
+  "latest_integrated_low_trial": {
+    "recorded_at": "2026-11-27T17:20:45.478+08:00",
+    "source_log": "ID3_一键采摘_20261127_172021_290976.jsonl",
+    "lift_feedback_deg": 11000.2,
+    "slide_feedback_deg": 12200.5,
+    "slide_stroke_target_mm": 200.0,
+    "estimated_uncapped_stroke_mm": 207.6,
+    "jaw_feedback_deg": 23.2,
+    "jaw_contact_current_ma": 1266,
+    "fruit_surface_optical_z_mm": 312.0,
+    "approximate_fruit_center_camera_mm": [109.3, 96.0, 329.5],
+    "note": "本轮完成合爪、下拉、收臂和松爪。果心坐标来自夹取前的双目复核，按相机右、下、前排列。实物脱果和落筐未独立核实。"
+  }
+}

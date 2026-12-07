@@ -1,0 +1,14 @@
+{
+  "serial": "AY4J53100HG",
+  "description": "2026-12-01 3D plane SVD fit (tabletop err 0.78mm, floor err 1.76mm) + measured lateral slip ~0.68",
+  "pitch_deg": 40.2,
+  "camera_height_mm": 586.1,
+  "levels_mm": [462.0, 369.0],
+  "speed_range": [0.55, 0.95],
+  "view_rate_range": [0.55, 1.35],
+  "outward_offsets_mm": null,
+  "provisional_outward_offsets_mm": {
+    "1": 39.3,
+    "2": 14.9
+  }
+}

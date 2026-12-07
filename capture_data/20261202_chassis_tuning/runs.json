@@ -1,0 +1,1288 @@
+{
+  "546062013": {
+    "run_id": 546062013,
+    "phase": "done",
+    "s": 2298,
+    "at": 1796193962.082501,
+    "frames": 239,
+    "detections": 41,
+    "targets": [
+      {
+        "id": 1,
+        "status": "skipped",
+        "reason": "new_frames_not_in_grasp_window",
+        "mark": 1,
+        "camera_x": 123.6,
+        "surface": 281.0,
+        "stroke": 225.0,
+        "stop": null,
+        "score": 0.1654,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          123.6,
+          -80.1,
+          298.6
+        ],
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 73.0,
+        "last_at": 9870.83106,
+        "lift_deg": null,
+        "required_stroke_mm": 225.0,
+        "excess_mm": 25.0,
+        "largest_overtravel_mm": 25.0
+      },
+      {
+        "id": 2,
+        "status": "pending",
+        "reason": "awaiting_observed_motion",
+        "mark": 1,
+        "camera_x": 160.5,
+        "surface": 276.0,
+        "stroke": 220.0,
+        "stop": null,
+        "score": 0.2205,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          160.5,
+          -74.9,
+          293.6
+        ],
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 125.33946048001526,
+        "last_at": 9877.626337,
+        "lift_deg": null,
+        "required_stroke_mm": 220.0,
+        "excess_mm": 20.0,
+        "largest_overtravel_mm": 23.0
+      },
+      {
+        "id": 3,
+        "status": "pending",
+        "reason": "depth_pending",
+        "mark": null,
+        "camera_x": null,
+        "surface": null,
+        "stroke": null,
+        "stop": null,
+        "score": 0.1654,
+        "serial": "AY4J53100HG",
+        "depth_source": null,
+        "camera_point_mm": null,
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 1428.7323524797625,
+        "last_at": 9882.541879,
+        "lift_deg": null,
+        "required_stroke_mm": null,
+        "excess_mm": null,
+        "largest_overtravel_mm": 0.0
+      },
+      {
+        "id": 4,
+        "status": "pending",
+        "reason": "awaiting_observed_motion",
+        "mark": 1,
+        "camera_x": 136.2693516438961,
+        "surface": 219.0,
+        "stroke": 158.6,
+        "stop": null,
+        "score": 0.1654,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          136.2693516438961,
+          -39.21737201716007,
+          241.25293459994538
+        ],
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 1555.1334059200367,
+        "last_at": 9882.909843000001,
+        "lift_deg": null,
+        "required_stroke_mm": 158.6,
+        "excess_mm": 0.0,
+        "largest_overtravel_mm": 0.0
+      },
+      {
+        "id": 5,
+        "status": "pending",
+        "reason": "depth_pending",
+        "mark": null,
+        "camera_x": null,
+        "surface": null,
+        "stroke": null,
+        "stop": null,
+        "score": 0.1654,
+        "serial": "AY4J53100HG",
+        "depth_source": null,
+        "camera_point_mm": null,
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 1625.906590000115,
+        "last_at": 9883.213806,
+        "lift_deg": null,
+        "required_stroke_mm": null,
+        "excess_mm": null,
+        "largest_overtravel_mm": 0.0
+      }
+    ],
+    "attempts": [
+      {
+        "token": 1,
+        "wire_token": 1,
+        "id": 1,
+        "mark": 1,
+        "action": "plan",
+        "stop": 87,
+        "source_mm": 57,
+        "plan_depth_source": "measured",
+        "plan_observation": {
+          "captured_monotonic_s": 9870.627067,
+          "station_mm": 57.348151679997684,
+          "camera_point_mm": [
+            125.3,
+            -76.5,
+            291.1
+          ],
+          "surface_mm": 274.0,
+          "height_mm": 525.7,
+          "lift_deg": null,
+          "depth_source": "measured",
+          "track_id": null
+        },
+        "result": "pending",
+        "result_reason": "awaiting_new_station_after_rejection"
+      },
+      {
+        "token": 2,
+        "wire_token": 2,
+        "id": 1,
+        "mark": 1,
+        "action": "skip",
+        "stop": 106,
+        "source_mm": 73,
+        "plan_depth_source": "measured",
+        "plan_observation": {
+          "captured_monotonic_s": 9870.83106,
+          "station_mm": 73.0,
+          "camera_point_mm": [
+            123.6,
+            -80.1,
+            298.6
+          ],
+          "surface_mm": 281.0,
+          "height_mm": 524.3,
+          "lift_deg": null,
+          "depth_source": "measured",
+          "track_id": null
+        },
+        "stroke": 200.0,
+        "required_stroke_mm": 214.0,
+        "excess_mm": 14.0,
+        "pick_depth_source": "measured",
+        "pick_observation": {
+          "captured_monotonic_s": 9871.031056,
+          "station_mm": 79.0,
+          "camera_point_mm": [
+            153.8,
+            -71.3,
+            287.7
+          ],
+          "surface_mm": 270.0,
+          "depth_source": "measured",
+          "height_mm": 523.4,
+          "track_id": null
+        },
+        "reason": "new_frames_not_in_grasp_window",
+        "result": "skipped",
+        "result_reason": "new_frames_not_in_grasp_window"
+      }
+    ],
+    "pending": null,
+    "counts": {
+      "skipped": 1,
+      "pending": 4
+    },
+    "reasons": {
+      "measured": 39,
+      "insufficient_support": 1,
+      "partial_box": 1
+    },
+    "duration": 20.325849000000744,
+    "frame_gap": 0.64,
+    "mean_speed": 167.4
+  },
+  "696679692": {
+    "run_id": 696679692,
+    "phase": "done",
+    "s": 2198,
+    "at": 1796193920.282644,
+    "frames": 165,
+    "detections": 29,
+    "targets": [
+      {
+        "id": 1,
+        "status": "pending",
+        "reason": "depth_pending",
+        "mark": null,
+        "camera_x": null,
+        "surface": null,
+        "stroke": null,
+        "stop": null,
+        "score": 0.2316,
+        "serial": "AY4J53100HG",
+        "depth_source": null,
+        "camera_point_mm": null,
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 2062.7492016797432,
+        "last_at": 9844.645779999999,
+        "lift_deg": null,
+        "required_stroke_mm": null,
+        "excess_mm": null,
+        "largest_overtravel_mm": 0.0
+      },
+      {
+        "id": 2,
+        "status": "pending",
+        "reason": "no_measured_station_ahead",
+        "mark": 1,
+        "camera_x": 115.0,
+        "surface": 279.0,
+        "stroke": 223.0,
+        "stop": null,
+        "score": 0.2646,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          115.0,
+          -77.8,
+          296.2
+        ],
+        "view_rate": [
+          -0.6535327966810088,
+          -0.05670061483538282,
+          0.01917191844631715,
+          0.06404596979875404
+        ],
+        "view_fit_span_mm": 57.27631049983029,
+        "last_s": 2198.0,
+        "last_at": 9848.245403,
+        "lift_deg": null,
+        "required_stroke_mm": 223.0,
+        "excess_mm": 23.0,
+        "largest_overtravel_mm": 26.0
+      }
+    ],
+    "attempts": [],
+    "pending": null,
+    "counts": {
+      "pending": 2
+    },
+    "reasons": {
+      "partial_box": 1,
+      "measured": 28
+    },
+    "duration": 12.214707000000999,
+    "frame_gap": 0.572,
+    "mean_speed": 199.0
+  },
+  "3216245723": {
+    "run_id": 3216245723,
+    "phase": "done",
+    "s": 99,
+    "at": 1796193889.3727503,
+    "frames": 72,
+    "detections": 1,
+    "targets": [
+      {
+        "id": 1,
+        "status": "pending",
+        "reason": "depth_pending",
+        "mark": null,
+        "camera_x": null,
+        "surface": null,
+        "stroke": null,
+        "stop": null,
+        "score": 0.1985,
+        "serial": "AY4J53100HG",
+        "depth_source": null,
+        "camera_point_mm": null,
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 49.54053380013647,
+        "last_at": 9813.917014,
+        "lift_deg": null,
+        "required_stroke_mm": null,
+        "excess_mm": null,
+        "largest_overtravel_mm": 0.0
+      }
+    ],
+    "attempts": [],
+    "pending": null,
+    "counts": {
+      "pending": 1
+    },
+    "reasons": {
+      "partial_box": 1
+    },
+    "duration": 4.543501999998625,
+    "frame_gap": 0.1,
+    "mean_speed": 26.8
+  },
+  "2801090326": {
+    "run_id": 2801090326,
+    "phase": "fault",
+    "s": 0,
+    "at": 1796193791.5130882,
+    "frames": 11755,
+    "detections": 0,
+    "targets": [],
+    "attempts": [],
+    "pending": null,
+    "counts": {},
+    "reasons": {},
+    "duration": 748.2698979999986,
+    "frame_gap": 0.74,
+    "mean_speed": 0.0
+  },
+  "891477503": {
+    "run_id": 891477503,
+    "phase": "fault",
+    "s": 0,
+    "at": 1796193032.2656064,
+    "frames": 306,
+    "detections": 0,
+    "targets": [],
+    "attempts": [],
+    "pending": null,
+    "counts": {},
+    "reasons": {},
+    "duration": 19.4859749999996,
+    "frame_gap": 0.104,
+    "mean_speed": 0.0
+  },
+  "3078496173": {
+    "run_id": 3078496173,
+    "phase": "fault",
+    "s": 2497,
+    "at": 1796193000.1356833,
+    "frames": 500,
+    "detections": 10,
+    "targets": [
+      {
+        "id": 1,
+        "status": "pending",
+        "reason": "ambiguous_identity",
+        "mark": 1,
+        "camera_x": 144.0,
+        "surface": 256.0,
+        "stroke": 200.0,
+        "stop": null,
+        "score": 0.1654,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          144.0,
+          -62.0,
+          274.6
+        ],
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 20.84759726010845,
+        "last_at": 8896.632710000002,
+        "lift_deg": null,
+        "required_stroke_mm": 200.0,
+        "excess_mm": 0.0,
+        "largest_overtravel_mm": 6.0
+      },
+      {
+        "id": 2,
+        "status": "pending",
+        "reason": "ambiguous_identity",
+        "mark": 1,
+        "camera_x": 158.06066269125006,
+        "surface": 262.0,
+        "stroke": 206.0,
+        "stop": null,
+        "score": 0.1875,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          158.06066269125006,
+          -68.7314541469496,
+          284.0321922161009
+        ],
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 27.284183480044593,
+        "last_at": 8896.900686,
+        "lift_deg": null,
+        "required_stroke_mm": 206.0,
+        "excess_mm": 6.0,
+        "largest_overtravel_mm": 6.0
+      },
+      {
+        "id": 3,
+        "status": "pending",
+        "reason": "ambiguous_identity",
+        "mark": 1,
+        "camera_x": 188.0344456695928,
+        "surface": 251.0,
+        "stroke": 194.4,
+        "stop": null,
+        "score": 0.1875,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          188.0344456695928,
+          -55.117322943942405,
+          275.03872880575636
+        ],
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 42.0,
+        "last_at": 8897.100671,
+        "lift_deg": null,
+        "required_stroke_mm": 194.4,
+        "excess_mm": 0.0,
+        "largest_overtravel_mm": 0.0
+      }
+    ],
+    "attempts": [],
+    "pending": null,
+    "counts": {
+      "pending": 3
+    },
+    "reasons": {
+      "measured": 10
+    },
+    "duration": 32.27268499999991,
+    "frame_gap": 0.2,
+    "mean_speed": 75.9
+  },
+  "2543074966": {
+    "run_id": 2543074966,
+    "phase": "done",
+    "s": 2499,
+    "at": 1796190635.8200948,
+    "frames": 326,
+    "detections": 70,
+    "targets": [
+      {
+        "id": 1,
+        "status": "pending",
+        "reason": "ambiguous_identity",
+        "mark": null,
+        "camera_x": null,
+        "surface": null,
+        "stroke": null,
+        "stop": null,
+        "score": 0.2757,
+        "serial": "AY4J53100HG",
+        "depth_source": null,
+        "camera_point_mm": [
+          -41.5,
+          -51.2,
+          258.0
+        ],
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 46.7117394600017,
+        "last_at": 6540.863255,
+        "lift_deg": null,
+        "required_stroke_mm": null,
+        "excess_mm": null,
+        "largest_overtravel_mm": 0.0
+      },
+      {
+        "id": 2,
+        "status": "pending",
+        "reason": "ambiguous_identity",
+        "mark": 1,
+        "camera_x": -28.6,
+        "surface": 243.0,
+        "stroke": 165.4,
+        "stop": null,
+        "score": 0.2205,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          -28.6,
+          -53.4,
+          257.9
+        ],
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 47.711699459995145,
+        "last_at": 6540.963253,
+        "lift_deg": null,
+        "required_stroke_mm": 165.4,
+        "excess_mm": 0.0,
+        "largest_overtravel_mm": 0.0
+      },
+      {
+        "id": 3,
+        "status": "empty",
+        "reason": "empty_grip_and_arm_returned",
+        "mark": 1,
+        "camera_x": 150.3,
+        "surface": 246.0,
+        "stroke": 168.8,
+        "stop": 318,
+        "score": 0.1654,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          150.3,
+          -49.1,
+          263.9
+        ],
+        "view_rate": [
+          0.6645132885778109,
+          -0.005428733384334212,
+          0.027522618081735624,
+          0.056714454747171926
+        ],
+        "view_fit_span_mm": 94.7386935997807,
+        "last_s": 314.0,
+        "last_at": 6545.878743,
+        "lift_deg": null,
+        "required_stroke_mm": 168.8,
+        "excess_mm": 0.0,
+        "largest_overtravel_mm": 0.0
+      },
+      {
+        "id": 4,
+        "status": "skipped",
+        "reason": "replanned_station_rejected",
+        "mark": 1,
+        "camera_x": 156.3,
+        "surface": 259.0,
+        "stroke": 183.0,
+        "stop": 362,
+        "score": 0.2316,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          156.3,
+          -59.7,
+          276.0
+        ],
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 358.1781664800283,
+        "last_at": 6550.486247000001,
+        "lift_deg": null,
+        "required_stroke_mm": 183.0,
+        "excess_mm": 0.0,
+        "largest_overtravel_mm": 0.0
+      }
+    ],
+    "attempts": [
+      {
+        "token": 1,
+        "wire_token": 1,
+        "id": 3,
+        "mark": 1,
+        "action": "pick",
+        "stop": 314,
+        "source_mm": 162,
+        "plan_depth_source": "measured",
+        "plan_observation": {
+          "captured_monotonic_s": 6542.51112,
+          "station_mm": 162.35602704003918,
+          "camera_point_mm": [
+            48.090065562985195,
+            -61.676048210824064,
+            262.0153796368924
+          ],
+          "surface_mm": 243.0,
+          "height_mm": 530.2,
+          "lift_deg": null,
+          "depth_source": "measured",
+          "track_id": null
+        },
+        "stroke": 166.6,
+        "required_stroke_mm": 166.6,
+        "excess_mm": 0.0,
+        "pick_depth_source": "measured",
+        "pick_observation": {
+          "captured_monotonic_s": 6544.8348559999995,
+          "station_mm": 314.0,
+          "camera_point_mm": [
+            150.1,
+            -49.5,
+            260.9
+          ],
+          "surface_mm": 244.0,
+          "depth_source": "measured",
+          "height_mm": 520.9,
+          "track_id": null
+        },
+        "result": "empty",
+        "result_reason": "empty_grip_and_arm_returned"
+      },
+      {
+        "token": 2,
+        "wire_token": 2,
+        "id": 4,
+        "mark": 1,
+        "action": "plan",
+        "stop": 314,
+        "source_mm": 314,
+        "plan_depth_source": "measured",
+        "plan_observation": {
+          "captured_monotonic_s": 6549.5463660000005,
+          "station_mm": 314.0,
+          "camera_point_mm": [
+            156.1,
+            -53.3,
+            266.2
+          ],
+          "surface_mm": 249.0,
+          "height_mm": 521.0,
+          "lift_deg": null,
+          "depth_source": "measured",
+          "track_id": null
+        },
+        "result": "pending",
+        "result_reason": "awaiting_new_station_after_rejection"
+      },
+      {
+        "token": 3,
+        "wire_token": 3,
+        "id": 4,
+        "mark": 1,
+        "action": "plan",
+        "stop": 362,
+        "source_mm": 358,
+        "plan_depth_source": "measured",
+        "plan_observation": {
+          "captured_monotonic_s": 6550.486247000001,
+          "station_mm": 358.1781664800283,
+          "camera_point_mm": [
+            156.3,
+            -59.7,
+            276.0
+          ],
+          "surface_mm": 259.0,
+          "height_mm": 520.6,
+          "lift_deg": null,
+          "depth_source": "measured",
+          "track_id": null
+        },
+        "result": "skipped",
+        "result_reason": "replanned_station_rejected"
+      }
+    ],
+    "pending": null,
+    "counts": {
+      "pending": 2,
+      "empty": 1,
+      "skipped": 1
+    },
+    "reasons": {
+      "measured": 57,
+      "insufficient_support": 13
+    },
+    "duration": 24.26550700000007,
+    "frame_gap": 0.604,
+    "mean_speed": 150.5
+  },
+  "3037772865": {
+    "run_id": 3037772865,
+    "phase": "done",
+    "s": 2497,
+    "at": 1796190605.8901925,
+    "frames": 179,
+    "detections": 23,
+    "targets": [
+      {
+        "id": 1,
+        "status": "pending",
+        "reason": "awaiting_observed_motion",
+        "mark": 1,
+        "camera_x": -49.8,
+        "surface": 246.0,
+        "stroke": 168.8,
+        "stop": null,
+        "score": 0.1875,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          -49.8,
+          -55.8,
+          261.5
+        ],
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 2497.0,
+        "last_at": 6533.524009,
+        "lift_deg": null,
+        "required_stroke_mm": 168.8,
+        "excess_mm": 0.0,
+        "largest_overtravel_mm": 0.0
+      }
+    ],
+    "attempts": [],
+    "pending": null,
+    "counts": {
+      "pending": 1
+    },
+    "reasons": {
+      "measured": 19,
+      "insufficient_support": 4
+    },
+    "duration": 12.386713999999301,
+    "frame_gap": 0.104,
+    "mean_speed": 211.5
+  },
+  "1723626212": {
+    "run_id": 1723626212,
+    "phase": "done",
+    "s": 2499,
+    "at": 1796190574.650294,
+    "frames": 273,
+    "detections": 42,
+    "targets": [
+      {
+        "id": 1,
+        "status": "empty",
+        "reason": "empty_grip_and_arm_returned",
+        "mark": 1,
+        "camera_x": 198.8,
+        "surface": 245.0,
+        "stroke": 167.7,
+        "stop": null,
+        "score": 0.1875,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          198.8,
+          -48.4,
+          262.7
+        ],
+        "view_rate": [
+          0.729575719720536,
+          -0.02617396830606525,
+          0.09684770679987303,
+          0.09265795660351223
+        ],
+        "view_fit_span_mm": 95.85618708002147,
+        "last_s": 306.2826297200378,
+        "last_at": 6489.000672,
+        "lift_deg": null,
+        "required_stroke_mm": 167.7,
+        "excess_mm": 0.0,
+        "largest_overtravel_mm": 0.0
+      }
+    ],
+    "attempts": [
+      {
+        "token": 1,
+        "wire_token": 1,
+        "id": 1,
+        "mark": 1,
+        "action": "pick",
+        "stop": 244,
+        "source_mm": 85,
+        "plan_depth_source": "measured",
+        "plan_observation": {
+          "captured_monotonic_s": 6484.58913,
+          "station_mm": 84.53950656006579,
+          "camera_point_mm": [
+            37.83482255092336,
+            -60.492352388009266,
+            256.929883798534
+          ],
+          "surface_mm": 237.0,
+          "height_mm": 532.2,
+          "lift_deg": null,
+          "depth_source": "measured",
+          "track_id": null
+        },
+        "stroke": 168.8,
+        "required_stroke_mm": 168.8,
+        "excess_mm": 0.0,
+        "pick_depth_source": "measured",
+        "pick_observation": {
+          "captured_monotonic_s": 6487.112898,
+          "station_mm": 242.0,
+          "camera_point_mm": [
+            154.9,
+            -50.6,
+            263.0
+          ],
+          "surface_mm": 246.0,
+          "depth_source": "measured",
+          "height_mm": 520.6,
+          "track_id": null
+        },
+        "result": "empty",
+        "result_reason": "empty_grip_and_arm_returned"
+      }
+    ],
+    "pending": null,
+    "counts": {
+      "empty": 1
+    },
+    "reasons": {
+      "insufficient_support": 5,
+      "measured": 34,
+      "partial_box": 3
+    },
+    "duration": 19.186015999999654,
+    "frame_gap": 0.136,
+    "mean_speed": 183.7
+  },
+  "3324735499": {
+    "run_id": 3324735499,
+    "phase": "done",
+    "s": 2498,
+    "at": 1796190544.0103934,
+    "frames": 229,
+    "detections": 40,
+    "targets": [
+      {
+        "id": 1,
+        "status": "pending",
+        "reason": "depth_pending",
+        "mark": null,
+        "camera_x": null,
+        "surface": null,
+        "stroke": null,
+        "stop": null,
+        "score": 0.2205,
+        "serial": "AY4J53100HG",
+        "depth_source": null,
+        "camera_point_mm": null,
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 22.919894080035448,
+        "last_at": 6456.688061,
+        "lift_deg": null,
+        "required_stroke_mm": null,
+        "excess_mm": null,
+        "largest_overtravel_mm": 0.0
+      },
+      {
+        "id": 2,
+        "status": "pending",
+        "reason": "depth_pending",
+        "mark": null,
+        "camera_x": null,
+        "surface": null,
+        "stroke": null,
+        "stop": null,
+        "score": 0.2095,
+        "serial": "AY4J53100HG",
+        "depth_source": null,
+        "camera_point_mm": null,
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 883.1325895201334,
+        "last_at": 6463.1833750000005,
+        "lift_deg": null,
+        "required_stroke_mm": null,
+        "excess_mm": null,
+        "largest_overtravel_mm": 0.0
+      },
+      {
+        "id": 3,
+        "status": "pending",
+        "reason": "no_measured_station_ahead",
+        "mark": 1,
+        "camera_x": -5.6,
+        "surface": 247.0,
+        "stroke": 169.9,
+        "stop": null,
+        "score": 0.2757,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          -5.6,
+          -55.9,
+          261.9
+        ],
+        "view_rate": [
+          -0.7596256888678734,
+          -0.028122314482916837,
+          -0.017164208161673203,
+          0.0
+        ],
+        "view_fit_span_mm": 156.53958127994565,
+        "last_s": 2498.0,
+        "last_at": 6471.866457000001,
+        "lift_deg": null,
+        "required_stroke_mm": 169.9,
+        "excess_mm": 0.0,
+        "largest_overtravel_mm": 0.0
+      }
+    ],
+    "attempts": [],
+    "pending": null,
+    "counts": {
+      "pending": 3
+    },
+    "reasons": {
+      "partial_box": 1,
+      "insufficient_support": 25,
+      "measured": 14
+    },
+    "duration": 16.322284000000764,
+    "frame_gap": 0.236,
+    "mean_speed": 161.5
+  },
+  "4272386971": {
+    "run_id": 4272386971,
+    "phase": "interrupted",
+    "s": 407,
+    "at": 1796190527.3804471,
+    "frames": 83,
+    "detections": 0,
+    "targets": [],
+    "attempts": [],
+    "pending": null,
+    "counts": {},
+    "reasons": {},
+    "duration": 5.419503999999506,
+    "frame_gap": 0.136,
+    "mean_speed": 80.2
+  },
+  "2084474817": {
+    "run_id": 2084474817,
+    "phase": "done",
+    "s": 2499,
+    "at": 1796189955.542226,
+    "frames": 410,
+    "detections": 13,
+    "targets": [
+      {
+        "id": 1,
+        "status": "skipped",
+        "reason": "new_frames_not_in_grasp_window",
+        "mark": 1,
+        "camera_x": 142.2,
+        "surface": 240.0,
+        "stroke": 162.1,
+        "stop": 311,
+        "score": 0.3198,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          142.2,
+          -46.6,
+          256.9
+        ],
+        "view_rate": [
+          0.6965792949985201,
+          0.02485481409232913,
+          0.007325212852908807,
+          -0.009838547789706992
+        ],
+        "view_fit_span_mm": 127.3271782600635,
+        "last_s": 293.02045613999826,
+        "last_at": 5859.302266,
+        "lift_deg": null,
+        "required_stroke_mm": 162.1,
+        "excess_mm": 0.0,
+        "largest_overtravel_mm": 0.0
+      },
+      {
+        "id": 2,
+        "status": "skipped",
+        "reason": "new_frames_not_in_grasp_window",
+        "mark": 1,
+        "camera_x": 141.0,
+        "surface": 246.0,
+        "stroke": 168.8,
+        "stop": 377,
+        "score": 0.3087,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          141.0,
+          -52.6,
+          262.5
+        ],
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 340.4933980200032,
+        "last_at": 5865.425712,
+        "lift_deg": null,
+        "required_stroke_mm": 168.8,
+        "excess_mm": 0.0,
+        "largest_overtravel_mm": 0.0
+      }
+    ],
+    "attempts": [
+      {
+        "token": 1,
+        "wire_token": 1,
+        "id": 1,
+        "mark": 1,
+        "action": "skip",
+        "stop": 308,
+        "source_mm": 166,
+        "plan_depth_source": "measured",
+        "plan_observation": {
+          "captured_monotonic_s": 5858.190415,
+          "station_mm": 165.69327787993475,
+          "camera_point_mm": [
+            55.6,
+            -48.8,
+            256.0
+          ],
+          "surface_mm": 240.0,
+          "height_mm": 523.1,
+          "lift_deg": null,
+          "depth_source": "measured",
+          "track_id": null
+        },
+        "stroke": 162.1,
+        "required_stroke_mm": 162.1,
+        "excess_mm": 0.0,
+        "pick_depth_source": "measured",
+        "pick_observation": {
+          "captured_monotonic_s": 5859.302266,
+          "station_mm": 293.02045613999826,
+          "camera_point_mm": [
+            142.2,
+            -46.6,
+            256.9
+          ],
+          "surface_mm": 240.0,
+          "depth_source": "measured",
+          "height_mm": 520.8,
+          "track_id": null
+        },
+        "reason": "new_frames_not_in_grasp_window",
+        "result": "skipped",
+        "result_reason": "new_frames_not_in_grasp_window"
+      },
+      {
+        "token": 2,
+        "wire_token": 2,
+        "id": 2,
+        "mark": 1,
+        "action": "skip",
+        "stop": 377,
+        "source_mm": 340,
+        "plan_depth_source": "measured",
+        "plan_observation": {
+          "captured_monotonic_s": 5865.425712,
+          "station_mm": 340.4933980200032,
+          "camera_point_mm": [
+            141.0,
+            -52.6,
+            262.5
+          ],
+          "surface_mm": 246.0,
+          "height_mm": 522.5,
+          "lift_deg": null,
+          "depth_source": "measured",
+          "track_id": null
+        },
+        "reason": "new_frames_not_in_grasp_window",
+        "result": "skipped",
+        "result_reason": "new_frames_not_in_grasp_window"
+      }
+    ],
+    "pending": null,
+    "counts": {
+      "skipped": 2
+    },
+    "reasons": {
+      "insufficient_support": 4,
+      "measured": 9
+    },
+    "duration": 27.26115999999911,
+    "frame_gap": 0.104,
+    "mean_speed": 160.8
+  },
+  "3460532738": {
+    "run_id": 3460532738,
+    "phase": "done",
+    "s": 2497,
+    "at": 1796189907.3123684,
+    "frames": 181,
+    "detections": 2,
+    "targets": [
+      {
+        "id": 1,
+        "status": "pending",
+        "reason": "no_measured_station_ahead",
+        "mark": 1,
+        "camera_x": 12.6,
+        "surface": 253.0,
+        "stroke": 176.6,
+        "stop": null,
+        "score": 0.3198,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          12.6,
+          -57.5,
+          268.7
+        ],
+        "view_rate": [
+          -0.784526292684729,
+          0.010520467526423612,
+          -0.022543858985193364,
+          -0.015029239323462241
+        ],
+        "view_fit_span_mm": 66.53696694009614,
+        "last_s": 2408.296175900024,
+        "last_at": 5831.93713,
+        "lift_deg": null,
+        "required_stroke_mm": 176.6,
+        "excess_mm": 0.0,
+        "largest_overtravel_mm": 0.0
+      }
+    ],
+    "attempts": [],
+    "pending": null,
+    "counts": {
+      "pending": 1
+    },
+    "reasons": {
+      "measured": 2
+    },
+    "duration": 12.318702000000485,
+    "frame_gap": 0.104,
+    "mean_speed": 207.8
+  },
+  "2207140615": {
+    "run_id": 2207140615,
+    "phase": "done",
+    "s": 2497,
+    "at": 1796189889.2724211,
+    "frames": 338,
+    "detections": 10,
+    "targets": [
+      {
+        "id": 1,
+        "status": "skipped",
+        "reason": "new_frames_not_in_grasp_window",
+        "mark": 1,
+        "camera_x": 48.9,
+        "surface": 245.0,
+        "stroke": 167.7,
+        "stop": null,
+        "score": 0.3529,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          48.9,
+          -57.3,
+          261.0
+        ],
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 38.050907300016846,
+        "last_at": 5795.992849,
+        "lift_deg": null,
+        "required_stroke_mm": 167.7,
+        "excess_mm": 0.0,
+        "largest_overtravel_mm": 0.0
+      },
+      {
+        "id": 2,
+        "status": "pending",
+        "reason": "ambiguous_identity",
+        "mark": 1,
+        "camera_x": 61.6,
+        "surface": 251.0,
+        "stroke": 174.4,
+        "stop": null,
+        "score": 0.397,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          61.6,
+          -56.4,
+          266.9
+        ],
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 38.229398539998805,
+        "last_at": 5796.264828,
+        "lift_deg": null,
+        "required_stroke_mm": 174.4,
+        "excess_mm": 0.0,
+        "largest_overtravel_mm": 0.0
+      },
+      {
+        "id": 3,
+        "status": "pending",
+        "reason": "no_station_before_route_end",
+        "mark": 1,
+        "camera_x": 129.9,
+        "surface": 243.0,
+        "stroke": 165.4,
+        "stop": 178,
+        "score": 0.3087,
+        "serial": "AY4J53100HG",
+        "depth_source": "measured",
+        "camera_point_mm": [
+          129.9,
+          -49.7,
+          259.4
+        ],
+        "view_rate": null,
+        "view_fit_span_mm": 0.0,
+        "last_s": 143.0,
+        "last_at": 5799.428499,
+        "lift_deg": null,
+        "required_stroke_mm": 165.4,
+        "excess_mm": 0.0,
+        "largest_overtravel_mm": 0.0
+      }
+    ],
+    "attempts": [
+      {
+        "token": 1,
+        "wire_token": 1,
+        "id": 1,
+        "mark": 1,
+        "action": "skip",
+        "stop": 144,
+        "source_mm": 3,
+        "plan_depth_source": "measured",
+        "plan_observation": {
+          "captured_monotonic_s": 5795.320949,
+          "station_mm": 3.0,
+          "camera_point_mm": [
+            53.9,
+            -56.5,
+            263.4
+          ],
+          "surface_mm": 248.0,
+          "height_mm": 525.2,
+          "lift_deg": null,
+          "depth_source": "measured",
+          "track_id": null
+        },
+        "reason": "new_frames_not_in_grasp_window",
+        "result": "skipped",
+        "result_reason": "new_frames_not_in_grasp_window"
+      }
+    ],
+    "pending": null,
+    "counts": {
+      "skipped": 1,
+      "pending": 2
+    },
+    "reasons": {
+      "measured": 10
+    },
+    "duration": 22.5496890000004,
+    "frame_gap": 0.136,
+    "mean_speed": 161.0
+  }
+}

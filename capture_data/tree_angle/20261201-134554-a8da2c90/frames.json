@@ -1,0 +1,734 @@
+[
+  {
+    "rgb": "00_rgb.png",
+    "depth": "00_depth.png",
+    "rgb_s": 4035.146791,
+    "depth_s": 4035.1356953794807,
+    "latest_scene": {
+      "model": "yolo26n_scene_bayese_288x160_nv12.bin",
+      "backend": "bpu",
+      "sequence": 119312,
+      "captured_monotonic_s": 4035.182796,
+      "detection_fps": 29.75,
+      "detections": [
+        {
+          "class_id": 0,
+          "name": "green_mango",
+          "score": 0.1323,
+          "box": [
+            452,
+            5,
+            508,
+            87
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.5183,
+          "box": [
+            115,
+            56,
+            192,
+            158
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.408,
+          "box": [
+            238,
+            155,
+            284,
+            222
+          ]
+        },
+        {
+          "class_id": 2,
+          "name": "green_tree",
+          "score": 0.9152,
+          "box": [
+            77,
+            0,
+            522,
+            360
+          ]
+        }
+      ],
+      "latency_ms": 12.9,
+      "frame_age_ms": 56.1
+    }
+  },
+  {
+    "rgb": "01_rgb.png",
+    "depth": "01_depth.png",
+    "rgb_s": 4035.2507840000003,
+    "depth_s": 4035.2688123058797,
+    "latest_scene": {
+      "model": "yolo26n_scene_bayese_288x160_nv12.bin",
+      "backend": "bpu",
+      "sequence": 119315,
+      "captured_monotonic_s": 4035.282753,
+      "detection_fps": 29.75,
+      "detections": [
+        {
+          "class_id": 0,
+          "name": "green_mango",
+          "score": 0.1654,
+          "box": [
+            450,
+            5,
+            511,
+            87
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.4521,
+          "box": [
+            115,
+            56,
+            192,
+            158
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.4521,
+          "box": [
+            238,
+            155,
+            284,
+            222
+          ]
+        },
+        {
+          "class_id": 2,
+          "name": "green_tree",
+          "score": 0.9152,
+          "box": [
+            77,
+            0,
+            522,
+            360
+          ]
+        }
+      ],
+      "latency_ms": 13.2,
+      "frame_age_ms": 55.41
+    }
+  },
+  {
+    "rgb": "02_rgb.png",
+    "depth": "02_depth.png",
+    "rgb_s": 4035.382747,
+    "depth_s": 4035.4051404777497,
+    "latest_scene": {
+      "model": "yolo26n_scene_bayese_288x160_nv12.bin",
+      "backend": "bpu",
+      "sequence": 119319,
+      "captured_monotonic_s": 4035.418732,
+      "detection_fps": 29.68,
+      "detections": [
+        {
+          "class_id": 0,
+          "name": "green_mango",
+          "score": 0.1433,
+          "box": [
+            452,
+            5,
+            508,
+            87
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.4852,
+          "box": [
+            238,
+            155,
+            284,
+            222
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.419,
+          "box": [
+            123,
+            54,
+            194,
+            150
+          ]
+        },
+        {
+          "class_id": 2,
+          "name": "green_tree",
+          "score": 0.9152,
+          "box": [
+            77,
+            0,
+            522,
+            360
+          ]
+        }
+      ],
+      "latency_ms": 17.7,
+      "frame_age_ms": 59.52
+    }
+  },
+  {
+    "rgb": "03_rgb.png",
+    "depth": "03_depth.png",
+    "rgb_s": 4035.518756,
+    "depth_s": 4035.5405844978304,
+    "latest_scene": {
+      "model": "yolo26n_scene_bayese_288x160_nv12.bin",
+      "backend": "bpu",
+      "sequence": 119323,
+      "captured_monotonic_s": 4035.550718,
+      "detection_fps": 29.65,
+      "detections": [
+        {
+          "class_id": 0,
+          "name": "green_mango",
+          "score": 0.1323,
+          "box": [
+            450,
+            5,
+            511,
+            87
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.5293,
+          "box": [
+            238,
+            155,
+            284,
+            222
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.4852,
+          "box": [
+            115,
+            54,
+            192,
+            150
+          ]
+        },
+        {
+          "class_id": 2,
+          "name": "green_tree",
+          "score": 0.9152,
+          "box": [
+            77,
+            0,
+            522,
+            360
+          ]
+        }
+      ],
+      "latency_ms": 17.34,
+      "frame_age_ms": 63.82
+    }
+  },
+  {
+    "rgb": "04_rgb.png",
+    "depth": "04_depth.png",
+    "rgb_s": 4035.654719,
+    "depth_s": 4035.6775201530463,
+    "latest_scene": {
+      "model": "yolo26n_scene_bayese_288x160_nv12.bin",
+      "backend": "bpu",
+      "sequence": 119327,
+      "captured_monotonic_s": 4035.6867270000002,
+      "detection_fps": 29.74,
+      "detections": [
+        {
+          "class_id": 0,
+          "name": "green_mango",
+          "score": 0.1433,
+          "box": [
+            452,
+            5,
+            508,
+            87
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.43,
+          "box": [
+            115,
+            61,
+            192,
+            153
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.3418,
+          "box": [
+            238,
+            155,
+            284,
+            222
+          ]
+        },
+        {
+          "class_id": 2,
+          "name": "green_tree",
+          "score": 0.9152,
+          "box": [
+            77,
+            0,
+            522,
+            360
+          ]
+        }
+      ],
+      "latency_ms": 13.46,
+      "frame_age_ms": 55.79
+    }
+  },
+  {
+    "rgb": "05_rgb.png",
+    "depth": "05_depth.png",
+    "rgb_s": 4035.786685,
+    "depth_s": 4035.809980131116,
+    "latest_scene": {
+      "model": "yolo26n_scene_bayese_288x160_nv12.bin",
+      "backend": "bpu",
+      "sequence": 119331,
+      "captured_monotonic_s": 4035.8227110000003,
+      "detection_fps": 29.75,
+      "detections": [
+        {
+          "class_id": 0,
+          "name": "green_mango",
+          "score": 0.1544,
+          "box": [
+            452,
+            5,
+            508,
+            87
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.4852,
+          "box": [
+            238,
+            155,
+            284,
+            222
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.43,
+          "box": [
+            110,
+            61,
+            187,
+            153
+          ]
+        },
+        {
+          "class_id": 2,
+          "name": "green_tree",
+          "score": 0.9152,
+          "box": [
+            77,
+            0,
+            522,
+            360
+          ]
+        }
+      ],
+      "latency_ms": 13.62,
+      "frame_age_ms": 58.61
+    }
+  },
+  {
+    "rgb": "06_rgb.png",
+    "depth": "06_depth.png",
+    "rgb_s": 4035.9227,
+    "depth_s": 4035.9459882116944,
+    "latest_scene": {
+      "model": "yolo26n_scene_bayese_288x160_nv12.bin",
+      "backend": "bpu",
+      "sequence": 119335,
+      "captured_monotonic_s": 4035.9547030000003,
+      "detection_fps": 29.63,
+      "detections": [
+        {
+          "class_id": 0,
+          "name": "green_mango",
+          "score": 0.1213,
+          "box": [
+            452,
+            0,
+            508,
+            84
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.4631,
+          "box": [
+            115,
+            56,
+            192,
+            158
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.4521,
+          "box": [
+            238,
+            155,
+            284,
+            222
+          ]
+        },
+        {
+          "class_id": 2,
+          "name": "green_tree",
+          "score": 0.9152,
+          "box": [
+            77,
+            0,
+            522,
+            360
+          ]
+        }
+      ],
+      "latency_ms": 14.24,
+      "frame_age_ms": 65.05
+    }
+  },
+  {
+    "rgb": "07_rgb.png",
+    "depth": "07_depth.png",
+    "rgb_s": 4036.058683,
+    "depth_s": 4036.0794499345075,
+    "latest_scene": {
+      "model": "yolo26n_scene_bayese_288x160_nv12.bin",
+      "backend": "bpu",
+      "sequence": 119339,
+      "captured_monotonic_s": 4036.090662,
+      "detection_fps": 29.69,
+      "detections": [
+        {
+          "class_id": 0,
+          "name": "green_mango",
+          "score": 0.1654,
+          "box": [
+            452,
+            5,
+            508,
+            87
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.4852,
+          "box": [
+            115,
+            61,
+            192,
+            153
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.4852,
+          "box": [
+            238,
+            155,
+            284,
+            222
+          ]
+        },
+        {
+          "class_id": 2,
+          "name": "green_tree",
+          "score": 0.9152,
+          "box": [
+            77,
+            0,
+            522,
+            360
+          ]
+        }
+      ],
+      "latency_ms": 12.73,
+      "frame_age_ms": 60.06
+    }
+  },
+  {
+    "rgb": "08_rgb.png",
+    "depth": "08_depth.png",
+    "rgb_s": 4036.190685,
+    "depth_s": 4036.2147853240785,
+    "latest_scene": {
+      "model": "yolo26n_scene_bayese_288x160_nv12.bin",
+      "backend": "bpu",
+      "sequence": 119343,
+      "captured_monotonic_s": 4036.226656,
+      "detection_fps": 29.69,
+      "detections": [
+        {
+          "class_id": 0,
+          "name": "green_mango",
+          "score": 0.1433,
+          "box": [
+            455,
+            5,
+            506,
+            87
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.4741,
+          "box": [
+            110,
+            61,
+            187,
+            153
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.4631,
+          "box": [
+            238,
+            155,
+            284,
+            222
+          ]
+        },
+        {
+          "class_id": 2,
+          "name": "green_tree",
+          "score": 0.9152,
+          "box": [
+            77,
+            0,
+            522,
+            360
+          ]
+        }
+      ],
+      "latency_ms": 16.78,
+      "frame_age_ms": 59.25
+    }
+  },
+  {
+    "rgb": "09_rgb.png",
+    "depth": "09_depth.png",
+    "rgb_s": 4036.326715,
+    "depth_s": 4036.348753589216,
+    "latest_scene": {
+      "model": "yolo26n_scene_bayese_288x160_nv12.bin",
+      "backend": "bpu",
+      "sequence": 119347,
+      "captured_monotonic_s": 4036.3586379999997,
+      "detection_fps": 29.68,
+      "detections": [
+        {
+          "class_id": 0,
+          "name": "green_mango",
+          "score": 0.1544,
+          "box": [
+            452,
+            5,
+            508,
+            87
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.4741,
+          "box": [
+            238,
+            155,
+            284,
+            222
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.4411,
+          "box": [
+            110,
+            54,
+            187,
+            150
+          ]
+        },
+        {
+          "class_id": 2,
+          "name": "green_tree",
+          "score": 0.9152,
+          "box": [
+            77,
+            0,
+            522,
+            360
+          ]
+        }
+      ],
+      "latency_ms": 12.64,
+      "frame_age_ms": 60.29
+    }
+  },
+  {
+    "rgb": "10_rgb.png",
+    "depth": "10_depth.png",
+    "rgb_s": 4036.462611,
+    "depth_s": 4036.484312940024,
+    "latest_scene": {
+      "model": "yolo26n_scene_bayese_288x160_nv12.bin",
+      "backend": "bpu",
+      "sequence": 119351,
+      "captured_monotonic_s": 4036.494656,
+      "detection_fps": 29.72,
+      "detections": [
+        {
+          "class_id": 0,
+          "name": "green_mango",
+          "score": 0.1433,
+          "box": [
+            450,
+            5,
+            511,
+            87
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.4631,
+          "box": [
+            238,
+            155,
+            284,
+            222
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.4521,
+          "box": [
+            115,
+            61,
+            192,
+            153
+          ]
+        },
+        {
+          "class_id": 2,
+          "name": "green_tree",
+          "score": 0.9152,
+          "box": [
+            77,
+            0,
+            522,
+            360
+          ]
+        }
+      ],
+      "latency_ms": 13.02,
+      "frame_age_ms": 55.87
+    }
+  },
+  {
+    "rgb": "11_rgb.png",
+    "depth": "11_depth.png",
+    "rgb_s": 4036.594622,
+    "depth_s": 4036.585293551943,
+    "latest_scene": {
+      "model": "yolo26n_scene_bayese_288x160_nv12.bin",
+      "backend": "bpu",
+      "sequence": 119355,
+      "captured_monotonic_s": 4036.630621,
+      "detection_fps": 29.66,
+      "detections": [
+        {
+          "class_id": 0,
+          "name": "green_mango",
+          "score": 0.1544,
+          "box": [
+            457,
+            5,
+            513,
+            87
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.4411,
+          "box": [
+            115,
+            54,
+            192,
+            150
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "yellow_mango",
+          "score": 0.419,
+          "box": [
+            238,
+            155,
+            284,
+            222
+          ]
+        },
+        {
+          "class_id": 2,
+          "name": "green_tree",
+          "score": 0.9152,
+          "box": [
+            77,
+            0,
+            522,
+            360
+          ]
+        }
+      ],
+      "latency_ms": 15.41,
+      "frame_age_ms": 60.61
+    }
+  }
+]

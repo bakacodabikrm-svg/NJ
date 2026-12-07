@@ -1,0 +1,1831 @@
+2026-12-02 20:18:53,290 file: tool_utils.py func: tool_utils line No: 77 log will be stored in /work/bpu/hb_mapper_makertbin.log
+2026-12-02 20:18:53,291 file: hb_mapper.py func: hb_mapper line No: 132 Start hb_mapper....
+2026-12-02 20:18:53,292 file: hb_mapper.py func: hb_mapper line No: 133 hbdk version 3.49.14
+2026-12-02 20:18:53,292 file: hb_mapper.py func: hb_mapper line No: 134 horizon_nn version 1.0.6.3
+2026-12-02 20:18:53,294 file: hb_mapper.py func: hb_mapper line No: 135 hb_mapper version 1.23.8
+2026-12-02 20:18:53,294 file: hb_mapper_makertbin.py func: hb_mapper_makertbin line No: 530 Start Model Convert....
+2026-12-02 20:18:53,300 file: mapper_conf_parser.py func: mapper_conf_parser line No: 105 validating model_parameters...
+2026-12-02 20:18:53,302 file: mapper_conf_parser.py func: mapper_conf_parser line No: 1347 Using abs path /work/bpu/green_mango_v2_384x288_opset11.onnx
+2026-12-02 20:18:53,303 file: mapper_conf_parser.py func: mapper_conf_parser line No: 260 Using onnx model file: /work/bpu/green_mango_v2_384x288_opset11.onnx
+2026-12-02 20:18:53,395 file: onnx_parser.py func: onnx_parser line No: 39 Model input names: ['images']
+2026-12-02 20:18:53,396 file: mapper_conf_parser.py func: mapper_conf_parser line No: 264 Model has 1 inputs according to model file
+2026-12-02 20:18:53,398 file: mapper_conf_parser.py func: mapper_conf_parser line No: 1347 Using abs path /work/bpu/compiled
+2026-12-02 20:18:53,399 file: mapper_conf_parser.py func: mapper_conf_parser line No: 287 working_dir does not exist. Creating working_dir: /work/bpu/compiled
+2026-12-02 20:18:53,401 file: mapper_conf_parser.py func: mapper_conf_parser line No: 438 node_dict: {self.node_dict}
+2026-12-02 20:18:53,402 file: mapper_conf_parser.py func: mapper_conf_parser line No: 119 validating model_parameters finished
+2026-12-02 20:18:53,403 file: mapper_conf_parser.py func: mapper_conf_parser line No: 123 validating input_parameters...
+2026-12-02 20:18:53,403 file: mapper_conf_parser.py func: mapper_conf_parser line No: 536 Model input shape not given in yaml_file, using shape from model file: [[1, 3, 288, 384]]
+2026-12-02 20:18:53,404 file: mapper_conf_parser.py func: mapper_conf_parser line No: 639 nv12 input type rt received.
+2026-12-02 20:18:53,405 file: mapper_conf_parser.py func: mapper_conf_parser line No: 135 validating input_parameters finished
+2026-12-02 20:18:53,406 file: mapper_conf_parser.py func: mapper_conf_parser line No: 139 validating calibration_parameters...
+2026-12-02 20:18:53,406 file: mapper_conf_parser.py func: mapper_conf_parser line No: 1347 Using abs path /work/bpu/calibration_rgb_f32
+2026-12-02 20:18:53,408 file: mapper_conf_parser.py func: mapper_conf_parser line No: 1013 The calibration dir name suffix is the same as the value float32 of the cal_data_type parameter and will be read with the value of cal_data_type.
+2026-12-02 20:18:53,408 file: mapper_conf_parser.py func: mapper_conf_parser line No: 155 validating calibration_parameters finished
+2026-12-02 20:18:53,409 file: mapper_conf_parser.py func: mapper_conf_parser line No: 159 validating custom_op...
+2026-12-02 20:18:53,409 file: mapper_conf_parser.py func: mapper_conf_parser line No: 1076 custom_op does not exist, skipped
+2026-12-02 20:18:53,410 file: mapper_conf_parser.py func: mapper_conf_parser line No: 165 validating custom_op finished
+2026-12-02 20:18:53,411 file: mapper_conf_parser.py func: mapper_conf_parser line No: 168 validating compiler_parameters...
+2026-12-02 20:18:53,411 file: mapper_conf_parser.py func: mapper_conf_parser line No: 1157 Input node images's input_source not set, it will be set to pyramid by default
+2026-12-02 20:18:53,412 file: mapper_conf_parser.py func: mapper_conf_parser line No: 183 validating compiler_parameters finished
+2026-12-02 20:18:53,413 file: mapper_conf_parser.py func: mapper_conf_parser line No: 187 validating deprecated parameters...
+2026-12-02 20:18:53,414 file: mapper_conf_parser.py func: mapper_conf_parser line No: 193 validating deprecated parameters finished
+2026-12-02 20:18:53,414 file: hb_mapper_makertbin.py func: hb_mapper_makertbin line No: 54 Dump config:
+2026-12-02 20:18:53,415 file: hb_mapper_makertbin.py func: hb_mapper_makertbin line No: 55 calibration_parameters:
+  cal_data_dir: calibration_rgb_f32
+  cal_data_type: float32
+  calibration_type: default
+compiler_parameters:
+  compile_mode: latency
+  debug: false
+  jobs: 4
+  optimize_level: O2
+input_parameters:
+  input_layout_train: NCHW
+  input_name: images
+  input_type_rt: nv12
+  input_type_train: rgb
+  norm_type: data_scale
+  scale_value: '0.00392156862745098'
+model_parameters:
+  layer_out_dump: false
+  march: bayes-e
+  onnx_model: green_mango_v2_384x288_opset11.onnx
+  output_model_file_prefix: green_mango_v2_bayese_384x288_nv12
+  working_dir: compiled
+
+2026-12-02 20:18:53,417 file: hb_mapper_makertbin.py func: hb_mapper_makertbin line No: 60 input 'images' : original model shape: [1, 3, 288, 384]
+2026-12-02 20:18:53,423 file: loader.py func: loader line No: 204 *******************************************
+2026-12-02 20:18:53,423 file: loader.py func: loader line No: 205 First calibration picture name: cal_000_scene_left381213_000.rgbchw
+2026-12-02 20:18:53,424 file: loader.py func: loader line No: 207 First calibration picture md5:
+2026-12-02 20:18:53,449 file: loader.py func: loader line No: 211 *******************************************
+2026-12-02 20:18:53,452 file: loader.py func: loader line No: 282 created RawImageDirLoader of shape:[1, 3, 288, 384]
+2026-12-02 20:18:53,452 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_000_scene_left381213_000.rgbchw
+2026-12-02 20:18:53,478 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_001_scene_left381213_008.rgbchw
+2026-12-02 20:18:53,500 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_002_scene_left381213_012.rgbchw
+2026-12-02 20:18:53,521 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_003_scene_left381213_018.rgbchw
+2026-12-02 20:18:53,544 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_004_scene_left381213_024.rgbchw
+2026-12-02 20:18:53,566 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_005_scene_left381213_031.rgbchw
+2026-12-02 20:18:53,588 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_006_scene_left381213_041.rgbchw
+2026-12-02 20:18:53,609 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_007_scene_left381213_050.rgbchw
+2026-12-02 20:18:53,634 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_008_scene_left381213_062.rgbchw
+2026-12-02 20:18:53,656 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_009_scene_left381213_072.rgbchw
+2026-12-02 20:18:53,678 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_010_scene_left381213_082.rgbchw
+2026-12-02 20:18:53,700 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_011_scene_left381213_094.rgbchw
+2026-12-02 20:18:53,724 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_012_scene_right2209253493_000.rgbchw
+2026-12-02 20:18:53,747 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_013_scene_right2209253493_007.rgbchw
+2026-12-02 20:18:53,769 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_014_scene_right2209253493_013.rgbchw
+2026-12-02 20:18:53,794 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_015_scene_right2209253493_020.rgbchw
+2026-12-02 20:18:53,818 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_016_scene_right2209253493_026.rgbchw
+2026-12-02 20:18:53,841 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_017_scene_right2209253493_033.rgbchw
+2026-12-02 20:18:53,864 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_018_scene_right2209253493_041.rgbchw
+2026-12-02 20:18:53,885 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_019_scene_right2209253493_051.rgbchw
+2026-12-02 20:18:53,908 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_020_scene_right2209253493_062.rgbchw
+2026-12-02 20:18:53,929 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_021_scene_right2209253493_075.rgbchw
+2026-12-02 20:18:53,951 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_022_scene_right2209253493_090.rgbchw
+2026-12-02 20:18:53,974 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_023_scene_right2209253493_112.rgbchw
+2026-12-02 20:18:54,000 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_024_scene_right407147_000.rgbchw
+2026-12-02 20:18:54,023 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_025_scene_right407147_009.rgbchw
+2026-12-02 20:18:54,047 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_026_scene_right407147_012.rgbchw
+2026-12-02 20:18:54,069 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_027_scene_right407147_016.rgbchw
+2026-12-02 20:18:54,094 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_028_scene_right407147_019.rgbchw
+2026-12-02 20:18:54,116 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_029_scene_right407147_023.rgbchw
+2026-12-02 20:18:54,139 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_030_scene_right407147_027.rgbchw
+2026-12-02 20:18:54,164 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_031_scene_right407147_031.rgbchw
+2026-12-02 20:18:54,186 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_032_scene_right407147_042.rgbchw
+2026-12-02 20:18:54,207 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_033_scene_right407147_064.rgbchw
+2026-12-02 20:18:54,229 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_034_scene_right407147_092.rgbchw
+2026-12-02 20:18:54,254 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_035_scene_right407147_132.rgbchw
+2026-12-02 20:18:54,275 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_036_archive_045.rgbchw
+2026-12-02 20:18:54,297 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_037_archive_051.rgbchw
+2026-12-02 20:18:54,319 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_038_archive_060.rgbchw
+2026-12-02 20:18:54,339 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_039_archive_070.rgbchw
+2026-12-02 20:18:54,363 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_040_archive_077.rgbchw
+2026-12-02 20:18:54,387 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_041_archive_084.rgbchw
+2026-12-02 20:18:54,411 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_042_archive_101.rgbchw
+2026-12-02 20:18:54,435 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_043_archive_109.rgbchw
+2026-12-02 20:18:54,461 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_044_archive_121.rgbchw
+2026-12-02 20:18:54,485 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_045_archive_157.rgbchw
+2026-12-02 20:18:54,510 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_046_archive_165.rgbchw
+2026-12-02 20:18:54,531 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_047_archive_174.rgbchw
+2026-12-02 20:18:54,555 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_048_archive_183.rgbchw
+2026-12-02 20:18:54,578 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_049_archive_189.rgbchw
+2026-12-02 20:18:54,600 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_050_archive_199.rgbchw
+2026-12-02 20:18:54,625 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_051_archive_001.rgbchw
+2026-12-02 20:18:54,647 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_052_archive_007.rgbchw
+2026-12-02 20:18:54,669 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_053_archive_017.rgbchw
+2026-12-02 20:18:54,692 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_dim_000_scene_left381213_000.rgbchw
+2026-12-02 20:18:54,717 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_dim_001_scene_left381213_008.rgbchw
+2026-12-02 20:18:54,740 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_dim_002_scene_left381213_012.rgbchw
+2026-12-02 20:18:54,762 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_dim_003_scene_left381213_018.rgbchw
+2026-12-02 20:18:54,784 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_dim_004_scene_left381213_024.rgbchw
+2026-12-02 20:18:54,807 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_dim_005_scene_left381213_031.rgbchw
+2026-12-02 20:18:54,830 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_dim_006_scene_left381213_041.rgbchw
+2026-12-02 20:18:54,852 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_dim_007_scene_left381213_050.rgbchw
+2026-12-02 20:18:54,875 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_dim_008_scene_left381213_062.rgbchw
+2026-12-02 20:18:54,900 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/cal_dim_009_scene_left381213_072.rgbchw
+2026-12-02 20:18:54,923 file: tool_utils.py func: tool_utils line No: 368 num of calibration data: 64
+2026-12-02 20:18:54,925 file: tool_utils.py func: tool_utils line No: 369 calibration data shape: (1, 3, 288, 384)
+2026-12-02 20:18:54,946 file: hb_mapper_makertbin.py func: hb_mapper_makertbin line No: 519 call build params:
+ {'march': 'bayes-e', 'save_model': True, 'name_prefix': 'green_mango_v2_bayese_384x288_nv12', 'input_dict': {'images': {'input_shape': [1, 3, 288, 384], 'expected_input_type': 'YUV444_128', 'original_input_type': 'RGB', 'original_input_layout': 'NCHW', 'scales': array([0.00392157], dtype=float32)}}, 'cali_dict': {'calibration_type': 'default', 'calibration_data': {'images': [array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         ...,
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.],
+         [-14., -14., -14., ..., -14., -14., -14.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32)]}}, 'hbdk_dict': {'hbdk_pass_through_params': '--O2 --core-num 1 --fast --jobs 4 ', 'input-source': {'images': 'pyramid', '_default_value': 'ddr'}}, 'node_dict': {}, 'check_mode': False}
+2026-12-02 20:18:54,959 file: build.py func: build line No: 36 Start to Horizon NN Model Convert.
+2026-12-02 20:18:54,960 file: model_debug.py func: model_debug line No: 61 Loading horizon_nn debug methods:[]
+2026-12-02 20:18:54,961 file: cali_dict_parser.py func: cali_dict_parser line No: 40 Parsing the calibration parameter
+2026-12-02 20:18:54,963 file: input_dict_parser.py func: input_dict_parser line No: 230 input images is from pyramid. Its layout is set to NHWC
+2026-12-02 20:18:54,964 file: build.py func: build line No: 146 The specified model compilation architecture: bayes-e.
+2026-12-02 20:18:54,965 file: build.py func: build line No: 148 The specified model compilation optimization parameters: [].
+2026-12-02 20:18:55,096 file: build.py func: build line No: 36 Start to prepare the onnx model.
+2026-12-02 20:18:55,097 file: utils.py func: utils line No: 53 Input ONNX Model Information:
+ONNX IR version:          6
+Opset version:            ['ai.onnx v11', 'horizon v1']
+Producer:                 pytorch v2.6.0
+Domain:                   None
+Model version:            None
+Graph input:
+    images:               shape=[1, 3, 288, 384], dtype=FLOAT32
+Graph output:
+    output0:              shape=[1, 5, 2268], dtype=FLOAT32
+2026-12-02 20:18:55,203 file: build.py func: build line No: 39 End to prepare the onnx model.
+2026-12-02 20:18:55,436 file: build.py func: build line No: 197 Saving model: green_mango_v2_bayese_384x288_nv12_original_float_model.onnx.
+2026-12-02 20:18:55,437 file: build.py func: build line No: 36 Start to optimize the model.
+2026-12-02 20:18:55,811 file: build.py func: build line No: 39 End to optimize the model.
+2026-12-02 20:18:55,885 file: build.py func: build line No: 197 Saving model: green_mango_v2_bayese_384x288_nv12_optimized_float_model.onnx.
+2026-12-02 20:18:55,886 file: build.py func: build line No: 36 Start to calibrate the model.
+2026-12-02 20:18:56,030 file: calibration_data_set.py func: calibration_data_set line No: 82 input name: images,  number_of_samples: 64
+2026-12-02 20:18:56,032 file: calibration_data_set.py func: calibration_data_set line No: 93 There are 64 samples in the calibration data set.
+2026-12-02 20:18:56,036 file: default_calibrater.py func: default_calibrater line No: 122 Run calibration model with default calibration method.
+2026-12-02 20:18:56,690 file: calibrater.py func: calibrater line No: 235 Calibration using batch 8
+2026-12-02 20:18:58,304 file: ort.py func: ort line No: 179 Reset batch_size=1 and execute forward again...
+2026-12-02 20:20:18,638 file: default_calibrater.py func: default_calibrater line No: 140 Select max-percentile:percentile=0.99995 method.
+2026-12-02 20:20:20,489 file: build.py func: build line No: 39 End to calibrate the model.
+2026-12-02 20:20:20,589 file: build.py func: build line No: 197 Saving model: green_mango_v2_bayese_384x288_nv12_calibrated_model.onnx.
+2026-12-02 20:20:20,590 file: build.py func: build line No: 36 Start to quantize the model.
+2026-12-02 20:20:22,276 file: build.py func: build line No: 39 End to quantize the model.
+2026-12-02 20:20:22,481 file: build.py func: build line No: 197 Saving model: green_mango_v2_bayese_384x288_nv12_quantized_model.onnx.
+2026-12-02 20:20:22,778 file: build.py func: build line No: 36 Start to compile the model with march bayes-e.
+2026-12-02 20:20:22,922 file: hybrid_build.py func: hybrid_build line No: 133 Compile submodel: main_graph_subgraph_0
+2026-12-02 20:20:23,116 file: hbdk_cc.py func: hbdk_cc line No: 115 hbdk-cc parameters:['--O2', '--core-num', '1', '--fast', '--jobs', '4', '--input-layout', 'NHWC', '--output-layout', 'NHWC', '--input-source', 'pyramid']
+2026-12-02 20:20:23,117 file: hbdk_cc.py func: hbdk_cc line No: 116 hbdk-cc command used:hbdk-cc -f hbir -m /tmp/tmpk3hfr4c2/main_graph_subgraph_0.hbir -o /tmp/tmpk3hfr4c2/main_graph_subgraph_0.hbm --march bayes-e --progressbar --O2 --core-num 1 --fast --jobs 4 --input-layout NHWC --output-layout NHWC --input-source pyramid
+2026-12-02 20:20:27,704 file: tool_utils.py func: tool_utils line No: 326 consumed time 4.5423
+2026-12-02 20:20:27,788 file: tool_utils.py func: tool_utils line No: 326 FPS=782.4, latency = 1278.1 us, DDR = 4160640 bytes   (see main_graph_subgraph_0.html)
+2026-12-02 20:20:27,790 file: hybrid_build.py func: hybrid_build line No: 133 Compile submodel: main_graph_subgraph_1
+2026-12-02 20:20:27,802 file: hbdk_cc.py func: hbdk_cc line No: 115 hbdk-cc parameters:['--O2', '--core-num', '1', '--fast', '--jobs', '4', '--input-layout', 'NHWC', '--output-layout', 'NHWC', '--input-source', 'ddr,ddr']
+2026-12-02 20:20:27,803 file: hbdk_cc.py func: hbdk_cc line No: 116 hbdk-cc command used:hbdk-cc -f hbir -m /tmp/tmpk3hfr4c2/main_graph_subgraph_1.hbir -o /tmp/tmpk3hfr4c2/main_graph_subgraph_1.hbm --march bayes-e --progressbar --O2 --core-num 1 --fast --jobs 4 --input-layout NHWC --output-layout NHWC --input-source ddr,ddr
+2026-12-02 20:20:28,177 file: tool_utils.py func: tool_utils line No: 326 consumed time 0.355148
+2026-12-02 20:20:28,228 file: tool_utils.py func: tool_utils line No: 326 FPS=1703.46, latency = 587.0 us, DDR = 483616 bytes   (see main_graph_subgraph_1.html)
+2026-12-02 20:20:28,328 file: build.py func: build line No: 39 End to compile the model with march bayes-e.
+2026-12-02 20:20:28,344 file: print_node_info.py func: print_node_info line No: 57 The converted model node information:
+================================================================================================================================
+Node                                                ON   Subgraph  Type          Cosine Similarity  Threshold   In/Out DataType  
+---------------------------------------------------------------------------------------------------------------------------------
+HZ_PREPROCESS_FOR_images                            BPU  id(0)     HzPreprocess  0.999972           127.000000  int8/int8        
+/model.0/conv/Conv                                  BPU  id(0)     Conv          0.999788           1.028289    int8/int8        
+/model.0/act/Mul                                    BPU  id(0)     HzSwish       0.998876           34.110386   int8/int8        
+/model.1/conv/Conv                                  BPU  id(0)     Conv          0.996488           31.528120   int8/int8        
+/model.1/act/Mul                                    BPU  id(0)     HzSwish       0.995279           89.867432   int8/int8        
+/model.2/cv1/conv/Conv                              BPU  id(0)     Conv          0.993469           78.895386   int8/int8        
+/model.2/cv1/act/Mul                                BPU  id(0)     HzSwish       0.989941           61.144955   int8/int8        
+/model.2/Split                                      BPU  id(0)     Split         0.991241           15.432082   int8/int8        
+/model.2/m.0/cv1/conv/Conv                          BPU  id(0)     Conv          0.986090           15.432082   int8/int8        
+/model.2/m.0/cv1/act/Mul                            BPU  id(0)     HzSwish       0.986026           27.287109   int8/int8        
+/model.2/m.0/cv2/conv/Conv                          BPU  id(0)     Conv          0.978185           16.624657   int8/int8        
+/model.2/m.0/cv2/act/Mul                            BPU  id(0)     HzSwish       0.983593           20.419994   int8/int8        
+UNIT_CONV_FOR_/model.2/m.0/Add                      BPU  id(0)     Conv          0.991241           15.432082   int8/int8        
+/model.2/Split_output_0_calibrated_Requantize       BPU  id(0)     HzRequantize                                 int8/int8        
+/model.2/Split_output_1_calibrated_Requantize       BPU  id(0)     HzRequantize                                 int8/int8        
+/model.2/Concat                                     BPU  id(0)     Concat        0.988953           15.432082   int8/int8        
+/model.2/cv2/conv/Conv                              BPU  id(0)     Conv          0.988297           17.216259   int8/int8        
+/model.2/cv2/act/Mul                                BPU  id(0)     HzSwish       0.989308           18.412525   int8/int8        
+/model.3/conv/Conv                                  BPU  id(0)     Conv          0.985051           7.649499    int8/int8        
+/model.3/act/Mul                                    BPU  id(0)     HzSwish       0.989545           6.448658    int8/int8        
+/model.4/cv1/conv/Conv                              BPU  id(0)     Conv          0.982791           5.395078    int8/int8        
+/model.4/cv1/act/Mul                                BPU  id(0)     HzSwish       0.985831           6.999661    int8/int8        
+/model.4/Split                                      BPU  id(0)     Split         0.993763           5.499372    int8/int8        
+/model.4/m.0/cv1/conv/Conv                          BPU  id(0)     Conv          0.988137           5.499372    int8/int8        
+/model.4/m.0/cv1/act/Mul                            BPU  id(0)     HzSwish       0.990952           4.721378    int8/int8        
+/model.4/m.0/cv2/conv/Conv                          BPU  id(0)     Conv          0.989712           3.698147    int8/int8        
+/model.4/m.0/cv2/act/Mul                            BPU  id(0)     HzSwish       0.990826           6.185935    int8/int8        
+UNIT_CONV_FOR_/model.4/m.0/Add                      BPU  id(0)     Conv          0.993763           5.499372    int8/int8        
+/model.4/m.1/cv1/conv/Conv                          BPU  id(0)     Conv          0.991593           5.537271    int8/int8        
+/model.4/m.1/cv1/act/Mul                            BPU  id(0)     HzSwish       0.988313           5.700811    int8/int8        
+/model.4/m.1/cv2/conv/Conv                          BPU  id(0)     Conv          0.991640           2.786311    int8/int8        
+/model.4/m.1/cv2/act/Mul                            BPU  id(0)     HzSwish       0.992925           7.653443    int8/int8        
+UNIT_CONV_FOR_/model.4/m.1/Add                      BPU  id(0)     Conv          0.994389           5.537271    int8/int8        
+/model.4/Split_output_0_calibrated_Requantize       BPU  id(0)     HzRequantize                                 int8/int8        
+/model.4/Split_output_1_calibrated_Requantize       BPU  id(0)     HzRequantize                                 int8/int8        
+/model.4/m.0/Add_output_0_calibrated_Requantize     BPU  id(0)     HzRequantize                                 int8/int8        
+/model.4/Concat                                     BPU  id(0)     Concat        0.993674           5.499372    int8/int8        
+/model.4/cv2/conv/Conv                              BPU  id(0)     Conv          0.983787           7.635876    int8/int8        
+/model.4/cv2/act/Mul                                BPU  id(0)     HzSwish       0.983317           7.234502    int8/int8        
+/model.5/conv/Conv                                  BPU  id(0)     Conv          0.985391           4.142968    int8/int8        
+/model.5/act/Mul                                    BPU  id(0)     HzSwish       0.981199           7.014572    int8/int8        
+/model.6/cv1/conv/Conv                              BPU  id(0)     Conv          0.974577           4.257067    int8/int8        
+/model.6/cv1/act/Mul                                BPU  id(0)     HzSwish       0.972959           10.635955   int8/int8        
+/model.6/Split                                      BPU  id(0)     Split         0.991783           5.222983    int8/int8        
+/model.6/m.0/cv1/conv/Conv                          BPU  id(0)     Conv          0.991184           5.222983    int8/int8        
+/model.6/m.0/cv1/act/Mul                            BPU  id(0)     HzSwish       0.982584           6.941133    int8/int8        
+/model.6/m.0/cv2/conv/Conv                          BPU  id(0)     Conv          0.991129           4.487861    int8/int8        
+/model.6/m.0/cv2/act/Mul                            BPU  id(0)     HzSwish       0.989224           6.613455    int8/int8        
+UNIT_CONV_FOR_/model.6/m.0/Add                      BPU  id(0)     Conv          0.991783           5.222983    int8/int8        
+/model.6/m.1/cv1/conv/Conv                          BPU  id(0)     Conv          0.994507           6.361973    int8/int8        
+/model.6/m.1/cv1/act/Mul                            BPU  id(0)     HzSwish       0.987774           7.305106    int8/int8        
+/model.6/m.1/cv2/conv/Conv                          BPU  id(0)     Conv          0.989638           5.195610    int8/int8        
+/model.6/m.1/cv2/act/Mul                            BPU  id(0)     HzSwish       0.990116           9.845496    int8/int8        
+UNIT_CONV_FOR_/model.6/m.1/Add                      BPU  id(0)     Conv          0.992553           6.361973    int8/int8        
+/model.6/Split_output_0_calibrated_Requantize       BPU  id(0)     HzRequantize                                 int8/int8        
+/model.6/Split_output_1_calibrated_Requantize       BPU  id(0)     HzRequantize                                 int8/int8        
+/model.6/m.0/Add_output_0_calibrated_Requantize     BPU  id(0)     HzRequantize                                 int8/int8        
+/model.6/Concat                                     BPU  id(0)     Concat        0.988085           5.222983    int8/int8        
+/model.6/cv2/conv/Conv                              BPU  id(0)     Conv          0.987741           7.314143    int8/int8        
+/model.6/cv2/act/Mul                                BPU  id(0)     HzSwish       0.984164           6.666740    int8/int8        
+/model.7/conv/Conv                                  BPU  id(0)     Conv          0.987355           3.986248    int8/int8        
+/model.7/act/Mul                                    BPU  id(0)     HzSwish       0.975772           7.285192    int8/int8        
+/model.8/cv1/conv/Conv                              BPU  id(0)     Conv          0.988025           6.570247    int8/int8        
+/model.8/cv1/act/Mul                                BPU  id(0)     HzSwish       0.983284           9.536676    int8/int8        
+/model.8/Split                                      BPU  id(0)     Split         0.984123           9.302317    int8/int8        
+/model.8/m.0/cv1/conv/Conv                          BPU  id(0)     Conv          0.992765           9.302317    int8/int8        
+/model.8/m.0/cv1/act/Mul                            BPU  id(0)     HzSwish       0.987351           8.139272    int8/int8        
+/model.8/m.0/cv2/conv/Conv                          BPU  id(0)     Conv          0.991991           6.672717    int8/int8        
+/model.8/m.0/cv2/act/Mul                            BPU  id(0)     HzSwish       0.989667           11.854134   int8/int8        
+UNIT_CONV_FOR_/model.8/m.0/Add                      BPU  id(0)     Conv          0.984123           9.302317    int8/int8        
+/model.8/Split_output_0_calibrated_Requantize       BPU  id(0)     HzRequantize                                 int8/int8        
+/model.8/Split_output_1_calibrated_Requantize       BPU  id(0)     HzRequantize                                 int8/int8        
+/model.8/Concat                                     BPU  id(0)     Concat        0.986311           9.302317    int8/int8        
+/model.8/cv2/conv/Conv                              BPU  id(0)     Conv          0.992830           10.437165   int8/int8        
+/model.8/cv2/act/Mul                                BPU  id(0)     HzSwish       0.987690           9.379968    int8/int8        
+/model.9/cv1/conv/Conv                              BPU  id(0)     Conv          0.996406           8.066848    int8/int8        
+/model.9/m/MaxPool                                  BPU  id(0)     MaxPool       0.998578           8.438172    int8/int8        
+/model.9/m_1/MaxPool                                BPU  id(0)     MaxPool       0.998848           8.438172    int8/int8        
+/model.9/m_2/MaxPool                                BPU  id(0)     MaxPool       0.998911           8.438172    int8/int8        
+/model.9/Concat                                     BPU  id(0)     Concat        0.998523           8.438172    int8/int8        
+/model.9/cv2/conv/Conv                              BPU  id(0)     Conv          0.997246           8.438172    int8/int8        
+/model.9/cv2/act/Mul                                BPU  id(0)     HzSwish       0.993307           9.016486    int8/int8        
+/model.10/Resize                                    BPU  id(0)     Resize        0.993310           4.475464    int8/int8        
+/model.10/Resize_output_0_calibrated_Requantize     BPU  id(0)     HzRequantize                                 int8/int8        
+...el.6/cv2/act/Mul_output_0_calibrated_Requantize  BPU  id(0)     HzRequantize                                 int8/int8        
+/model.11/Concat                                    BPU  id(0)     Concat        0.989707           4.475464    int8/int8        
+/model.12/cv1/conv/Conv                             BPU  id(0)     Conv          0.993708           4.418035    int8/int8        
+/model.12/cv1/act/Mul                               BPU  id(0)     HzSwish       0.992393           8.362256    int8/int8        
+/model.12/Split                                     BPU  id(0)     Split         0.993285           6.498186    int8/int8        
+/model.12/m.0/cv1/conv/Conv                         BPU  id(0)     Conv          0.995248           6.498186    int8/int8        
+/model.12/m.0/cv1/act/Mul                           BPU  id(0)     HzSwish       0.986211           8.090284    int8/int8        
+/model.12/m.0/cv2/conv/Conv                         BPU  id(0)     Conv          0.994013           4.188128    int8/int8        
+/model.12/m.0/cv2/act/Mul                           BPU  id(0)     HzSwish       0.992392           5.823083    int8/int8        
+/model.12/Split_output_0_calibrated_Requantize      BPU  id(0)     HzRequantize                                 int8/int8        
+/model.12/Split_output_1_calibrated_Requantize      BPU  id(0)     HzRequantize                                 int8/int8        
+/model.12/Concat                                    BPU  id(0)     Concat        0.992347           6.498186    int8/int8        
+/model.12/cv2/conv/Conv                             BPU  id(0)     Conv          0.995249           6.277469    int8/int8        
+/model.12/cv2/act/Mul                               BPU  id(0)     HzSwish       0.991670           8.238323    int8/int8        
+/model.13/Resize                                    BPU  id(0)     Resize        0.991653           6.692916    int8/int8        
+/model.13/Resize_output_0_calibrated_Requantize     BPU  id(0)     HzRequantize                                 int8/int8        
+...el.4/cv2/act/Mul_output_0_calibrated_Requantize  BPU  id(0)     HzRequantize                                 int8/int8        
+/model.14/Concat                                    BPU  id(0)     Concat        0.988419           6.692916    int8/int8        
+/model.15/cv1/conv/Conv                             BPU  id(0)     Conv          0.996677           6.415610    int8/int8        
+/model.15/cv1/act/Mul                               BPU  id(0)     HzSwish       0.997816           6.339153    int8/int8        
+/model.15/Split                                     BPU  id(0)     Split         0.998020           3.784508    int8/int8        
+/model.15/m.0/cv1/conv/Conv                         BPU  id(0)     Conv          0.995032           3.784508    int8/int8        
+/model.15/m.0/cv1/act/Mul                           BPU  id(0)     HzSwish       0.992460           4.779645    int8/int8        
+/model.15/m.0/cv2/conv/Conv                         BPU  id(0)     Conv          0.994429           3.360792    int8/int8        
+/model.15/m.0/cv2/act/Mul                           BPU  id(0)     HzSwish       0.996355           6.152625    int8/int8        
+/model.15/Split_output_0_calibrated_Requantize      BPU  id(0)     HzRequantize                                 int8/int8        
+/model.15/Split_output_1_calibrated_Requantize      BPU  id(0)     HzRequantize                                 int8/int8        
+/model.15/Concat                                    BPU  id(0)     Concat        0.997303           3.784508    int8/int8        
+/model.15/cv2/conv/Conv                             BPU  id(0)     Conv          0.995888           4.934457    int8/int8        
+/model.15/cv2/act/Mul                               BPU  id(0)     HzSwish       0.996205           6.780600    int8/int8        
+/model.16/conv/Conv                                 BPU  id(0)     Conv          0.994374           3.958117    int8/int8        
+/model.16/act/Mul                                   BPU  id(0)     HzSwish       0.990799           7.317838    int8/int8        
+/model.17/Concat                                    BPU  id(0)     Concat        0.991348           6.692916    int8/int8        
+/model.18/cv1/conv/Conv                             BPU  id(0)     Conv          0.993054           6.692916    int8/int8        
+/model.18/cv1/act/Mul                               BPU  id(0)     HzSwish       0.990277           8.244392    int8/int8        
+/model.18/Split                                     BPU  id(0)     Split         0.990543           6.861079    int8/int8        
+/model.18/m.0/cv1/conv/Conv                         BPU  id(0)     Conv          0.995521           6.861079    int8/int8        
+/model.18/m.0/cv1/act/Mul                           BPU  id(0)     HzSwish       0.986946           7.356287    int8/int8        
+/model.18/m.0/cv2/conv/Conv                         BPU  id(0)     Conv          0.992176           3.721282    int8/int8        
+/model.18/m.0/cv2/act/Mul                           BPU  id(0)     HzSwish       0.992435           7.769504    int8/int8        
+/model.18/Split_output_0_calibrated_Requantize      BPU  id(0)     HzRequantize                                 int8/int8        
+/model.18/Split_output_1_calibrated_Requantize      BPU  id(0)     HzRequantize                                 int8/int8        
+/model.18/Concat                                    BPU  id(0)     Concat        0.991271           6.861079    int8/int8        
+/model.18/cv2/conv/Conv                             BPU  id(0)     Conv          0.995867           6.617476    int8/int8        
+/model.18/cv2/act/Mul                               BPU  id(0)     HzSwish       0.993916           7.523823    int8/int8        
+/model.19/conv/Conv                                 BPU  id(0)     Conv          0.994374           4.873305    int8/int8        
+/model.19/act/Mul                                   BPU  id(0)     HzSwish       0.991918           6.457316    int8/int8        
+/model.20/Concat                                    BPU  id(0)     Concat        0.992591           4.475464    int8/int8        
+/model.21/cv1/conv/Conv                             BPU  id(0)     Conv          0.993538           4.475464    int8/int8        
+/model.21/cv1/act/Mul                               BPU  id(0)     HzSwish       0.990482           7.935797    int8/int8        
+/model.21/Split                                     BPU  id(0)     Split         0.993009           5.343009    int8/int8        
+/model.21/m.0/cv1/conv/Conv                         BPU  id(0)     Conv          0.997017           5.343009    int8/int8        
+/model.21/m.0/cv1/act/Mul                           BPU  id(0)     HzSwish       0.992642           8.437377    int8/int8        
+/model.21/m.0/cv2/conv/Conv                         BPU  id(0)     Conv          0.997175           4.476505    int8/int8        
+/model.21/m.0/cv2/act/Mul                           BPU  id(0)     HzSwish       0.995676           7.728133    int8/int8        
+/model.21/Split_output_0_calibrated_Requantize      BPU  id(0)     HzRequantize                                 int8/int8        
+/model.21/Split_output_1_calibrated_Requantize      BPU  id(0)     HzRequantize                                 int8/int8        
+/model.21/Concat                                    BPU  id(0)     Concat        0.992274           5.343009    int8/int8        
+/model.21/cv2/conv/Conv                             BPU  id(0)     Conv          0.997097           7.382699    int8/int8        
+/model.21/cv2/act/Mul                               BPU  id(0)     HzSwish       0.990842           7.685649    int8/int8        
+/model.22/cv2.0/cv2.0.0/conv/Conv                   BPU  id(0)     Conv          0.993766           3.958117    int8/int8        
+/model.22/cv2.0/cv2.0.0/act/Mul                     BPU  id(0)     HzSwish       0.992800           11.468137   int8/int8        
+/model.22/cv2.0/cv2.0.1/conv/Conv                   BPU  id(0)     Conv          0.991401           4.899796    int8/int8        
+/model.22/cv2.0/cv2.0.1/act/Mul                     BPU  id(0)     HzSwish       0.992121           20.028547   int8/int8        
+/model.22/cv2.0/cv2.0.2/Conv                        BPU  id(0)     Conv          0.997336           18.974548   int8/int32       
+/model.22/Reshape                                   CPU  --        Reshape       0.997336           --          float/float      
+/model.22/cv2.1/cv2.1.0/conv/Conv                   BPU  id(0)     Conv          0.990358           4.873305    int8/int8        
+/model.22/cv2.1/cv2.1.0/act/Mul                     BPU  id(0)     HzSwish       0.989720           11.115724   int8/int8        
+/model.22/cv2.1/cv2.1.1/conv/Conv                   BPU  id(0)     Conv          0.986375           7.130757    int8/int8        
+/model.22/cv2.1/cv2.1.1/act/Mul                     BPU  id(0)     HzSwish       0.988348           16.603807   int8/int8        
+/model.22/cv2.1/cv2.1.2/Conv                        BPU  id(0)     Conv          0.996118           16.583752   int8/int32       
+/model.22/Reshape_1                                 CPU  --        Reshape       0.996118           --          float/float      
+/model.22/cv2.2/cv2.2.0/conv/Conv                   BPU  id(0)     Conv          0.992299           5.047411    int8/int8        
+/model.22/cv2.2/cv2.2.0/act/Mul                     BPU  id(0)     HzSwish       0.992979           6.625716    int8/int8        
+/model.22/cv2.2/cv2.2.1/conv/Conv                   BPU  id(0)     Conv          0.987658           4.382851    int8/int8        
+/model.22/cv2.2/cv2.2.1/act/Mul                     BPU  id(0)     HzSwish       0.990476           11.847050   int8/int8        
+/model.22/cv2.2/cv2.2.2/Conv                        BPU  id(0)     Conv          0.997751           9.083391    int8/int32       
+/model.22/Reshape_2                                 CPU  --        Reshape       0.997751           --          float/float      
+/model.22/Concat                                    CPU  --        Concat        0.997097           --          float/float      
+/model.22/cv3.0/cv3.0.0/conv/Conv                   BPU  id(0)     Conv          0.992616           3.958117    int8/int8        
+/model.22/cv3.0/cv3.0.0/act/Mul                     BPU  id(0)     HzSwish       0.989074           8.360608    int8/int8        
+/model.22/cv3.0/cv3.0.1/conv/Conv                   BPU  id(0)     Conv          0.991462           7.350780    int8/int8        
+/model.22/cv3.0/cv3.0.1/act/Mul                     BPU  id(0)     HzSwish       0.992406           9.787888    int8/int8        
+/model.22/cv3.0/cv3.0.2/Conv                        BPU  id(0)     Conv          0.999672           8.971549    int8/int16       
+/model.22/cv3.1/cv3.1.0/conv/Conv                   BPU  id(0)     Conv          0.988484           4.873305    int8/int8        
+/model.22/cv3.1/cv3.1.0/act/Mul                     BPU  id(0)     HzSwish       0.981712           5.490950    int8/int8        
+/model.22/cv3.1/cv3.1.1/conv/Conv                   BPU  id(0)     Conv          0.992337           4.817519    int8/int8        
+/model.22/cv3.1/cv3.1.1/act/Mul                     BPU  id(0)     HzSwish       0.991430           6.615339    int8/int8        
+/model.22/cv3.1/cv3.1.2/Conv                        BPU  id(0)     Conv          0.999820           5.521407    int8/int16       
+/model.22/cv3.2/cv3.2.0/conv/Conv                   BPU  id(0)     Conv          0.996943           5.047411    int8/int8        
+/model.22/cv3.2/cv3.2.0/act/Mul                     BPU  id(0)     HzSwish       0.997034           3.697991    int8/int8        
+/model.22/cv3.2/cv3.2.1/conv/Conv                   BPU  id(0)     Conv          0.999311           3.208797    int8/int8        
+/model.22/cv3.2/cv3.2.1/act/Mul                     BPU  id(0)     HzSwish       0.999110           4.240958    int8/int8        
+/model.22/cv3.2/cv3.2.2/Conv                        BPU  id(0)     Conv          0.999999           4.105503    int8/int16       
+/model.22/Concat_1                                  BPU  id(0)     Concat        0.999719           14.775206   int16/int16      
+/model.22/dfl/Reshape                               CPU  --        Reshape       0.997097           --          float/float      
+/model.22/dfl/Transpose                             CPU  --        Transpose     0.997097           --          float/float      
+/model.22/dfl/Softmax                               CPU  --        Softmax       0.990452           --          float/float      
+/model.22/dfl/conv/Conv                             BPU  id(1)     Conv          0.997378           0.888979    int8/int8        
+/model.22/Slice                                     BPU  id(1)     Slice         0.997605           10.730534   int8/int8        
+/model.22/Slice_1                                   BPU  id(1)     Slice         0.997126           10.730534   int8/int8        
+/model.22/Sub                                       BPU  id(1)     Sub           0.999877           47.500000   int8/int8        
+UNIT_CONV_FOR_/model.22/Add_1                       BPU  id(1)     Conv          0.997126           10.730534   int8/int8        
+UNIT_CONV_FOR_/model.22/Add_2                       BPU  id(1)     Conv          0.999877           47.030663   int8/int8        
+/model.22/Div_1_mul                                 BPU  id(1)     Conv          0.999942           95.034752   int8/int8        
+/model.22/Sub_1                                     BPU  id(1)     Sub           0.998033           49.468555   int8/int8        
+/model.22/Concat_2                                  BPU  id(1)     Concat        0.999767           47.499115   int8/int8        
+/model.22/Mul_2                                     BPU  id(1)     Mul           0.999622           47.499115   int8/int16       
+/model.22/Sigmoid                                   BPU  id(0)     Sigmoid       0.996060           14.775206   int16/int16      
+/model.22/Sigmoid_output_0_calibrated_Requantize    BPU  id(0)     HzRequantize                                 int16/int16      
+/model.22/Concat_3                                  BPU  id(1)     Concat        0.999622           380.050964  int16/int16
+2026-12-02 20:20:28,346 file: build.py func: build line No: 408 The quantify model output:
+=====================================================================================
+Node                Cosine Similarity  L1 Distance  L2 Distance  Chebyshev Distance  
+-------------------------------------------------------------------------------------
+/model.22/Concat_3  0.999622           2.286922     0.035926     45.483322
+2026-12-02 20:20:28,348 file: build.py func: build line No: 39 End to Horizon NN Model Convert.
+2026-12-02 20:20:28,475 file: hb_mapper_makertbin.py func: hb_mapper_makertbin line No: 601 start convert to *.bin file....
+2026-12-02 20:20:28,498 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4327 ONNX model output num : 1
+2026-12-02 20:20:28,500 file: layout_util.py func: layout_util line No: 15 set_featuremap_layout start
+2026-12-02 20:20:28,502 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4061 model_deps_info: {'hb_mapper_version': '1.23.8', 'hbdk_version': '3.49.14', 'hbdk_runtime_version': ' 3.15.54.0', 'horizon_nn_version': '1.0.6.3', 'onnx_model': '/work/bpu/green_mango_v2_384x288_opset11.onnx', 'march': 'bayes-e', 'layer_out_dump': False, 'log_level': 'DEBUG', 'working_dir': '/work/bpu/compiled', 'model_prefix': 'green_mango_v2_bayese_384x288_nv12', 'input_names': ['images'], 'input_type_rt': ['nv12'], 'input_space_and_range': ['regular'], 'input_type_train': ['rgb'], 'input_layout_rt': [''], 'input_layout_train': ['NCHW'], 'norm_type': ['data_scale'], 'scale_value': ['0.00392156862745098,'], 'mean_value': [''], 'input_shape': ['1x3x288x384'], 'input_batch': [], 'cal_dir': ['/work/bpu/calibration_rgb_f32'], 'cal_data_type': ['float32'], 'preprocess_on': False, 'calibration_type': 'default', 'per_channel': 'False', 'hbdk_params': {'hbdk_pass_through_params': '--O2 --core-num 1 --fast --jobs 4 ', 'input-source': {'images': 'pyramid', '_default_value': 'ddr'}}, 'debug': False, 'compile_mode': 'latency'}
+2026-12-02 20:20:28,503 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4184 ############# model deps info #############
+2026-12-02 20:20:28,503 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4185 hb_mapper version   : 1.23.8
+2026-12-02 20:20:28,504 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4188 hbdk version        : 3.49.14
+2026-12-02 20:20:28,505 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4190 hbdk runtime version: 3.15.54.0
+2026-12-02 20:20:28,506 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4193 horizon_nn version  : 1.0.6.3
+2026-12-02 20:20:28,507 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4197 ############# model_parameters info #############
+2026-12-02 20:20:28,508 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4203 onnx_model          : /work/bpu/green_mango_v2_384x288_opset11.onnx
+2026-12-02 20:20:28,509 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4204 BPU march           : bayes-e
+2026-12-02 20:20:28,509 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4205 layer_out_dump      : False
+2026-12-02 20:20:28,510 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4206 log_level           : DEBUG
+2026-12-02 20:20:28,511 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4207 working dir         : /work/bpu/compiled
+2026-12-02 20:20:28,511 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4208 output_model_file_prefix: green_mango_v2_bayese_384x288_nv12
+2026-12-02 20:20:28,512 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4229 ############# input_parameters info #############
+2026-12-02 20:20:28,513 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4247 ------------------------------------------
+2026-12-02 20:20:28,513 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4249 ---------input info : images ---------
+2026-12-02 20:20:28,514 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4250 input_name          : images
+2026-12-02 20:20:28,515 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4251 input_type_rt       : nv12
+2026-12-02 20:20:28,516 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4253 input_space&range   : regular
+2026-12-02 20:20:28,517 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4255 input_layout_rt     : None
+2026-12-02 20:20:28,517 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4256 input_type_train    : rgb
+2026-12-02 20:20:28,518 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4257 input_layout_train  : NCHW
+2026-12-02 20:20:28,519 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4258 norm_type           : data_scale
+2026-12-02 20:20:28,519 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4259 input_shape         : 1x3x288x384
+2026-12-02 20:20:28,520 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4267 scale_value         : 0.00392156862745098,
+2026-12-02 20:20:28,521 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4269 cal_data_dir        : /work/bpu/calibration_rgb_f32
+2026-12-02 20:20:28,522 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4271 cal_data_type       : float32
+2026-12-02 20:20:28,523 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4272 ---------input info : images end -------
+2026-12-02 20:20:28,524 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4273 ------------------------------------------
+2026-12-02 20:20:28,525 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4275 ############# calibration_parameters info #############
+2026-12-02 20:20:28,526 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4276 preprocess_on       : False
+2026-12-02 20:20:28,526 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4277 calibration_type:   : default
+2026-12-02 20:20:28,527 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4285 per_channel         : False
+2026-12-02 20:20:28,528 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4304 ############# compiler_parameters info #############
+2026-12-02 20:20:28,529 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4306 debug               : False
+2026-12-02 20:20:28,529 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4308 compile_mode        : latency
+2026-12-02 20:20:28,530 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4311 hbdk_pass_through_params: --O2 --core-num 1 --fast --jobs 4
+2026-12-02 20:20:28,531 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4311 input-source        : {'images': 'pyramid', '_default_value': 'ddr'}
+2026-12-02 20:20:28,555 file: hb_mapper_makertbin.py func: hb_mapper_makertbin line No: 783 Convert to runtime bin file successfully!
+2026-12-02 20:20:28,556 file: hb_mapper_makertbin.py func: hb_mapper_makertbin line No: 784 End Model Convert

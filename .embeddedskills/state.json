@@ -1,0 +1,46 @@
+{
+  "last_build": {
+    "provider": "keil",
+    "action": "build",
+    "project": "工程/F407_直行测试_CAN1/MDK-ARM/F407_Six_Furrows.uvprojx",
+    "target": "F407_Six_Furrows",
+    "log_dir": "工程/F407_直行测试_CAN1/Build/can1-1mbit",
+    "artifacts": {
+      "axf_file": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES/F407_Six_Furrows.axf",
+      "hex_file": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES/F407_Six_Furrows.hex",
+      "flash_file": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES/F407_Six_Furrows.hex",
+      "debug_file": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES/F407_Six_Furrows.axf",
+      "output_dir": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES",
+      "log_file": "工程/F407_直行测试_CAN1/Build/can1-1mbit/r31.45-build.log"
+    },
+    "axf_file": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES/F407_Six_Furrows.axf",
+    "hex_file": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES/F407_Six_Furrows.hex",
+    "flash_file": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES/F407_Six_Furrows.hex",
+    "debug_file": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES/F407_Six_Furrows.axf",
+    "output_dir": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES",
+    "log_file": "工程/F407_直行测试_CAN1/Build/can1-1mbit/r31.45-build.log",
+    "timestamp": "2026-12-06T11:52:33+08:00"
+  },
+  "last_flash": {
+    "provider": "keil",
+    "action": "flash",
+    "project": "工程/F407_直行测试_CAN1/MDK-ARM/F407_Six_Furrows.uvprojx",
+    "target": "F407_Six_Furrows",
+    "log_dir": "工程/F407_直行测试_CAN1/Build/can1-1mbit",
+    "artifacts": {
+      "axf_file": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES/F407_Six_Furrows.axf",
+      "hex_file": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES/F407_Six_Furrows.hex",
+      "flash_file": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES/F407_Six_Furrows.hex",
+      "debug_file": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES/F407_Six_Furrows.axf",
+      "output_dir": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES",
+      "log_file": "工程/F407_直行测试_CAN1/Build/can1-1mbit/r31.45-flash.log"
+    },
+    "axf_file": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES/F407_Six_Furrows.axf",
+    "hex_file": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES/F407_Six_Furrows.hex",
+    "flash_file": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES/F407_Six_Furrows.hex",
+    "debug_file": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES/F407_Six_Furrows.axf",
+    "output_dir": "工程/F407_直行测试_CAN1/Build/Course_R31_33_RIDGES",
+    "log_file": "工程/F407_直行测试_CAN1/Build/can1-1mbit/r31.45-flash.log",
+    "timestamp": "2026-12-06T11:53:23+08:00"
+  }
+}

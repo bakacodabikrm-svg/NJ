@@ -1,0 +1,11 @@
+{
+  "started_epoch_s": 1796130425.820132,
+  "ended_epoch_s": 1796130430.8254411,
+  "frame_count": 149,
+  "first_sequence": 49123,
+  "last_sequence": 49271,
+  "model": "yolo26n_scene_bayese_288x160_nv12.bin",
+  "backend": "bpu",
+  "median_reported_fps": 29.71,
+  "annotated_sequence": 49124
+}

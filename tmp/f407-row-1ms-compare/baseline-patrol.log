@@ -1,0 +1,7 @@
+Assertion failed: row_observing(sim_ms) && arc.row.speed<110.f && patrol.phase==RW_SCOUT && arm_calls==calls_at_speed, file test_row_patrol.c, line 670
+Traceback (most recent call last):
+  File "D:\NJ\tmp\f407-row-1ms-compare\firmware\Tests\run.py", line 80, in <module>
+    subprocess.run([exe, *args], cwd=work, check=True)
+  File "D:\anaconda3\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '[WindowsPath('C:/Users/ljr/AppData/Local/Temp/straight_can_koqtsny_/firmware/Course/check.exe')]' returned non-zero exit status 3221226505.

@@ -1,0 +1,1018 @@
+2026-12-01 13:29:47,268 file: tool_utils.py func: tool_utils line No: 77 log will be stored in /work/bpu/hb_mapper_makertbin.log
+2026-12-01 13:29:47,269 file: hb_mapper.py func: hb_mapper line No: 132 Start hb_mapper....
+2026-12-01 13:29:47,270 file: hb_mapper.py func: hb_mapper line No: 133 hbdk version 3.49.14
+2026-12-01 13:29:47,271 file: hb_mapper.py func: hb_mapper line No: 134 horizon_nn version 1.0.6.3
+2026-12-01 13:29:47,271 file: hb_mapper.py func: hb_mapper line No: 135 hb_mapper version 1.23.8
+2026-12-01 13:29:47,272 file: hb_mapper_makertbin.py func: hb_mapper_makertbin line No: 530 Start Model Convert....
+2026-12-01 13:29:47,278 file: mapper_conf_parser.py func: mapper_conf_parser line No: 105 validating model_parameters...
+2026-12-01 13:29:47,279 file: mapper_conf_parser.py func: mapper_conf_parser line No: 1347 Using abs path /work/bpu/yolo26n_scene_raw_288x160_opset11.onnx
+2026-12-01 13:29:47,282 file: mapper_conf_parser.py func: mapper_conf_parser line No: 260 Using onnx model file: /work/bpu/yolo26n_scene_raw_288x160_opset11.onnx
+2026-12-01 13:29:47,350 file: onnx_parser.py func: onnx_parser line No: 39 Model input names: ['images']
+2026-12-01 13:29:47,352 file: mapper_conf_parser.py func: mapper_conf_parser line No: 264 Model has 1 inputs according to model file
+2026-12-01 13:29:47,353 file: mapper_conf_parser.py func: mapper_conf_parser line No: 1347 Using abs path /work/bpu/compiled
+2026-12-01 13:29:47,354 file: mapper_conf_parser.py func: mapper_conf_parser line No: 438 node_dict: {self.node_dict}
+2026-12-01 13:29:47,355 file: mapper_conf_parser.py func: mapper_conf_parser line No: 119 validating model_parameters finished
+2026-12-01 13:29:47,355 file: mapper_conf_parser.py func: mapper_conf_parser line No: 123 validating input_parameters...
+2026-12-01 13:29:47,356 file: mapper_conf_parser.py func: mapper_conf_parser line No: 536 Model input shape not given in yaml_file, using shape from model file: [[1, 3, 160, 288]]
+2026-12-01 13:29:47,357 file: mapper_conf_parser.py func: mapper_conf_parser line No: 639 nv12 input type rt received.
+2026-12-01 13:29:47,359 file: mapper_conf_parser.py func: mapper_conf_parser line No: 135 validating input_parameters finished
+2026-12-01 13:29:47,360 file: mapper_conf_parser.py func: mapper_conf_parser line No: 139 validating calibration_parameters...
+2026-12-01 13:29:47,360 file: mapper_conf_parser.py func: mapper_conf_parser line No: 1347 Using abs path /work/bpu/calibration_rgb_f32
+2026-12-01 13:29:47,362 file: mapper_conf_parser.py func: mapper_conf_parser line No: 1013 The calibration dir name suffix is the same as the value float32 of the cal_data_type parameter and will be read with the value of cal_data_type.
+2026-12-01 13:29:47,363 file: mapper_conf_parser.py func: mapper_conf_parser line No: 155 validating calibration_parameters finished
+2026-12-01 13:29:47,364 file: mapper_conf_parser.py func: mapper_conf_parser line No: 159 validating custom_op...
+2026-12-01 13:29:47,364 file: mapper_conf_parser.py func: mapper_conf_parser line No: 1076 custom_op does not exist, skipped
+2026-12-01 13:29:47,365 file: mapper_conf_parser.py func: mapper_conf_parser line No: 165 validating custom_op finished
+2026-12-01 13:29:47,366 file: mapper_conf_parser.py func: mapper_conf_parser line No: 168 validating compiler_parameters...
+2026-12-01 13:29:47,367 file: mapper_conf_parser.py func: mapper_conf_parser line No: 1157 Input node images's input_source not set, it will be set to pyramid by default
+2026-12-01 13:29:47,367 file: mapper_conf_parser.py func: mapper_conf_parser line No: 183 validating compiler_parameters finished
+2026-12-01 13:29:47,368 file: mapper_conf_parser.py func: mapper_conf_parser line No: 187 validating deprecated parameters...
+2026-12-01 13:29:47,369 file: mapper_conf_parser.py func: mapper_conf_parser line No: 193 validating deprecated parameters finished
+2026-12-01 13:29:47,370 file: hb_mapper_makertbin.py func: hb_mapper_makertbin line No: 54 Dump config:
+2026-12-01 13:29:47,371 file: hb_mapper_makertbin.py func: hb_mapper_makertbin line No: 55 calibration_parameters:
+  cal_data_dir: calibration_rgb_f32
+  cal_data_type: float32
+  calibration_type: default
+compiler_parameters:
+  compile_mode: latency
+  debug: false
+  jobs: 4
+  optimize_level: O2
+input_parameters:
+  input_layout_train: NCHW
+  input_name: images
+  input_type_rt: nv12
+  input_type_train: rgb
+  norm_type: data_scale
+  scale_value: '0.00392156862745098'
+model_parameters:
+  layer_out_dump: false
+  march: bayes-e
+  onnx_model: yolo26n_scene_raw_288x160_opset11.onnx
+  output_model_file_prefix: yolo26n_scene_bayese_288x160_nv12
+  working_dir: compiled
+
+2026-12-01 13:29:47,374 file: hb_mapper_makertbin.py func: hb_mapper_makertbin line No: 60 input 'images' : original model shape: [1, 3, 160, 288]
+2026-12-01 13:29:47,380 file: loader.py func: loader line No: 204 *******************************************
+2026-12-01 13:29:47,381 file: loader.py func: loader line No: 205 First calibration picture name: left381213_000.rgbchw
+2026-12-01 13:29:47,382 file: loader.py func: loader line No: 207 First calibration picture md5:
+2026-12-01 13:29:47,401 file: loader.py func: loader line No: 211 *******************************************
+2026-12-01 13:29:47,405 file: loader.py func: loader line No: 282 created RawImageDirLoader of shape:[1, 3, 160, 288]
+2026-12-01 13:29:47,406 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/left381213_000.rgbchw
+2026-12-01 13:29:47,419 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/left381213_008.rgbchw
+2026-12-01 13:29:47,432 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/left381213_012.rgbchw
+2026-12-01 13:29:47,446 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/left381213_018.rgbchw
+2026-12-01 13:29:47,458 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/left381213_024.rgbchw
+2026-12-01 13:29:47,471 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/left381213_031.rgbchw
+2026-12-01 13:29:47,483 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/left381213_041.rgbchw
+2026-12-01 13:29:47,494 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/left381213_050.rgbchw
+2026-12-01 13:29:47,506 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/left381213_062.rgbchw
+2026-12-01 13:29:47,518 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/left381213_072.rgbchw
+2026-12-01 13:29:47,530 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/left381213_082.rgbchw
+2026-12-01 13:29:47,541 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/left381213_094.rgbchw
+2026-12-01 13:29:47,556 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/right2209253493_000.rgbchw
+2026-12-01 13:29:47,569 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/right2209253493_007.rgbchw
+2026-12-01 13:29:47,581 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/right2209253493_013.rgbchw
+2026-12-01 13:29:47,594 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/right2209253493_020.rgbchw
+2026-12-01 13:29:47,608 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/right2209253493_026.rgbchw
+2026-12-01 13:29:47,622 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/right2209253493_033.rgbchw
+2026-12-01 13:29:47,635 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/right2209253493_041.rgbchw
+2026-12-01 13:29:47,650 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/right2209253493_051.rgbchw
+2026-12-01 13:29:47,664 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/right2209253493_062.rgbchw
+2026-12-01 13:29:47,679 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/right2209253493_075.rgbchw
+2026-12-01 13:29:47,693 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/right2209253493_090.rgbchw
+2026-12-01 13:29:47,708 file: loader.py func: loader line No: 287 Read raw file: /work/bpu/calibration_rgb_f32/right2209253493_112.rgbchw
+2026-12-01 13:29:47,721 file: tool_utils.py func: tool_utils line No: 368 num of calibration data: 24
+2026-12-01 13:29:47,722 file: tool_utils.py func: tool_utils line No: 369 calibration data shape: (1, 3, 160, 288)
+2026-12-01 13:29:47,733 file: hb_mapper_makertbin.py func: hb_mapper_makertbin line No: 519 call build params:
+ {'march': 'bayes-e', 'save_model': True, 'name_prefix': 'yolo26n_scene_bayese_288x160_nv12', 'input_dict': {'images': {'input_shape': [1, 3, 160, 288], 'expected_input_type': 'YUV444_128', 'original_input_type': 'RGB', 'original_input_layout': 'NCHW', 'scales': array([0.00392157], dtype=float32)}}, 'cali_dict': {'calibration_type': 'default', 'calibration_data': {'images': [array([[[[-14., -14., -45., ..., -32., -14., -14.],
+         [-14., -14., -88., ..., -36., -14., -14.],
+         [-14., -14., -54., ..., -37., -14., -14.],
+         ...,
+         [-14., -14.,   0., ...,   0., -14., -14.],
+         [-14., -14.,  -2., ...,   1., -14., -14.],
+         [-14., -14.,  -2., ...,  -1., -14., -14.]],
+
+        [[  0.,   0.,  -1., ...,   2.,   0.,   0.],
+         [  0.,   0.,  -1., ...,   2.,   0.,   0.],
+         [  0.,   0.,   1., ...,   2.,   0.,   0.],
+         ...,
+         [  0.,   0.,   8., ...,   7.,   0.,   0.],
+         [  0.,   0.,   7., ...,   6.,   0.,   0.],
+         [  0.,   0.,   7., ...,   6.,   0.,   0.]],
+
+        [[  0.,   0.,   4., ...,   5.,   0.,   0.],
+         [  0.,   0.,   4., ...,   5.,   0.,   0.],
+         [  0.,   0.,   5., ...,   4.,   0.,   0.],
+         ...,
+         [  0.,   0.,   4., ...,   2.,   0.,   0.],
+         [  0.,   0.,   4., ...,   0.,   0.,   0.],
+         [  0.,   0.,   4., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -42., ..., -29., -14., -14.],
+         [-14., -14., -84., ..., -33., -14., -14.],
+         [-14., -14., -52., ..., -39., -14., -14.],
+         ...,
+         [-14., -14.,   1., ...,   1., -14., -14.],
+         [-14., -14.,  -1., ...,   2., -14., -14.],
+         [-14., -14.,   0., ...,   4., -14., -14.]],
+
+        [[  0.,   0.,  -1., ...,   2.,   0.,   0.],
+         [  0.,   0.,  -1., ...,   2.,   0.,   0.],
+         [  0.,   0.,   1., ...,   1.,   0.,   0.],
+         ...,
+         [  0.,   0.,  10., ...,  10.,   0.,   0.],
+         [  0.,   0.,   9., ...,   9.,   0.,   0.],
+         [  0.,   0.,   9., ...,   9.,   0.,   0.]],
+
+        [[  0.,   0.,   4., ...,   5.,   0.,   0.],
+         [  0.,   0.,   4., ...,   5.,   0.,   0.],
+         [  0.,   0.,   4., ...,   5.,   0.,   0.],
+         ...,
+         [  0.,   0.,  -1., ...,   2.,   0.,   0.],
+         [  0.,   0.,   2., ...,   2.,   0.,   0.],
+         [  0.,   0.,   2., ...,   2.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -51., ..., -25., -14., -14.],
+         [-14., -14., -67., ..., -28., -14., -14.],
+         [-14., -14., -57., ..., -33., -14., -14.],
+         ...,
+         [-14., -14.,   0., ...,  13., -14., -14.],
+         [-14., -14.,   1., ...,  10., -14., -14.],
+         [-14., -14.,  -2., ...,  12., -14., -14.]],
+
+        [[  0.,   0.,  -1., ...,   2.,   0.,   0.],
+         [  0.,   0.,  -1., ...,   2.,   0.,   0.],
+         [  0.,   0.,   0., ...,   2.,   0.,   0.],
+         ...,
+         [  0.,   0.,  12., ...,   6.,   0.,   0.],
+         [  0.,   0.,  11., ...,   7.,   0.,   0.],
+         [  0.,   0.,  11., ...,   7.,   0.,   0.]],
+
+        [[  0.,   0.,   1., ...,   8.,   0.,   0.],
+         [  0.,   0.,   1., ...,   8.,   0.,   0.],
+         [  0.,   0.,   5., ...,   7.,   0.,   0.],
+         ...,
+         [  0.,   0.,   4., ...,   4.,   0.,   0.],
+         [  0.,   0.,   4., ...,   2.,   0.,   0.],
+         [  0.,   0.,   4., ...,   2.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14.,  52., ..., -21., -14., -14.],
+         [-14., -14.,  49., ..., -26., -14., -14.],
+         [-14., -14.,  51., ..., -30., -14., -14.],
+         ...,
+         [-14., -14.,  -4., ...,   6., -14., -14.],
+         [-14., -14.,  -4., ...,   7., -14., -14.],
+         [-14., -14.,  -5., ...,   2., -14., -14.]],
+
+        [[  0.,   0., -35., ...,   3.,   0.,   0.],
+         [  0.,   0., -35., ...,   3.,   0.,   0.],
+         [  0.,   0., -37., ...,   2.,   0.,   0.],
+         ...,
+         [  0.,   0.,  10., ...,   9.,   0.,   0.],
+         [  0.,   0.,   7., ...,  10.,   0.,   0.],
+         [  0.,   0.,   7., ...,  10.,   0.,   0.]],
+
+        [[  0.,   0.,  -8., ...,   6.,   0.,   0.],
+         [  0.,   0.,  -8., ...,   6.,   0.,   0.],
+         [  0.,   0.,  -6., ...,   5.,   0.,   0.],
+         ...,
+         [  0.,   0.,   3., ...,   2.,   0.,   0.],
+         [  0.,   0.,   3., ...,   2.,   0.,   0.],
+         [  0.,   0.,   3., ...,   2.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -54., ..., -41., -14., -14.],
+         [-14., -14., -25., ..., -41., -14., -14.],
+         [-14., -14., -19., ..., -46., -14., -14.],
+         ...,
+         [-14., -14.,  -1., ...,   7., -14., -14.],
+         [-14., -14.,  -2., ...,   2., -14., -14.],
+         [-14., -14.,  -1., ...,  -1., -14., -14.]],
+
+        [[  0.,   0.,  -4., ...,   2.,   0.,   0.],
+         [  0.,   0.,  -4., ...,   2.,   0.,   0.],
+         [  0.,   0.,  -3., ...,   2.,   0.,   0.],
+         ...,
+         [  0.,   0.,   8., ...,   7.,   0.,   0.],
+         [  0.,   0.,   8., ...,   8.,   0.,   0.],
+         [  0.,   0.,   8., ...,   8.,   0.,   0.]],
+
+        [[  0.,   0.,   9., ...,   8.,   0.,   0.],
+         [  0.,   0.,   9., ...,   8.,   0.,   0.],
+         [  0.,   0.,   7., ...,   8.,   0.,   0.],
+         ...,
+         [  0.,   0.,   5., ...,   1.,   0.,   0.],
+         [  0.,   0.,   5., ...,   4.,   0.,   0.],
+         [  0.,   0.,   5., ...,   4.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14.,   0., ..., -73., -14., -14.],
+         [-14., -14.,   1., ..., -29., -14., -14.],
+         [-14., -14.,  12., ..., -38., -14., -14.],
+         ...,
+         [-14., -14., -19., ...,  11., -14., -14.],
+         [-14., -14., -26., ...,   7., -14., -14.],
+         [-14., -14., -24., ...,   8., -14., -14.]],
+
+        [[  0.,   0., -17., ...,  -7.,   0.,   0.],
+         [  0.,   0., -17., ...,  -7.,   0.,   0.],
+         [  0.,   0., -22., ...,  -6.,   0.,   0.],
+         ...,
+         [  0.,   0.,   4., ...,   6.,   0.,   0.],
+         [  0.,   0.,   5., ...,   5.,   0.,   0.],
+         [  0.,   0.,   5., ...,   5.,   0.,   0.]],
+
+        [[  0.,   0.,   3., ...,   9.,   0.,   0.],
+         [  0.,   0.,   3., ...,   9.,   0.,   0.],
+         [  0.,   0.,  -1., ...,  12.,   0.,   0.],
+         ...,
+         [  0.,   0.,   1., ...,   1.,   0.,   0.],
+         [  0.,   0.,   4., ...,   0.,   0.,   0.],
+         [  0.,   0.,   4., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14.,  32., ...,  27., -14., -14.],
+         [-14., -14.,  25., ...,   2., -14., -14.],
+         [-14., -14.,  19., ..., -14., -14., -14.],
+         ...,
+         [-14., -14.,   2., ...,  -9., -14., -14.],
+         [-14., -14.,   4., ...,  -9., -14., -14.],
+         [-14., -14.,   7., ...,  -9., -14., -14.]],
+
+        [[  0.,   0.,  -3., ...,  -3.,   0.,   0.],
+         [  0.,   0.,  -3., ...,  -3.,   0.,   0.],
+         [  0.,   0.,  -3., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   2., ...,  -1.,   0.,   0.],
+         [  0.,   0.,   2., ...,  -1.,   0.,   0.],
+         [  0.,   0.,   2., ...,  -1.,   0.,   0.]],
+
+        [[  0.,   0.,   6., ...,   6.,   0.,   0.],
+         [  0.,   0.,   6., ...,   6.,   0.,   0.],
+         [  0.,   0.,   5., ...,   6.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   2.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14.,  -1., ..., -20., -14., -14.],
+         [-14., -14.,   9., ..., -24., -14., -14.],
+         [-14., -14.,  -7., ..., -35., -14., -14.],
+         ...,
+         [-14., -14.,   4., ...,  -3., -14., -14.],
+         [-14., -14.,   6., ...,  -3., -14., -14.],
+         [-14., -14.,   6., ...,  -7., -14., -14.]],
+
+        [[  0.,   0.,  -3., ..., -20.,   0.,   0.],
+         [  0.,   0.,  -3., ..., -20.,   0.,   0.],
+         [  0.,   0., -10., ..., -19.,   0.,   0.],
+         ...,
+         [  0.,   0.,   3., ...,   1.,   0.,   0.],
+         [  0.,   0.,   2., ...,  -1.,   0.,   0.],
+         [  0.,   0.,   2., ...,  -1.,   0.,   0.]],
+
+        [[  0.,   0.,   1., ...,  17.,   0.,   0.],
+         [  0.,   0.,   1., ...,  17.,   0.,   0.],
+         [  0.,   0.,   7., ...,  17.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   2.,   0.,   0.],
+         [  0.,   0.,   2., ...,   1.,   0.,   0.],
+         [  0.,   0.,   2., ...,   1.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -11., ..., -38., -14., -14.],
+         [-14., -14., -10., ..., -21., -14., -14.],
+         [-14., -14., -12., ..., -43., -14., -14.],
+         ...,
+         [-14., -14.,  14., ...,   7., -14., -14.],
+         [-14., -14.,  18., ...,   5., -14., -14.],
+         [-14., -14.,  18., ...,  -1., -14., -14.]],
+
+        [[  0.,   0., -24., ...,  -9.,   0.,   0.],
+         [  0.,   0., -24., ...,  -9.,   0.,   0.],
+         [  0.,   0., -25., ..., -27.,   0.,   0.],
+         ...,
+         [  0.,   0.,   8., ...,   2.,   0.,   0.],
+         [  0.,   0.,   5., ...,   0.,   0.,   0.],
+         [  0.,   0.,   5., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,  24., ...,  22.,   0.,   0.],
+         [  0.,   0.,  24., ...,  22.,   0.,   0.],
+         [  0.,   0.,  22., ...,  32.,   0.,   0.],
+         ...,
+         [  0.,   0.,   2., ...,   4.,   0.,   0.],
+         [  0.,   0.,   1., ...,   4.,   0.,   0.],
+         [  0.,   0.,   1., ...,   4.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -61., ..., -12., -14., -14.],
+         [-14., -14., -66., ..., -15., -14., -14.],
+         [-14., -14., -65., ..., -25., -14., -14.],
+         ...,
+         [-14., -14.,   4., ...,  34., -14., -14.],
+         [-14., -14.,   3., ...,  29., -14., -14.],
+         [-14., -14.,   2., ...,  24., -14., -14.]],
+
+        [[  0.,   0.,  14., ...,  -8.,   0.,   0.],
+         [  0.,   0.,  14., ...,  -8.,   0.,   0.],
+         [  0.,   0.,  18., ..., -12.,   0.,   0.],
+         ...,
+         [  0.,   0.,   5., ...,  -3.,   0.,   0.],
+         [  0.,   0.,   6., ...,   0.,   0.,   0.],
+         [  0.,   0.,   6., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,  -6., ...,  10.,   0.,   0.],
+         [  0.,   0.,  -6., ...,  10.,   0.,   0.],
+         [  0.,   0.,  -8., ...,   9.,   0.,   0.],
+         ...,
+         [  0.,   0.,   5., ...,   9.,   0.,   0.],
+         [  0.,   0.,   5., ...,   8.,   0.,   0.],
+         [  0.,   0.,   5., ...,   8.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -71., ..., -14., -14., -14.],
+         [-14., -14., -66., ..., -11., -14., -14.],
+         [-14., -14., -65., ..., -12., -14., -14.],
+         ...,
+         [-14., -14.,   8., ...,  10., -14., -14.],
+         [-14., -14.,   5., ...,   4., -14., -14.],
+         [-14., -14.,   4., ...,   7., -14., -14.]],
+
+        [[  0.,   0.,  11., ..., -31.,   0.,   0.],
+         [  0.,   0.,  11., ..., -31.,   0.,   0.],
+         [  0.,   0.,  14., ..., -43.,   0.,   0.],
+         ...,
+         [  0.,   0.,   6., ...,  -6.,   0.,   0.],
+         [  0.,   0.,   6., ...,  -4.,   0.,   0.],
+         [  0.,   0.,   6., ...,  -4.,   0.,   0.]],
+
+        [[  0.,   0.,  -3., ...,  11.,   0.,   0.],
+         [  0.,   0.,  -3., ...,  11.,   0.,   0.],
+         [  0.,   0.,  -4., ...,  14.,   0.,   0.],
+         ...,
+         [  0.,   0.,   3., ...,   9.,   0.,   0.],
+         [  0.,   0.,   3., ...,   7.,   0.,   0.],
+         [  0.,   0.,   3., ...,   7.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -78., ...,   2., -14., -14.],
+         [-14., -14., -80., ...,  11., -14., -14.],
+         [-14., -14., -82., ...,  28., -14., -14.],
+         ...,
+         [-14., -14.,  -4., ...,  15., -14., -14.],
+         [-14., -14.,  -2., ...,  16., -14., -14.],
+         [-14., -14.,  -5., ...,  13., -14., -14.]],
+
+        [[  0.,   0.,   9., ..., -39.,   0.,   0.],
+         [  0.,   0.,   9., ..., -39.,   0.,   0.],
+         [  0.,   0.,  11., ..., -39.,   0.,   0.],
+         ...,
+         [  0.,   0.,   4., ...,  -3.,   0.,   0.],
+         [  0.,   0.,   8., ...,  -5.,   0.,   0.],
+         [  0.,   0.,   8., ...,  -5.,   0.,   0.]],
+
+        [[  0.,   0.,  -5., ...,  15.,   0.,   0.],
+         [  0.,   0.,  -5., ...,  15.,   0.,   0.],
+         [  0.,   0.,  -6., ...,  14.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   5.,   0.,   0.],
+         [  0.,   0.,  -1., ...,   7.,   0.,   0.],
+         [  0.,   0.,  -1., ...,   7.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -80., ...,   5., -14., -14.],
+         [-14., -14., -80., ...,   9., -14., -14.],
+         [-14., -14., -74., ...,  25., -14., -14.],
+         ...,
+         [-14., -14.,  -7., ...,  -7., -14., -14.],
+         [-14., -14., -10., ...,  -2., -14., -14.],
+         [-14., -14., -12., ...,  -2., -14., -14.]],
+
+        [[  0.,   0.,   6., ..., -46.,   0.,   0.],
+         [  0.,   0.,   6., ..., -46.,   0.,   0.],
+         [  0.,   0.,   7., ..., -40.,   0.,   0.],
+         ...,
+         [  0.,   0.,   6., ...,  -3.,   0.,   0.],
+         [  0.,   0.,   3., ...,  -4.,   0.,   0.],
+         [  0.,   0.,   3., ...,  -4.,   0.,   0.]],
+
+        [[  0.,   0.,  -8., ...,  11.,   0.,   0.],
+         [  0.,   0.,  -8., ...,  11.,   0.,   0.],
+         [  0.,   0.,  -6., ...,  14.,   0.,   0.],
+         ...,
+         [  0.,   0.,   2., ...,   6.,   0.,   0.],
+         [  0.,   0.,   0., ...,   7.,   0.,   0.],
+         [  0.,   0.,   0., ...,   7.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -79., ...,  -1., -14., -14.],
+         [-14., -14., -80., ...,   5., -14., -14.],
+         [-14., -14., -82., ...,  26., -14., -14.],
+         ...,
+         [-14., -14.,  -9., ...,  26., -14., -14.],
+         [-14., -14., -14., ...,  27., -14., -14.],
+         [-14., -14., -16., ...,  28., -14., -14.]],
+
+        [[  0.,   0.,   7., ..., -44.,   0.,   0.],
+         [  0.,   0.,   7., ..., -44.,   0.,   0.],
+         [  0.,   0.,  10., ..., -44.,   0.,   0.],
+         ...,
+         [  0.,   0.,   7., ...,  -4.,   0.,   0.],
+         [  0.,   0.,   6., ...,  -4.,   0.,   0.],
+         [  0.,   0.,   6., ...,  -4.,   0.,   0.]],
+
+        [[  0.,   0.,  -6., ...,  16.,   0.,   0.],
+         [  0.,   0.,  -6., ...,  16.,   0.,   0.],
+         [  0.,   0.,  -8., ...,  15.,   0.,   0.],
+         ...,
+         [  0.,   0.,   0., ...,   5.,   0.,   0.],
+         [  0.,   0.,   1., ...,   7.,   0.,   0.],
+         [  0.,   0.,   1., ...,   7.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -64., ...,  19., -14., -14.],
+         [-14., -14., -67., ...,  11., -14., -14.],
+         [-14., -14., -63., ..., -23., -14., -14.],
+         ...,
+         [-14., -14.,   4., ...,  21., -14., -14.],
+         [-14., -14.,   5., ...,  20., -14., -14.],
+         [-14., -14.,   3., ...,  16., -14., -14.]],
+
+        [[  0.,   0.,  12., ...,  -1.,   0.,   0.],
+         [  0.,   0.,  12., ...,  -1.,   0.,   0.],
+         [  0.,   0.,  14., ...,   0.,   0.,   0.],
+         ...,
+         [  0.,   0.,   6., ...,  -7.,   0.,   0.],
+         [  0.,   0.,   6., ...,  -7.,   0.,   0.],
+         [  0.,   0.,   6., ...,  -7.,   0.,   0.]],
+
+        [[  0.,   0.,  -6., ...,   3.,   0.,   0.],
+         [  0.,   0.,  -6., ...,   3.,   0.,   0.],
+         [  0.,   0.,  -9., ...,   6.,   0.,   0.],
+         ...,
+         [  0.,   0.,   2., ...,   5.,   0.,   0.],
+         [  0.,   0.,   0., ...,   7.,   0.,   0.],
+         [  0.,   0.,   0., ...,   7.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -52., ...,   0., -14., -14.],
+         [-14., -14., -59., ...,   6., -14., -14.],
+         [-14., -14., -57., ...,  -4., -14., -14.],
+         ...,
+         [-14., -14.,   2., ...,  52., -14., -14.],
+         [-14., -14.,   1., ...,  54., -14., -14.],
+         [-14., -14.,   1., ...,  46., -14., -14.]],
+
+        [[  0.,   0.,  16., ..., -11.,   0.,   0.],
+         [  0.,   0.,  16., ..., -11.,   0.,   0.],
+         [  0.,   0.,  15., ..., -14.,   0.,   0.],
+         ...,
+         [  0.,   0.,   6., ...,  -2.,   0.,   0.],
+         [  0.,   0.,   4., ...,   0.,   0.,   0.],
+         [  0.,   0.,   4., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,  -7., ...,   5.,   0.,   0.],
+         [  0.,   0.,  -7., ...,   5.,   0.,   0.],
+         [  0.,   0.,  -9., ...,   4.,   0.,   0.],
+         ...,
+         [  0.,   0.,  -1., ...,   9.,   0.,   0.],
+         [  0.,   0.,   2., ...,   8.,   0.,   0.],
+         [  0.,   0.,   2., ...,   8.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14.,  75., ...,  12., -14., -14.],
+         [-14., -14.,  74., ...,  24., -14., -14.],
+         [-14., -14.,  65., ...,  19., -14., -14.],
+         ...,
+         [-14., -14.,   1., ...,  21., -14., -14.],
+         [-14., -14.,  -1., ...,  22., -14., -14.],
+         [-14., -14.,  -1., ...,  23., -14., -14.]],
+
+        [[  0.,   0.,   1., ...,  -3.,   0.,   0.],
+         [  0.,   0.,   1., ...,  -3.,   0.,   0.],
+         [  0.,   0.,   2., ...,  -6.,   0.,   0.],
+         ...,
+         [  0.,   0.,   4., ...,   4.,   0.,   0.],
+         [  0.,   0.,   2., ...,   5.,   0.,   0.],
+         [  0.,   0.,   2., ...,   5.,   0.,   0.]],
+
+        [[  0.,   0.,   7., ...,   5.,   0.,   0.],
+         [  0.,   0.,   7., ...,   5.,   0.,   0.],
+         [  0.,   0.,  10., ...,   9.,   0.,   0.],
+         ...,
+         [  0.,   0.,   7., ...,   4.,   0.,   0.],
+         [  0.,   0.,   5., ...,   4.,   0.,   0.],
+         [  0.,   0.,   5., ...,   4.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -14., ...,  84., -14., -14.],
+         [-14., -14., -46., ...,  87., -14., -14.],
+         [-14., -14., -69., ...,  81., -14., -14.],
+         ...,
+         [-14., -14.,   9., ...,  12., -14., -14.],
+         [-14., -14.,   3., ...,  17., -14., -14.],
+         [-14., -14.,   3., ...,  19., -14., -14.]],
+
+        [[  0.,   0., -14., ...,   7.,   0.,   0.],
+         [  0.,   0., -14., ...,   7.,   0.,   0.],
+         [  0.,   0., -16., ...,   8.,   0.,   0.],
+         ...,
+         [  0.,   0.,   8., ...,   5.,   0.,   0.],
+         [  0.,   0.,   7., ...,   5.,   0.,   0.],
+         [  0.,   0.,   7., ...,   5.,   0.,   0.]],
+
+        [[  0.,   0.,  11., ...,   4.,   0.,   0.],
+         [  0.,   0.,  11., ...,   4.,   0.,   0.],
+         [  0.,   0.,  -3., ...,   5.,   0.,   0.],
+         ...,
+         [  0.,   0.,   4., ...,   6.,   0.,   0.],
+         [  0.,   0.,   4., ...,   4.,   0.,   0.],
+         [  0.,   0.,   4., ...,   4.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -19., ...,  -1., -14., -14.],
+         [-14., -14., -18., ...,  -6., -14., -14.],
+         [-14., -14., -19., ...,  -8., -14., -14.],
+         ...,
+         [-14., -14.,  14., ...,   5., -14., -14.],
+         [-14., -14.,  14., ...,   2., -14., -14.],
+         [-14., -14.,   9., ...,   4., -14., -14.]],
+
+        [[  0.,   0., -14., ..., -13.,   0.,   0.],
+         [  0.,   0., -14., ..., -13.,   0.,   0.],
+         [  0.,   0., -16., ..., -16.,   0.,   0.],
+         ...,
+         [  0.,   0.,   9., ...,   6.,   0.,   0.],
+         [  0.,   0.,  12., ...,   7.,   0.,   0.],
+         [  0.,   0.,  12., ...,   7.,   0.,   0.]],
+
+        [[  0.,   0.,  22., ...,  21.,   0.,   0.],
+         [  0.,   0.,  22., ...,  21.,   0.,   0.],
+         [  0.,   0.,  20., ...,  22.,   0.,   0.],
+         ...,
+         [  0.,   0.,   2., ...,   5.,   0.,   0.],
+         [  0.,   0.,   2., ...,   4.,   0.,   0.],
+         [  0.,   0.,   2., ...,   4.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -18., ...,  14., -14., -14.],
+         [-14., -14., -14., ...,  14., -14., -14.],
+         [-14., -14.,   2., ...,   5., -14., -14.],
+         ...,
+         [-14., -14.,  14., ...,   2., -14., -14.],
+         [-14., -14.,  13., ...,   3., -14., -14.],
+         [-14., -14.,  13., ...,   1., -14., -14.]],
+
+        [[  0.,   0.,  -1., ..., -23.,   0.,   0.],
+         [  0.,   0.,  -1., ..., -23.,   0.,   0.],
+         [  0.,   0.,   2., ..., -29.,   0.,   0.],
+         ...,
+         [  0.,   0.,  10., ...,   5.,   0.,   0.],
+         [  0.,   0.,   8., ...,   3.,   0.,   0.],
+         [  0.,   0.,   8., ...,   3.,   0.,   0.]],
+
+        [[  0.,   0.,   5., ...,  29.,   0.,   0.],
+         [  0.,   0.,   5., ...,  29.,   0.,   0.],
+         [  0.,   0.,   7., ...,  33.,   0.,   0.],
+         ...,
+         [  0.,   0.,   2., ...,   4.,   0.,   0.],
+         [  0.,   0.,   2., ...,   4.,   0.,   0.],
+         [  0.,   0.,   2., ...,   4.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14.,  71., ..., -24., -14., -14.],
+         [-14., -14.,  71., ..., -21., -14., -14.],
+         [-14., -14.,  70., ..., -20., -14., -14.],
+         ...,
+         [-14., -14.,   7., ...,   5., -14., -14.],
+         [-14., -14.,   6., ...,  -2., -14., -14.],
+         [-14., -14.,   8., ...,   0., -14., -14.]],
+
+        [[  0.,   0.,   2., ..., -19.,   0.,   0.],
+         [  0.,   0.,   2., ..., -19.,   0.,   0.],
+         [  0.,   0.,  -1., ..., -20.,   0.,   0.],
+         ...,
+         [  0.,   0.,   6., ...,   2.,   0.,   0.],
+         [  0.,   0.,   6., ...,   2.,   0.,   0.],
+         [  0.,   0.,   6., ...,   2.,   0.,   0.]],
+
+        [[  0.,   0.,   2., ...,  19.,   0.,   0.],
+         [  0.,   0.,   2., ...,  19.,   0.,   0.],
+         [  0.,   0.,   5., ...,  20.,   0.,   0.],
+         ...,
+         [  0.,   0.,   2., ...,   1.,   0.,   0.],
+         [  0.,   0.,   0., ...,   1.,   0.,   0.],
+         [  0.,   0.,   0., ...,   1.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14.,  41., ...,   3., -14., -14.],
+         [-14., -14.,  42., ..., -35., -14., -14.],
+         [-14., -14.,  38., ..., -15., -14., -14.],
+         ...,
+         [-14., -14.,   9., ...,  10., -14., -14.],
+         [-14., -14.,   7., ...,  11., -14., -14.],
+         [-14., -14.,   7., ...,  11., -14., -14.]],
+
+        [[  0.,   0.,  -3., ...,  -5.,   0.,   0.],
+         [  0.,   0.,  -3., ...,  -5.,   0.,   0.],
+         [  0.,   0.,  -4., ...,  -4.,   0.,   0.],
+         ...,
+         [  0.,   0.,   2., ...,   0.,   0.,   0.],
+         [  0.,   0.,   2., ...,   0.,   0.,   0.],
+         [  0.,   0.,   2., ...,   0.,   0.,   0.]],
+
+        [[  0.,   0.,   2., ...,   3.,   0.,   0.],
+         [  0.,   0.,   2., ...,   3.,   0.,   0.],
+         [  0.,   0.,   6., ...,   7.,   0.,   0.],
+         ...,
+         [  0.,   0.,  -1., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14.,  99., ..., -42., -14., -14.],
+         [-14., -14.,  87., ..., -44., -14., -14.],
+         [-14., -14.,  80., ..., -60., -14., -14.],
+         ...,
+         [-14., -14.,  -4., ...,  20., -14., -14.],
+         [-14., -14.,  -6., ...,  19., -14., -14.],
+         [-14., -14.,  -5., ...,  21., -14., -14.]],
+
+        [[  0.,   0., -43., ...,  -4.,   0.,   0.],
+         [  0.,   0., -43., ...,  -4.,   0.,   0.],
+         [  0.,   0., -54., ...,  -7.,   0.,   0.],
+         ...,
+         [  0.,   0.,   5., ...,   0.,   0.,   0.],
+         [  0.,   0.,   4., ...,   2.,   0.,   0.],
+         [  0.,   0.,   4., ...,   2.,   0.,   0.]],
+
+        [[  0.,   0., -10., ...,   2.,   0.,   0.],
+         [  0.,   0., -10., ...,   2.,   0.,   0.],
+         [  0.,   0., -11., ...,   7.,   0.,   0.],
+         ...,
+         [  0.,   0.,   1., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.],
+         [  0.,   0.,   0., ...,   0.,   0.,   0.]]]], dtype=float32), array([[[[-14., -14., -22., ..., -24., -14., -14.],
+         [-14., -14., -31., ..., -25., -14., -14.],
+         [-14., -14., -45., ..., -28., -14., -14.],
+         ...,
+         [-14., -14.,  -9., ...,  22., -14., -14.],
+         [-14., -14.,  -7., ...,  18., -14., -14.],
+         [-14., -14.,  -7., ...,  17., -14., -14.]],
+
+        [[  0.,   0.,  -1., ...,   2.,   0.,   0.],
+         [  0.,   0.,  -1., ...,   2.,   0.,   0.],
+         [  0.,   0.,   1., ...,   5.,   0.,   0.],
+         ...,
+         [  0.,   0.,  12., ...,   9.,   0.,   0.],
+         [  0.,   0.,  10., ...,   8.,   0.,   0.],
+         [  0.,   0.,  10., ...,   8.,   0.,   0.]],
+
+        [[  0.,   0.,   8., ...,   6.,   0.,   0.],
+         [  0.,   0.,   8., ...,   6.,   0.,   0.],
+         [  0.,   0.,   6., ...,  11.,   0.,   0.],
+         ...,
+         [  0.,   0.,   4., ...,   5.,   0.,   0.],
+         [  0.,   0.,   3., ...,   4.,   0.,   0.],
+         [  0.,   0.,   3., ...,   4.,   0.,   0.]]]], dtype=float32)]}}, 'hbdk_dict': {'hbdk_pass_through_params': '--O2 --core-num 1 --fast --jobs 4 ', 'input-source': {'images': 'pyramid', '_default_value': 'ddr'}}, 'node_dict': {}, 'check_mode': False}
+2026-12-01 13:29:47,745 file: build.py func: build line No: 36 Start to Horizon NN Model Convert.
+2026-12-01 13:29:47,747 file: model_debug.py func: model_debug line No: 61 Loading horizon_nn debug methods:[]
+2026-12-01 13:29:47,748 file: cali_dict_parser.py func: cali_dict_parser line No: 40 Parsing the calibration parameter
+2026-12-01 13:29:47,750 file: input_dict_parser.py func: input_dict_parser line No: 230 input images is from pyramid. Its layout is set to NHWC
+2026-12-01 13:29:47,751 file: build.py func: build line No: 146 The specified model compilation architecture: bayes-e.
+2026-12-01 13:29:47,752 file: build.py func: build line No: 148 The specified model compilation optimization parameters: [].
+2026-12-01 13:29:47,827 file: build.py func: build line No: 36 Start to prepare the onnx model.
+2026-12-01 13:29:47,828 file: utils.py func: utils line No: 53 Input ONNX Model Information:
+ONNX IR version:          6
+Opset version:            ['ai.onnx v11', 'horizon v1']
+Producer:                 pytorch v2.6.0
+Domain:                   None
+Model version:            None
+Graph input:
+    images:               shape=[1, 3, 160, 288], dtype=FLOAT32
+Graph output:
+    output0:              shape=[1, 7, 945], dtype=FLOAT32
+2026-12-01 13:29:48,010 file: build.py func: build line No: 39 End to prepare the onnx model.
+2026-12-01 13:29:48,336 file: build.py func: build line No: 197 Saving model: yolo26n_scene_bayese_288x160_nv12_original_float_model.onnx.
+2026-12-01 13:29:48,338 file: build.py func: build line No: 36 Start to optimize the model.
+2026-12-01 13:29:48,833 file: build.py func: build line No: 39 End to optimize the model.
+2026-12-01 13:29:48,899 file: build.py func: build line No: 197 Saving model: yolo26n_scene_bayese_288x160_nv12_optimized_float_model.onnx.
+2026-12-01 13:29:48,900 file: build.py func: build line No: 36 Start to calibrate the model.
+2026-12-01 13:29:49,407 file: calibration_data_set.py func: calibration_data_set line No: 82 input name: images,  number_of_samples: 24
+2026-12-01 13:29:49,409 file: calibration_data_set.py func: calibration_data_set line No: 93 There are 24 samples in the calibration data set.
+2026-12-01 13:29:49,416 file: default_calibrater.py func: default_calibrater line No: 122 Run calibration model with default calibration method.
+2026-12-01 13:29:50,626 file: calibrater.py func: calibrater line No: 235 Calibration using batch 8
+2026-12-01 13:29:51,653 file: ort.py func: ort line No: 179 Reset batch_size=1 and execute forward again...
+2026-12-01 13:30:40,098 file: default_calibrater.py func: default_calibrater line No: 140 Select max-percentile:percentile=0.99995 method.
+2026-12-01 13:30:42,027 file: build.py func: build line No: 39 End to calibrate the model.
+2026-12-01 13:30:42,125 file: build.py func: build line No: 197 Saving model: yolo26n_scene_bayese_288x160_nv12_calibrated_model.onnx.
+2026-12-01 13:30:42,127 file: build.py func: build line No: 36 Start to quantize the model.
+2026-12-01 13:30:44,646 file: build.py func: build line No: 39 End to quantize the model.
+2026-12-01 13:30:44,871 file: build.py func: build line No: 197 Saving model: yolo26n_scene_bayese_288x160_nv12_quantized_model.onnx.
+2026-12-01 13:30:45,181 file: build.py func: build line No: 36 Start to compile the model with march bayes-e.
+2026-12-01 13:30:45,389 file: hybrid_build.py func: hybrid_build line No: 133 Compile submodel: main_graph_subgraph_0
+2026-12-01 13:30:45,512 file: hbdk_cc.py func: hbdk_cc line No: 115 hbdk-cc parameters:['--O2', '--core-num', '1', '--fast', '--jobs', '4', '--input-layout', 'NHWC', '--output-layout', 'NHWC', '--input-source', 'pyramid']
+2026-12-01 13:30:45,514 file: hbdk_cc.py func: hbdk_cc line No: 116 hbdk-cc command used:hbdk-cc -f hbir -m /tmp/tmpvitin4km/main_graph_subgraph_0.hbir -o /tmp/tmpvitin4km/main_graph_subgraph_0.hbm --march bayes-e --progressbar --O2 --core-num 1 --fast --jobs 4 --input-layout NHWC --output-layout NHWC --input-source pyramid
+2026-12-01 13:30:47,977 file: tool_utils.py func: tool_utils line No: 326 consumed time 2.40284
+2026-12-01 13:30:48,075 file: tool_utils.py func: tool_utils line No: 326 FPS=1977.87, latency = 505.6 us, DDR = 1476640 bytes   (see main_graph_subgraph_0.html)
+2026-12-01 13:30:48,078 file: hybrid_build.py func: hybrid_build line No: 133 Compile submodel: main_graph_subgraph_1
+2026-12-01 13:30:48,179 file: hbdk_cc.py func: hbdk_cc line No: 115 hbdk-cc parameters:['--O2', '--core-num', '1', '--fast', '--jobs', '4', '--input-layout', 'NHWC', '--output-layout', 'NHWC', '--input-source', 'ddr,ddr,ddr,ddr,ddr,ddr,ddr']
+2026-12-01 13:30:48,180 file: hbdk_cc.py func: hbdk_cc line No: 116 hbdk-cc command used:hbdk-cc -f hbir -m /tmp/tmpvitin4km/main_graph_subgraph_1.hbir -o /tmp/tmpvitin4km/main_graph_subgraph_1.hbm --march bayes-e --progressbar --O2 --core-num 1 --fast --jobs 4 --input-layout NHWC --output-layout NHWC --input-source ddr,ddr,ddr,ddr,ddr,ddr,ddr
+2026-12-01 13:30:51,015 file: tool_utils.py func: tool_utils line No: 326 consumed time 2.80714
+2026-12-01 13:30:51,085 file: tool_utils.py func: tool_utils line No: 326 FPS=1849.0, latency = 540.8 us, DDR = 1233440 bytes   (see main_graph_subgraph_1.html)
+2026-12-01 13:30:51,088 file: hybrid_build.py func: hybrid_build line No: 133 Compile submodel: main_graph_subgraph_2
+2026-12-01 13:30:51,129 file: hbdk_cc.py func: hbdk_cc line No: 115 hbdk-cc parameters:['--O2', '--core-num', '1', '--fast', '--jobs', '4', '--input-layout', 'NHWC', '--output-layout', 'NHWC', '--input-source', 'ddr,ddr,ddr,ddr,ddr,ddr,ddr,ddr,ddr,ddr']
+2026-12-01 13:30:51,131 file: hbdk_cc.py func: hbdk_cc line No: 116 hbdk-cc command used:hbdk-cc -f hbir -m /tmp/tmpvitin4km/main_graph_subgraph_2.hbir -o /tmp/tmpvitin4km/main_graph_subgraph_2.hbm --march bayes-e --progressbar --O2 --core-num 1 --fast --jobs 4 --input-layout NHWC --output-layout NHWC --input-source ddr,ddr,ddr,ddr,ddr,ddr,ddr,ddr,ddr,ddr
+2026-12-01 13:30:51,936 file: tool_utils.py func: tool_utils line No: 326 consumed time 0.785705
+2026-12-01 13:30:51,998 file: tool_utils.py func: tool_utils line No: 326 FPS=3889.33, latency = 257.1 us, DDR = 805152 bytes   (see main_graph_subgraph_2.html)
+2026-12-01 13:30:52,112 file: build.py func: build line No: 39 End to compile the model with march bayes-e.
+2026-12-01 13:30:52,147 file: print_node_info.py func: print_node_info line No: 57 The converted model node information:
+================================================================================================================================
+Node                                                ON   Subgraph  Type          Cosine Similarity  Threshold   In/Out DataType  
+---------------------------------------------------------------------------------------------------------------------------------
+HZ_PREPROCESS_FOR_images                            BPU  id(0)     HzPreprocess  0.999987           127.000000  int8/int8        
+/model.0/conv/Conv                                  BPU  id(0)     Conv          0.999604           1.029041    int8/int8        
+/model.0/act/Mul                                    BPU  id(0)     HzSwish       0.998908           66.620415   int8/int8        
+/model.1/conv/Conv                                  BPU  id(0)     Conv          0.996072           63.554684   int8/int8        
+/model.1/act/Mul                                    BPU  id(0)     HzSwish       0.994867           193.699829  int8/int8        
+/model.2/cv1/conv/Conv                              BPU  id(0)     Conv          0.989587           178.610687  int8/int8        
+/model.2/cv1/act/Mul                                BPU  id(0)     HzSwish       0.985319           114.829002  int8/int8        
+/model.2/Split                                      BPU  id(0)     Split         0.992569           58.297157   int8/int8        
+/model.2/m.0/cv1/conv/Conv                          BPU  id(0)     Conv          0.993485           58.297157   int8/int8        
+/model.2/m.0/cv1/act/Mul                            BPU  id(0)     HzSwish       0.989825           7.503389    int8/int8        
+/model.2/m.0/cv2/conv/Conv                          BPU  id(0)     Conv          0.978769           3.531137    int8/int8        
+/model.2/m.0/cv2/act/Mul                            BPU  id(0)     HzSwish       0.983024           74.132652   int8/int8        
+UNIT_CONV_FOR_/model.2/m.0/Add                      BPU  id(0)     Conv          0.992569           58.297157   int8/int8        
+/model.2/Split_output_0_calibrated_Requantize       BPU  id(0)     HzRequantize                                 int8/int8        
+/model.2/Split_output_1_calibrated_Requantize       BPU  id(0)     HzRequantize                                 int8/int8        
+/model.2/Concat                                     BPU  id(0)     Concat        0.987584           58.297157   int8/int8        
+/model.2/cv2/conv/Conv                              BPU  id(0)     Conv          0.986748           61.009224   int8/int8        
+/model.2/cv2/act/Mul                                BPU  id(0)     HzSwish       0.973027           81.598045   int8/int8        
+/model.3/conv/Conv                                  BPU  id(0)     Conv          0.980251           31.423265   int8/int8        
+/model.3/act/Mul                                    BPU  id(0)     HzSwish       0.986933           13.868622   int8/int8        
+/model.4/cv1/conv/Conv                              BPU  id(0)     Conv          0.985297           11.277799   int8/int8        
+/model.4/cv1/act/Mul                                BPU  id(0)     HzSwish       0.986369           11.537409   int8/int8        
+/model.4/Split                                      BPU  id(0)     Split         0.984775           6.182528    int8/int8        
+/model.4/m.0/cv1/conv/Conv                          BPU  id(0)     Conv          0.986508           6.182528    int8/int8        
+/model.4/m.0/cv1/act/Mul                            BPU  id(0)     HzSwish       0.989919           5.575135    int8/int8        
+/model.4/m.0/cv2/conv/Conv                          BPU  id(0)     Conv          0.988596           5.197668    int8/int8        
+/model.4/m.0/cv2/act/Mul                            BPU  id(0)     HzSwish       0.988990           8.102210    int8/int8        
+UNIT_CONV_FOR_/model.4/m.0/Add                      BPU  id(0)     Conv          0.984775           6.182528    int8/int8        
+/model.4/Split_output_0_calibrated_Requantize       BPU  id(0)     HzRequantize                                 int8/int8        
+/model.4/Split_output_1_calibrated_Requantize       BPU  id(0)     HzRequantize                                 int8/int8        
+/model.4/Concat                                     BPU  id(0)     Concat        0.989873           6.182528    int8/int8        
+/model.4/cv2/conv/Conv                              BPU  id(0)     Conv          0.980031           8.812107    int8/int8        
+/model.4/cv2/act/Mul                                BPU  id(0)     HzSwish       0.969249           9.223158    int8/int8        
+/model.5/conv/Conv                                  BPU  id(0)     Conv          0.988311           5.006425    int8/int8        
+/model.5/act/Mul                                    BPU  id(0)     HzSwish       0.990407           6.991359    int8/int8        
+/model.6/cv1/conv/Conv                              BPU  id(0)     Conv          0.983221           6.121190    int8/int8        
+/model.6/cv1/act/Mul                                BPU  id(0)     HzSwish       0.984078           8.475636    int8/int8        
+/model.6/Split                                      BPU  id(0)     Split         0.984593           6.014805    int8/int8        
+/model.6/m.0/cv1/conv/Conv                          BPU  id(0)     Conv          0.990103           6.014805    int8/int8        
+/model.6/m.0/cv1/act/Mul                            BPU  id(0)     HzSwish       0.992060           4.346540    int8/int8        
+/model.6/m.0/m/m.0/cv1/conv/Conv                    BPU  id(0)     Conv          0.987641           3.901398    int8/int8        
+/model.6/m.0/m/m.0/cv1/act/Mul                      BPU  id(0)     HzSwish       0.981590           6.432485    int8/int8        
+/model.6/m.0/m/m.0/cv2/conv/Conv                    BPU  id(0)     Conv          0.990916           5.428782    int8/int8        
+/model.6/m.0/m/m.0/cv2/act/Mul                      BPU  id(0)     HzSwish       0.988584           5.764802    int8/int8        
+UNIT_CONV_FOR_/model.6/m.0/m/m.0/Add                BPU  id(0)     Conv          0.992060           3.901398    int8/int8        
+/model.6/m.0/m/m.1/cv1/conv/Conv                    BPU  id(0)     Conv          0.988530           5.933954    int8/int8        
+/model.6/m.0/m/m.1/cv1/act/Mul                      BPU  id(0)     HzSwish       0.981127           5.687029    int8/int8        
+/model.6/m.0/m/m.1/cv2/conv/Conv                    BPU  id(0)     Conv          0.992769           4.559238    int8/int8        
+/model.6/m.0/m/m.1/cv2/act/Mul                      BPU  id(0)     HzSwish       0.993110           9.185828    int8/int8        
+UNIT_CONV_FOR_/model.6/m.0/m/m.1/Add                BPU  id(0)     Conv          0.992389           5.933954    int8/int8        
+/model.6/m.0/cv2/conv/Conv                          BPU  id(0)     Conv          0.976224           6.014805    int8/int8        
+/model.6/m.0/cv2/act/Mul                            BPU  id(0)     HzSwish       0.973013           12.609414   int8/int8        
+/model.6/m.0/Concat                                 BPU  id(0)     Concat        0.991255           9.758118    int8/int8        
+/model.6/m.0/cv3/conv/Conv                          BPU  id(0)     Conv          0.985233           9.758118    int8/int8        
+/model.6/m.0/cv3/act/Mul                            BPU  id(0)     HzSwish       0.982311           7.327542    int8/int8        
+/model.6/Split_output_0_calibrated_Requantize       BPU  id(0)     HzRequantize                                 int8/int8        
+/model.6/Split_output_1_calibrated_Requantize       BPU  id(0)     HzRequantize                                 int8/int8        
+/model.6/Concat                                     BPU  id(0)     Concat        0.983541           6.014805    int8/int8        
+/model.6/cv2/conv/Conv                              BPU  id(0)     Conv          0.984868           5.992463    int8/int8        
+/model.6/cv2/act/Mul                                BPU  id(0)     HzSwish       0.982469           6.284010    int8/int8        
+/model.7/conv/Conv                                  BPU  id(0)     Conv          0.990057           4.259934    int8/int8        
+/model.7/act/Mul                                    BPU  id(0)     HzSwish       0.987409           8.671137    int8/int8        
+/model.8/cv1/conv/Conv                              BPU  id(0)     Conv          0.988895           5.739503    int8/int8        
+/model.8/cv1/act/Mul                                BPU  id(0)     HzSwish       0.983817           9.443971    int8/int8        
+/model.8/Split                                      BPU  id(0)     Split         0.984297           6.260185    int8/int8        
+/model.8/m.0/cv1/conv/Conv                          BPU  id(0)     Conv          0.991217           6.260185    int8/int8        
+/model.8/m.0/cv1/act/Mul                            BPU  id(0)     HzSwish       0.987157           6.497482    int8/int8        
+/model.8/m.0/m/m.0/cv1/conv/Conv                    BPU  id(0)     Conv          0.988339           3.156885    int8/int8        
+/model.8/m.0/m/m.0/cv1/act/Mul                      BPU  id(0)     HzSwish       0.980128           7.982675    int8/int8        
+/model.8/m.0/m/m.0/cv2/conv/Conv                    BPU  id(0)     Conv          0.987123           4.720870    int8/int8        
+/model.8/m.0/m/m.0/cv2/act/Mul                      BPU  id(0)     HzSwish       0.990868           8.932246    int8/int8        
+UNIT_CONV_FOR_/model.8/m.0/m/m.0/Add                BPU  id(0)     Conv          0.987157           3.156885    int8/int8        
+/model.8/m.0/m/m.1/cv1/conv/Conv                    BPU  id(0)     Conv          0.993336           9.586393    int8/int8        
+/model.8/m.0/m/m.1/cv1/act/Mul                      BPU  id(0)     HzSwish       0.990878           6.924096    int8/int8        
+/model.8/m.0/m/m.1/cv2/conv/Conv                    BPU  id(0)     Conv          0.993655           5.193761    int8/int8        
+/model.8/m.0/m/m.1/cv2/act/Mul                      BPU  id(0)     HzSwish       0.994108           13.033575   int8/int8        
+UNIT_CONV_FOR_/model.8/m.0/m/m.1/Add                BPU  id(0)     Conv          0.991163           9.586393    int8/int8        
+/model.8/m.0/cv2/conv/Conv                          BPU  id(0)     Conv          0.982662           6.260185    int8/int8        
+/model.8/m.0/cv2/act/Mul                            BPU  id(0)     HzSwish       0.979000           9.860656    int8/int8        
+/model.8/m.0/Concat                                 BPU  id(0)     Concat        0.992064           13.545207   int8/int8        
+/model.8/m.0/cv3/conv/Conv                          BPU  id(0)     Conv          0.991441           13.545207   int8/int8        
+/model.8/m.0/cv3/act/Mul                            BPU  id(0)     HzSwish       0.986091           7.218024    int8/int8        
+/model.8/Split_output_0_calibrated_Requantize       BPU  id(0)     HzRequantize                                 int8/int8        
+/model.8/Split_output_1_calibrated_Requantize       BPU  id(0)     HzRequantize                                 int8/int8        
+/model.8/Concat                                     BPU  id(0)     Concat        0.984448           6.260185    int8/int8        
+/model.8/cv2/conv/Conv                              BPU  id(0)     Conv          0.992341           6.138187    int8/int8        
+/model.8/cv2/act/Mul                                BPU  id(0)     HzSwish       0.988616           9.094537    int8/int8        
+/model.9/cv1/conv/Conv                              BPU  id(0)     Conv          0.980554           5.763165    int8/int8        
+/model.9/m/MaxPool                                  BPU  id(0)     MaxPool       0.992624           6.681822    int8/int8        
+/model.9/m_1/MaxPool                                BPU  id(0)     MaxPool       0.994258           6.681822    int8/int8        
+/model.9/m_2/MaxPool                                BPU  id(0)     MaxPool       0.994364           6.681822    int8/int8        
+/model.9/Concat                                     BPU  id(0)     Concat        0.992635           6.681822    int8/int8        
+/model.9/cv2/conv/Conv                              BPU  id(0)     Conv          0.993621           6.681822    int8/int8        
+/model.9/cv2/act/Mul                                BPU  id(0)     HzSwish       0.970053           12.467243   int8/int8        
+UNIT_CONV_FOR_/model.9/Add                          BPU  id(0)     Conv          0.970053           4.812130    int8/int8        
+/model.10/cv1/conv/Conv                             BPU  id(0)     Conv          0.983392           7.816800    int8/int8        
+/model.10/cv1/act/Mul                               BPU  id(0)     HzSwish       0.981050           9.613185    int8/int8        
+/model.10/Split                                     BPU  id(0)     Split         0.986420           8.457016    int8/int8        
+/model.10/m/m.0/attn/qkv/conv/Conv                  BPU  id(0)     Conv          0.978586           8.457016    int8/int8        
+/model.10/m/m.0/attn/Reshape                        BPU  id(0)     Reshape       0.978586           8.822048    int8/int8        
+/model.10/m/m.0/attn/Split                          BPU  id(0)     Split         0.985715           8.822048    int8/int8        
+/model.10/m/m.0/attn/Transpose                      BPU  id(0)     Transpose     0.985715           --          int8/int8        
+/model.10/m/m.0/attn/MatMul                         BPU  id(0)     MatMul        0.990812           8.822048    int8/int8        
+/model.10/m/m.0/attn/Mul                            BPU  id(0)     Conv          0.990812           134.643295  int8/int32       
+/model.10/m/m.0/attn/Softmax                        CPU  --        Softmax       0.969780           --          float/float      
+/model.10/m/m.0/attn/Transpose_1                    BPU  id(1)     Transpose     0.969545           --          int8/int8        
+/model.10/m/m.0/attn/MatMul_1                       BPU  id(1)     MatMul        0.983677           0.980195    int8/int8        
+/model.10/m/m.0/attn/Reshape_1                      BPU  id(1)     Reshape       0.983677           8.605289    int8/int8        
+/model.10/m/m.0/attn/Reshape_2                      BPU  id(0)     Reshape       0.974201           --          int8/int8        
+/model.10/m/m.0/attn/pe/conv/Conv                   BPU  id(1)     Conv          0.982477           8.822048    int8/int8        
+/model.10/m/m.0/attn/proj/conv/Conv                 BPU  id(1)     Conv          0.982829           5.593257    int8/int8        
+/model.10/m/m.0/ffn/ffn.0/conv/Conv                 BPU  id(1)     Conv          0.995230           9.440529    int8/int8        
+/model.10/m/m.0/ffn/ffn.0/act/Mul                   BPU  id(1)     HzSwish       0.977573           7.114876    int8/int8        
+/model.10/m/m.0/ffn/ffn.1/conv/Conv                 BPU  id(1)     Conv          0.980540           2.887393    int8/int8        
+/model.10/Split_output_0_calibrated_Requantize      BPU  id(0)     HzRequantize                                 int8/int8        
+/model.10/Concat                                    BPU  id(1)     Concat        0.981902           8.457016    int8/int8        
+/model.10/cv2/conv/Conv                             BPU  id(1)     Conv          0.991687           9.382665    int8/int8        
+/model.10/cv2/act/Mul                               BPU  id(1)     HzSwish       0.977017           9.919994    int8/int8        
+/model.11/Resize                                    BPU  id(1)     Resize        0.977018           6.938482    int8/int8        
+/model.11/Resize_output_0_calibrated_Requantize     BPU  id(1)     HzRequantize                                 int8/int8        
+...el.6/cv2/act/Mul_output_0_calibrated_Requantize  BPU  id(0)     HzRequantize                                 int8/int8        
+/model.12/Concat                                    BPU  id(1)     Concat        0.978848           6.938482    int8/int8        
+/model.13/cv1/conv/Conv                             BPU  id(1)     Conv          0.987295           5.696112    int8/int8        
+/model.13/cv1/act/Mul                               BPU  id(1)     HzSwish       0.986387           7.061708    int8/int8        
+/model.13/Split                                     BPU  id(1)     Split         0.983614           5.412477    int8/int8        
+/model.13/m.0/cv1/conv/Conv                         BPU  id(1)     Conv          0.988147           5.412477    int8/int8        
+/model.13/m.0/cv1/act/Mul                           BPU  id(1)     HzSwish       0.989826           3.754876    int8/int8        
+/model.13/m.0/m/m.0/cv1/conv/Conv                   BPU  id(1)     Conv          0.988980           2.389423    int8/int8        
+/model.13/m.0/m/m.0/cv1/act/Mul                     BPU  id(1)     HzSwish       0.983817           5.910793    int8/int8        
+/model.13/m.0/m/m.0/cv2/conv/Conv                   BPU  id(1)     Conv          0.988090           5.525769    int8/int8        
+/model.13/m.0/m/m.0/cv2/act/Mul                     BPU  id(1)     HzSwish       0.988123           7.663008    int8/int8        
+UNIT_CONV_FOR_/model.13/m.0/m/m.0/Add               BPU  id(1)     Conv          0.989826           2.389423    int8/int8        
+/model.13/m.0/m/m.1/cv1/conv/Conv                   BPU  id(1)     Conv          0.992570           7.964970    int8/int8        
+/model.13/m.0/m/m.1/cv1/act/Mul                     BPU  id(1)     HzSwish       0.985653           7.540791    int8/int8        
+/model.13/m.0/m/m.1/cv2/conv/Conv                   BPU  id(1)     Conv          0.994709           4.284868    int8/int8        
+/model.13/m.0/m/m.1/cv2/act/Mul                     BPU  id(1)     HzSwish       0.995190           11.344737   int8/int8        
+UNIT_CONV_FOR_/model.13/m.0/m/m.1/Add               BPU  id(1)     Conv          0.989958           7.964970    int8/int8        
+/model.13/m.0/cv2/conv/Conv                         BPU  id(1)     Conv          0.986110           5.412477    int8/int8        
+/model.13/m.0/cv2/act/Mul                           BPU  id(1)     HzSwish       0.981471           10.857458   int8/int8        
+/model.13/m.0/Concat                                BPU  id(1)     Concat        0.994334           12.830462   int8/int8        
+/model.13/m.0/cv3/conv/Conv                         BPU  id(1)     Conv          0.989723           12.830462   int8/int8        
+/model.13/m.0/cv3/act/Mul                           BPU  id(1)     HzSwish       0.983213           9.263640    int8/int8        
+/model.13/Split_output_0_calibrated_Requantize      BPU  id(1)     HzRequantize                                 int8/int8        
+/model.13/Split_output_1_calibrated_Requantize      BPU  id(1)     HzRequantize                                 int8/int8        
+/model.13/Concat                                    BPU  id(1)     Concat        0.985561           5.412477    int8/int8        
+/model.13/cv2/conv/Conv                             BPU  id(1)     Conv          0.991005           5.712986    int8/int8        
+/model.13/cv2/act/Mul                               BPU  id(1)     HzSwish       0.989552           9.633726    int8/int8        
+/model.14/Resize                                    BPU  id(1)     Resize        0.989548           4.454227    int8/int8        
+/model.14/Resize_output_0_calibrated_Requantize     BPU  id(1)     HzRequantize                                 int8/int8        
+...el.4/cv2/act/Mul_output_0_calibrated_Requantize  BPU  id(0)     HzRequantize                                 int8/int8        
+/model.15/Concat                                    BPU  id(1)     Concat        0.982131           4.454227    int8/int8        
+/model.16/cv1/conv/Conv                             BPU  id(1)     Conv          0.991241           4.502239    int8/int8        
+/model.16/cv1/act/Mul                               BPU  id(1)     HzSwish       0.992736           5.202279    int8/int8        
+/model.16/Split                                     BPU  id(1)     Split         0.992840           5.144247    int8/int8        
+/model.16/m.0/cv1/conv/Conv                         BPU  id(1)     Conv          0.992588           5.144247    int8/int8        
+/model.16/m.0/cv1/act/Mul                           BPU  id(1)     HzSwish       0.994235           2.260697    int8/int8        
+/model.16/m.0/m/m.0/cv1/conv/Conv                   BPU  id(1)     Conv          0.980584           1.387732    int8/int8        
+/model.16/m.0/m/m.0/cv1/act/Mul                     BPU  id(1)     HzSwish       0.981390           6.071136    int8/int8        
+/model.16/m.0/m/m.0/cv2/conv/Conv                   BPU  id(1)     Conv          0.984247           5.827950    int8/int8        
+/model.16/m.0/m/m.0/cv2/act/Mul                     BPU  id(1)     HzSwish       0.987659           6.350844    int8/int8        
+UNIT_CONV_FOR_/model.16/m.0/m/m.0/Add               BPU  id(1)     Conv          0.994235           1.387732    int8/int8        
+/model.16/m.0/m/m.1/cv1/conv/Conv                   BPU  id(1)     Conv          0.991659           6.468695    int8/int8        
+/model.16/m.0/m/m.1/cv1/act/Mul                     BPU  id(1)     HzSwish       0.994110           6.931058    int8/int8        
+/model.16/m.0/m/m.1/cv2/conv/Conv                   BPU  id(1)     Conv          0.995712           4.900734    int8/int8        
+/model.16/m.0/m/m.1/cv2/act/Mul                     BPU  id(1)     HzSwish       0.995887           14.833352   int8/int8        
+UNIT_CONV_FOR_/model.16/m.0/m/m.1/Add               BPU  id(1)     Conv          0.988196           6.468695    int8/int8        
+/model.16/m.0/cv2/conv/Conv                         BPU  id(1)     Conv          0.990990           5.144247    int8/int8        
+/model.16/m.0/cv2/act/Mul                           BPU  id(1)     HzSwish       0.992759           8.232703    int8/int8        
+/model.16/m.0/Concat                                BPU  id(1)     Concat        0.995602           16.403959   int8/int8        
+/model.16/m.0/cv3/conv/Conv                         BPU  id(1)     Conv          0.988801           16.403959   int8/int8        
+/model.16/m.0/cv3/act/Mul                           BPU  id(1)     HzSwish       0.988780           11.598475   int8/int8        
+/model.16/Split_output_0_calibrated_Requantize      BPU  id(1)     HzRequantize                                 int8/int8        
+/model.16/Split_output_1_calibrated_Requantize      BPU  id(1)     HzRequantize                                 int8/int8        
+/model.16/Concat                                    BPU  id(1)     Concat        0.990959           5.144247    int8/int8        
+/model.16/cv2/conv/Conv                             BPU  id(1)     Conv          0.986378           9.264063    int8/int8        
+/model.16/cv2/act/Mul                               BPU  id(1)     HzSwish       0.990553           22.344604   int8/int8        
+/model.17/conv/Conv                                 BPU  id(1)     Conv          0.989485           4.716914    int8/int8        
+/model.17/act/Mul                                   BPU  id(1)     HzSwish       0.989064           7.116586    int8/int8        
+/model.18/Concat                                    BPU  id(1)     Concat        0.989382           4.454227    int8/int8        
+/model.19/cv1/conv/Conv                             BPU  id(1)     Conv          0.986767           4.454227    int8/int8        
+/model.19/cv1/act/Mul                               BPU  id(1)     HzSwish       0.983858           6.855474    int8/int8        
+/model.19/Split                                     BPU  id(1)     Split         0.983783           5.678534    int8/int8        
+/model.19/m.0/cv1/conv/Conv                         BPU  id(1)     Conv          0.995332           5.678534    int8/int8        
+/model.19/m.0/cv1/act/Mul                           BPU  id(1)     HzSwish       0.997171           2.890245    int8/int8        
+/model.19/m.0/m/m.0/cv1/conv/Conv                   BPU  id(1)     Conv          0.992778           1.986053    int8/int8        
+/model.19/m.0/m/m.0/cv1/act/Mul                     BPU  id(1)     HzSwish       0.992220           7.604826    int8/int8        
+/model.19/m.0/m/m.0/cv2/conv/Conv                   BPU  id(1)     Conv          0.994134           5.181183    int8/int8        
+/model.19/m.0/m/m.0/cv2/act/Mul                     BPU  id(1)     HzSwish       0.993764           10.389152   int8/int8        
+UNIT_CONV_FOR_/model.19/m.0/m/m.0/Add               BPU  id(1)     Conv          0.997171           1.986053    int8/int8        
+/model.19/m.0/m/m.1/cv1/conv/Conv                   BPU  id(1)     Conv          0.993687           5.798240    int8/int8        
+/model.19/m.0/m/m.1/cv1/act/Mul                     BPU  id(1)     HzSwish       0.993239           7.636153    int8/int8        
+/model.19/m.0/m/m.1/cv2/conv/Conv                   BPU  id(1)     Conv          0.995063           6.983186    int8/int8        
+/model.19/m.0/m/m.1/cv2/act/Mul                     BPU  id(1)     HzSwish       0.995978           24.694231   int8/int8        
+UNIT_CONV_FOR_/model.19/m.0/m/m.1/Add               BPU  id(1)     Conv          0.995840           5.798240    int8/int8        
+/model.19/m.0/cv2/conv/Conv                         BPU  id(1)     Conv          0.987249           5.678534    int8/int8        
+/model.19/m.0/cv2/act/Mul                           BPU  id(1)     HzSwish       0.983652           10.737324   int8/int8        
+/model.19/m.0/Concat                                BPU  id(1)     Concat        0.996068           20.814892   int8/int8        
+/model.19/m.0/cv3/conv/Conv                         BPU  id(1)     Conv          0.993616           20.814892   int8/int8        
+/model.19/m.0/cv3/act/Mul                           BPU  id(1)     HzSwish       0.991999           29.522896   int8/int8        
+/model.19/Split_output_0_calibrated_Requantize      BPU  id(1)     HzRequantize                                 int8/int8        
+/model.19/Split_output_1_calibrated_Requantize      BPU  id(1)     HzRequantize                                 int8/int8        
+/model.19/Concat                                    BPU  id(1)     Concat        0.988641           5.678534    int8/int8        
+/model.19/cv2/conv/Conv                             BPU  id(1)     Conv          0.991631           9.806620    int8/int8        
+/model.19/cv2/act/Mul                               BPU  id(1)     HzSwish       0.991248           22.631588   int8/int8        
+/model.20/conv/Conv                                 BPU  id(1)     Conv          0.993372           5.183534    int8/int8        
+/model.20/act/Mul                                   BPU  id(1)     HzSwish       0.990059           10.000016   int8/int8        
+/model.21/Concat                                    BPU  id(1)     Concat        0.984733           6.938482    int8/int8        
+/model.22/cv1/conv/Conv                             BPU  id(1)     Conv          0.987364           6.938482    int8/int8        
+/model.22/cv1/act/Mul                               BPU  id(1)     HzSwish       0.984026           11.011394   int8/int8        
+/model.22/Split                                     BPU  id(1)     Split         0.983002           9.646426    int8/int8        
+/model.22/m.0/m.0.0/cv1/conv/Conv                   BPU  id(1)     Conv          0.995411           9.646426    int8/int8        
+/model.22/m.0/m.0.0/cv1/act/Mul                     BPU  id(1)     HzSwish       0.994630           7.295868    int8/int8        
+/model.22/m.0/m.0.0/cv2/conv/Conv                   BPU  id(1)     Conv          0.995473           5.192693    int8/int8        
+/model.22/m.0/m.0.0/cv2/act/Mul                     BPU  id(1)     HzSwish       0.995117           9.475517    int8/int8        
+UNIT_CONV_FOR_/model.22/m.0/m.0.0/Add               BPU  id(1)     Conv          0.992161           9.646426    int8/int8        
+/model.22/m.0/m.0.1/attn/qkv/conv/Conv              BPU  id(1)     Conv          0.993621           7.783101    int8/int8        
+/model.22/m.0/m.0.1/attn/Reshape                    BPU  id(1)     Reshape       0.993621           8.237562    int8/int8        
+/model.22/m.0/m.0.1/attn/Split                      BPU  id(1)     Split         0.994361           8.237562    int8/int8        
+/model.22/m.0/m.0.1/attn/Transpose                  BPU  id(1)     Transpose     0.994361           --          int8/int8        
+/model.22/m.0/m.0.1/attn/MatMul                     BPU  id(1)     MatMul        0.994482           8.237562    int8/int8        
+/model.22/m.0/m.0.1/attn/Mul                        BPU  id(1)     Conv          0.994482           93.046509   int8/int32       
+/model.22/m.0/m.0.1/attn/Softmax                    CPU  --        Softmax       0.986169           --          float/float      
+/model.22/m.0/m.0.1/attn/Transpose_1                BPU  id(2)     Transpose     0.986039           --          int8/int8        
+/model.22/m.0/m.0.1/attn/MatMul_1                   BPU  id(2)     MatMul        0.992841           0.969344    int8/int8        
+/model.22/m.0/m.0.1/attn/Reshape_1                  BPU  id(2)     Reshape       0.992841           6.279210    int8/int8        
+/model.22/m.0/m.0.1/attn/Reshape_2                  BPU  id(1)     Reshape       0.992684           --          int8/int8        
+/model.22/m.0/m.0.1/attn/pe/conv/Conv               BPU  id(2)     Conv          0.993110           8.237562    int8/int8        
+/model.22/m.0/m.0.1/attn/proj/conv/Conv             BPU  id(2)     Conv          0.992829           8.767183    int8/int8        
+/model.22/m.0/m.0.1/ffn/ffn.0/conv/Conv             BPU  id(2)     Conv          0.994849           9.660324    int8/int8        
+/model.22/m.0/m.0.1/ffn/ffn.0/act/Mul               BPU  id(2)     HzSwish       0.989257           15.397352   int8/int8        
+/model.22/m.0/m.0.1/ffn/ffn.1/conv/Conv             BPU  id(2)     Conv          0.988971           9.837165    int8/int8        
+/model.22/Split_output_0_calibrated_Requantize      BPU  id(1)     HzRequantize                                 int8/int8        
+/model.22/Split_output_1_calibrated_Requantize      BPU  id(1)     HzRequantize                                 int8/int8        
+/model.22/Concat                                    BPU  id(2)     Concat        0.990417           9.646426    int8/int8        
+/model.22/cv2/conv/Conv                             BPU  id(2)     Conv          0.994077           10.057459   int8/int8        
+/model.22/cv2/act/Mul                               BPU  id(2)     HzSwish       0.992399           18.179010   int8/int8        
+/model.23/cv2.0/cv2.0.0/conv/Conv                   BPU  id(1)     Conv          0.988348           4.716914    int8/int8        
+/model.23/cv2.0/cv2.0.0/act/Mul                     BPU  id(1)     HzSwish       0.992171           12.781306   int8/int8        
+/model.23/cv2.0/cv2.0.1/conv/Conv                   BPU  id(1)     Conv          0.969015           11.835280   int8/int8        
+/model.23/cv2.0/cv2.0.1/act/Mul                     BPU  id(1)     HzSwish       0.968654           22.059525   int8/int8        
+/model.23/cv2.0/cv2.0.2/Conv                        BPU  id(1)     Conv          0.986255           8.053659    int8/int8        
+/model.23/Reshape                                   BPU  id(1)     Reshape       0.986255           11.113904   int8/int8        
+/model.23/cv2.1/cv2.1.0/conv/Conv                   BPU  id(1)     Conv          0.991729           5.183534    int8/int8        
+/model.23/cv2.1/cv2.1.0/act/Mul                     BPU  id(1)     HzSwish       0.994992           12.225427   int8/int8        
+/model.23/cv2.1/cv2.1.1/conv/Conv                   BPU  id(1)     Conv          0.990860           11.243973   int8/int8        
+/model.23/cv2.1/cv2.1.1/act/Mul                     BPU  id(1)     HzSwish       0.990366           9.834978    int8/int8        
+/model.23/cv2.1/cv2.1.2/Conv                        BPU  id(1)     Conv          0.995849           7.241086    int8/int8        
+/model.23/Reshape_1                                 BPU  id(1)     Reshape       0.995849           11.113904   int8/int8        
+/model.23/cv2.2/cv2.2.0/conv/Conv                   BPU  id(2)     Conv          0.995776           11.891677   int8/int8        
+/model.23/cv2.2/cv2.2.0/act/Mul                     BPU  id(2)     HzSwish       0.996826           10.008700   int8/int8        
+/model.23/cv2.2/cv2.2.1/conv/Conv                   BPU  id(2)     Conv          0.989468           6.245993    int8/int8        
+/model.23/cv2.2/cv2.2.1/act/Mul                     BPU  id(2)     HzSwish       0.987510           6.630339    int8/int8        
+/model.23/cv2.2/cv2.2.2/Conv                        BPU  id(2)     Conv          0.994582           5.819304    int8/int8        
+/model.23/Reshape_2                                 BPU  id(2)     Reshape       0.994582           11.113904   int8/int8        
+/model.23/Concat                                    BPU  id(2)     Concat        0.989791           11.113904   int8/int8        
+/model.23/cv3.0/cv3.0.0/cv3.0.0.0/conv/Conv         BPU  id(1)     Conv          0.997717           4.716914    int8/int8        
+/model.23/cv3.0/cv3.0.0/cv3.0.0.0/act/Mul           BPU  id(1)     HzSwish       0.997543           12.944232   int8/int8        
+/model.23/cv3.0/cv3.0.0/cv3.0.0.1/conv/Conv         BPU  id(1)     Conv          0.981788           12.944201   int8/int8        
+/model.23/cv3.0/cv3.0.0/cv3.0.0.1/act/Mul           BPU  id(1)     HzSwish       0.981289           8.739277    int8/int8        
+/model.23/cv3.0/cv3.0.1/cv3.0.1.0/conv/Conv         BPU  id(1)     Conv          0.984302           8.674851    int8/int8        
+/model.23/cv3.0/cv3.0.1/cv3.0.1.0/act/Mul           BPU  id(1)     HzSwish       0.982800           18.901245   int8/int8        
+/model.23/cv3.0/cv3.0.1/cv3.0.1.1/conv/Conv         BPU  id(1)     Conv          0.984079           18.795971   int8/int8        
+/model.23/cv3.0/cv3.0.1/cv3.0.1.1/act/Mul           BPU  id(1)     HzSwish       0.985024           15.060349   int8/int8        
+/model.23/cv3.0/cv3.0.2/Conv                        BPU  id(1)     Conv          0.999831           14.398919   int8/int16       
+/model.23/Reshape_3                                 BPU  id(1)     Reshape       0.999831           13.137594   int16/int16      
+/model.23/cv3.1/cv3.1.0/cv3.1.0.0/conv/Conv         BPU  id(1)     Conv          0.996127           5.183534    int8/int8        
+/model.23/cv3.1/cv3.1.0/cv3.1.0.0/act/Mul           BPU  id(1)     HzSwish       0.995829           12.125896   int8/int8        
+/model.23/cv3.1/cv3.1.0/cv3.1.0.1/conv/Conv         BPU  id(1)     Conv          0.987037           12.125831   int8/int8        
+/model.23/cv3.1/cv3.1.0/cv3.1.0.1/act/Mul           BPU  id(1)     HzSwish       0.985904           8.686261    int8/int8        
+/model.23/cv3.1/cv3.1.1/cv3.1.1.0/conv/Conv         BPU  id(1)     Conv          0.982027           8.178413    int8/int8        
+/model.23/cv3.1/cv3.1.1/cv3.1.1.0/act/Mul           BPU  id(1)     HzSwish       0.976260           13.134148   int8/int8        
+/model.23/cv3.1/cv3.1.1/cv3.1.1.1/conv/Conv         BPU  id(1)     Conv          0.982488           8.822228    int8/int8        
+/model.23/cv3.1/cv3.1.1/cv3.1.1.1/act/Mul           BPU  id(1)     HzSwish       0.981757           7.314936    int8/int8        
+/model.23/cv3.1/cv3.1.2/Conv                        BPU  id(1)     Conv          0.999842           6.453060    int8/int16       
+/model.23/Reshape_4                                 BPU  id(1)     Reshape       0.999842           13.137594   int16/int16      
+/model.23/cv3.2/cv3.2.0/cv3.2.0.0/conv/Conv         BPU  id(2)     Conv          0.992143           11.891677   int8/int8        
+/model.23/cv3.2/cv3.2.0/cv3.2.0.0/act/Mul           BPU  id(2)     HzSwish       0.991974           12.884807   int8/int8        
+/model.23/cv3.2/cv3.2.0/cv3.2.0.1/conv/Conv         BPU  id(2)     Conv          0.992364           10.665133   int8/int8        
+/model.23/cv3.2/cv3.2.0/cv3.2.0.1/act/Mul           BPU  id(2)     HzSwish       0.993081           8.257901    int8/int8        
+/model.23/cv3.2/cv3.2.1/cv3.2.1.0/conv/Conv         BPU  id(2)     Conv          0.994551           8.255761    int8/int8        
+/model.23/cv3.2/cv3.2.1/cv3.2.1.0/act/Mul           BPU  id(2)     HzSwish       0.994907           13.664047   int8/int8        
+/model.23/cv3.2/cv3.2.1/cv3.2.1.1/conv/Conv         BPU  id(2)     Conv          0.994612           9.281610    int8/int8        
+/model.23/cv3.2/cv3.2.1/cv3.2.1.1/act/Mul           BPU  id(2)     HzSwish       0.995548           8.513144    int8/int8        
+/model.23/cv3.2/cv3.2.2/Conv                        BPU  id(2)     Conv          0.999871           8.511434    int8/int16       
+/model.23/Reshape_5                                 BPU  id(2)     Reshape       0.999871           13.137594   int16/int16      
+/model.23/Concat_1                                  BPU  id(2)     Concat        0.999834           13.137594   int16/int16      
+/model.23/Slice                                     BPU  id(2)     Slice         0.991322           11.113904   int8/int8        
+/model.23/Slice_1                                   BPU  id(2)     Slice         0.988395           11.113904   int8/int8        
+/model.23/Sub                                       BPU  id(2)     Sub           0.999388           35.500000   int8/int8        
+/model.23/Add_1                                     BPU  id(2)     Add           0.999509           35.500000   int8/int8        
+/model.23/Add_2                                     BPU  id(2)     Add           0.999763           35.344898   int8/int8        
+/model.23/Div_1_mul                                 BPU  id(2)     Mul           0.999763           71.368225   int8/int8        
+/model.23/Sub_1                                     BPU  id(2)     Sub           0.992533           37.613182   int8/int8        
+/model.23/Concat_2                                  BPU  id(2)     Concat        0.998628           35.663322   int8/int8        
+/model.23/Mul_2                                     BPU  id(2)     Mul           0.998359           35.663322   int8/int16       
+/model.23/Sigmoid                                   BPU  id(2)     Sigmoid       0.991817           13.137594   int16/int16      
+/model.23/Sigmoid_output_0_calibrated_Requantize    BPU  id(2)     HzRequantize                                 int16/int16      
+/model.23/Concat_3                                  BPU  id(2)     Concat        0.998359           361.312561  int16/int16
+2026-12-01 13:30:52,149 file: build.py func: build line No: 408 The quantify model output:
+=====================================================================================
+Node                Cosine Similarity  L1 Distance  L2 Distance  Chebyshev Distance  
+-------------------------------------------------------------------------------------
+/model.23/Concat_3  0.998359           2.013752     0.060395     158.024139
+2026-12-01 13:30:52,154 file: build.py func: build line No: 39 End to Horizon NN Model Convert.
+2026-12-01 13:30:52,295 file: hb_mapper_makertbin.py func: hb_mapper_makertbin line No: 601 start convert to *.bin file....
+2026-12-01 13:30:52,320 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4327 ONNX model output num : 1
+2026-12-01 13:30:52,323 file: layout_util.py func: layout_util line No: 15 set_featuremap_layout start
+2026-12-01 13:30:52,324 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4061 model_deps_info: {'hb_mapper_version': '1.23.8', 'hbdk_version': '3.49.14', 'hbdk_runtime_version': ' 3.15.54.0', 'horizon_nn_version': '1.0.6.3', 'onnx_model': '/work/bpu/yolo26n_scene_raw_288x160_opset11.onnx', 'march': 'bayes-e', 'layer_out_dump': False, 'log_level': 'DEBUG', 'working_dir': '/work/bpu/compiled', 'model_prefix': 'yolo26n_scene_bayese_288x160_nv12', 'input_names': ['images'], 'input_type_rt': ['nv12'], 'input_space_and_range': ['regular'], 'input_type_train': ['rgb'], 'input_layout_rt': [''], 'input_layout_train': ['NCHW'], 'norm_type': ['data_scale'], 'scale_value': ['0.00392156862745098,'], 'mean_value': [''], 'input_shape': ['1x3x160x288'], 'input_batch': [], 'cal_dir': ['/work/bpu/calibration_rgb_f32'], 'cal_data_type': ['float32'], 'preprocess_on': False, 'calibration_type': 'default', 'per_channel': 'False', 'hbdk_params': {'hbdk_pass_through_params': '--O2 --core-num 1 --fast --jobs 4 ', 'input-source': {'images': 'pyramid', '_default_value': 'ddr'}}, 'debug': False, 'compile_mode': 'latency'}
+2026-12-01 13:30:52,325 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4184 ############# model deps info #############
+2026-12-01 13:30:52,326 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4185 hb_mapper version   : 1.23.8
+2026-12-01 13:30:52,327 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4188 hbdk version        : 3.49.14
+2026-12-01 13:30:52,328 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4190 hbdk runtime version: 3.15.54.0
+2026-12-01 13:30:52,329 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4193 horizon_nn version  : 1.0.6.3
+2026-12-01 13:30:52,330 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4197 ############# model_parameters info #############
+2026-12-01 13:30:52,331 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4203 onnx_model          : /work/bpu/yolo26n_scene_raw_288x160_opset11.onnx
+2026-12-01 13:30:52,332 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4204 BPU march           : bayes-e
+2026-12-01 13:30:52,332 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4205 layer_out_dump      : False
+2026-12-01 13:30:52,333 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4206 log_level           : DEBUG
+2026-12-01 13:30:52,334 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4207 working dir         : /work/bpu/compiled
+2026-12-01 13:30:52,335 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4208 output_model_file_prefix: yolo26n_scene_bayese_288x160_nv12
+2026-12-01 13:30:52,336 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4229 ############# input_parameters info #############
+2026-12-01 13:30:52,337 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4247 ------------------------------------------
+2026-12-01 13:30:52,338 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4249 ---------input info : images ---------
+2026-12-01 13:30:52,339 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4250 input_name          : images
+2026-12-01 13:30:52,340 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4251 input_type_rt       : nv12
+2026-12-01 13:30:52,341 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4253 input_space&range   : regular
+2026-12-01 13:30:52,343 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4255 input_layout_rt     : None
+2026-12-01 13:30:52,344 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4256 input_type_train    : rgb
+2026-12-01 13:30:52,345 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4257 input_layout_train  : NCHW
+2026-12-01 13:30:52,346 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4258 norm_type           : data_scale
+2026-12-01 13:30:52,347 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4259 input_shape         : 1x3x160x288
+2026-12-01 13:30:52,348 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4267 scale_value         : 0.00392156862745098,
+2026-12-01 13:30:52,349 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4269 cal_data_dir        : /work/bpu/calibration_rgb_f32
+2026-12-01 13:30:52,351 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4271 cal_data_type       : float32
+2026-12-01 13:30:52,352 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4272 ---------input info : images end -------
+2026-12-01 13:30:52,353 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4273 ------------------------------------------
+2026-12-01 13:30:52,354 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4275 ############# calibration_parameters info #############
+2026-12-01 13:30:52,355 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4276 preprocess_on       : False
+2026-12-01 13:30:52,356 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4277 calibration_type:   : default
+2026-12-01 13:30:52,357 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4285 per_channel         : False
+2026-12-01 13:30:52,358 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4304 ############# compiler_parameters info #############
+2026-12-01 13:30:52,360 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4306 debug               : False
+2026-12-01 13:30:52,361 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4308 compile_mode        : latency
+2026-12-01 13:30:52,362 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4311 hbdk_pass_through_params: --O2 --core-num 1 --fast --jobs 4
+2026-12-01 13:30:52,364 file: onnx2horizonrt.py func: onnx2horizonrt line No: 4311 input-source        : {'images': 'pyramid', '_default_value': 'ddr'}
+2026-12-01 13:30:52,399 file: hb_mapper_makertbin.py func: hb_mapper_makertbin line No: 783 Convert to runtime bin file successfully!
+2026-12-01 13:30:52,402 file: hb_mapper_makertbin.py func: hb_mapper_makertbin line No: 784 End Model Convert

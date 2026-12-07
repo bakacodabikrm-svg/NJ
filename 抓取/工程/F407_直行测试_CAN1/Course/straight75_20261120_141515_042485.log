@@ -1,0 +1,44 @@
+[TX status]
+[TX status]
+STRAIGHT75 READY K0 mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=538/2730/391 minL=-1 profile=550/700/800
+[TX straight]
+STRAIGHT75 RUN TRAVEL mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=530/-1/391 minL=-1 profile=550/700/800
+STRAIGHT75 RUN WAIT WHEELS mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=530/-1/391 minL=-1 profile=550/700/800
+[TX status]
+[TX status]
+STRAIGHT75 STOPPING CAN mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=542/2673/394 minL=-1 profile=550/700/800
+[TX status]
+[TX status]
+[TX status]
+STRAIGHT75 STOPPING CAN mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=540/-1/392 minL=-1 profile=550/700/800
+[TX status]
+STRAIGHT75 STOPPING CAN mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=530/-1/393 minL=-1 profile=550/700/800
+[TX status]
+[TX status]
+[TX status]
+STRAIGHT75 STOPPING CAN mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=530/2787/389 minL=-1 profile=550/700/800
+[TX status]
+STRAIGHT75 STOPPING CAN mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=532/2758/396 minL=-1 profile=550/700/800
+[TX status]
+STRAIGHT75 STOPPING CAN mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=537/2747/394 minL=-1 profile=550/700/800
+[TX status]
+STRAIGHT75 STOPPING CAN mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=535/-1/389 minL=-1 profile=550/700/800
+[TX status]
+[TX status]
+STRAIGHT75 STOPPING CAN mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=531/2813/393 minL=-1 profile=550/700/800
+[TX status]
+STRAIGHT75 STOPPING CAN mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=532/2765/393 minL=-1 profile=550/700/800
+[TX status]
+STRAIGHT75 STOPPING CAN mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=537/-1/389 minL=-1 profile=550/700/800
+[TX status]
+[TX status]
+STRAIGHT75 STOPPING CAN mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=541/-1/394 minL=-1 profile=550/700/800
+[TX stop]
+[TX status]
+STRAIGHT75 STOPPING CAN mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=531/-1/395 minL=-1 profile=550/700/800
+[TX status]
+STRAIGHT75 STOPPING CAN mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=535/2800/388 minL=-1 profile=550/700/800
+[TX status]
+STRAIGHT75 STOPPING CAN mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=528/2838/390 minL=-1 profile=550/700/800
+[TX status]
+STRAIGHT75 STOPPING CAN mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=546/2735/392 minL=-1 profile=550/700/800

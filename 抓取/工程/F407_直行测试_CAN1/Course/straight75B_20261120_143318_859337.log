@@ -1,0 +1,46 @@
+[TX status]
+[TX status]
+STRAIGHT75 READY K0 mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=524/2856/-1 minL=-1 profile=550/700/800 rev=B idle=A brakes=0
+[TX straight]
+STRAIGHT75 RUN TRAVEL mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=529/2744/-1 minL=-1 profile=550/700/800 rev=B idle=A brakes=0
+STRAIGHT75 RUN WAIT WHEELS mm=0 cmd=0 enc=0 peak=0 right_cmd=0 yaw_cdeg=0 F/L/R=529/2744/-1 minL=-1 profile=550/700/800 rev=B idle=A brakes=0
+STRAIGHT75 RUN CRUISE mm=38 cmd=315 enc=180 peak=180 right_cmd=0 yaw_cdeg=-1 F/L/R=529/-1/-1 minL=2744 profile=550/700/800 rev=B idle=A brakes=0
+STRAIGHT75 RUN CRUISE mm=189 cmd=550 enc=409 peak=409 right_cmd=0 yaw_cdeg=-16 F/L/R=497/-1/-1 minL=2701 profile=550/700/800 rev=B idle=A brakes=0
+STRAIGHT75 RUN FRONT CLEARANCE mm=461 cmd=518 enc=533 peak=562 right_cmd=0 yaw_cdeg=8 F/L/R=490/87/-1 minL=84 profile=550/700/800 rev=B idle=A brakes=0
+STRAIGHT75 RUN FRONT CLEARANCE mm=719 cmd=546 enc=531 peak=572 right_cmd=0 yaw_cdeg=1 F/L/R=504/84/-1 minL=84 profile=550/700/800 rev=B idle=A brakes=0
+[TX status]
+STRAIGHT75 RUN CRUISE mm=763 cmd=550 enc=543 peak=572 right_cmd=0 yaw_cdeg=-24 F/L/R=515/82/-1 minL=82 profile=550/700/800 rev=B idle=A brakes=0
+STRAIGHT75 RUN CRUISE mm=1004 cmd=550 enc=557 peak=580 right_cmd=0 yaw_cdeg=-33 F/L/R=597/80/-1 minL=79 profile=550/700/800 rev=B idle=A brakes=0
+STRAIGHT75 RUN CRUISE mm=1270 cmd=550 enc=540 peak=580 right_cmd=3 yaw_cdeg=2 F/L/R=530/76/-1 minL=76 profile=550/700/800 rev=B idle=A brakes=0
+STRAIGHT75 RUN CRUISE mm=1555 cmd=550 enc=550 peak=593 right_cmd=9 yaw_cdeg=-16 F/L/R=540/76/-1 minL=76 profile=550/700/800 rev=B idle=A brakes=0
+[TX status]
+STRAIGHT75 RUN CRUISE mm=1907 cmd=550 enc=550 peak=593 right_cmd=0 yaw_cdeg=24 F/L/R=541/80/-1 minL=76 profile=550/700/800 rev=B idle=A brakes=0
+STRAIGHT75 RUN CRUISE mm=2368 cmd=550 enc=557 peak=593 right_cmd=14 yaw_cdeg=-7 F/L/R=559/76/-1 minL=74 profile=550/700/800 rev=B idle=A brakes=0
+STRAIGHT75 RUN CRUISE mm=2654 cmd=550 enc=540 peak=593 right_cmd=6 yaw_cdeg=-2 F/L/R=603/77/-1 minL=74 profile=550/700/800 rev=B idle=A brakes=0
+STRAIGHT75 RUN CRUISE mm=2917 cmd=550 enc=538 peak=593 right_cmd=18 yaw_cdeg=10 F/L/R=651/75/-1 minL=73 profile=550/700/800 rev=B idle=A brakes=0
+[TX status]
+STRAIGHT75 RUN CRUISE mm=3027 cmd=550 enc=573 peak=593 right_cmd=20 yaw_cdeg=-15 F/L/R=774/76/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=0
+STRAIGHT75 RUN CRUISE mm=3204 cmd=550 enc=563 peak=593 right_cmd=0 yaw_cdeg=-53 F/L/R=691/87/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=0
+STRAIGHT75 RUN LINEAR BRAKE mm=3466 cmd=458 enc=524 peak=593 right_cmd=2 yaw_cdeg=42 F/L/R=531/78/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=1
+STRAIGHT75 RUN LINEAR BRAKE mm=3677 cmd=64 enc=267 peak=593 right_cmd=5 yaw_cdeg=75 F/L/R=353/79/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=1
+STRAIGHT75 RUN LINEAR BRAKE mm=3754 cmd=55 enc=53 peak=593 right_cmd=0 yaw_cdeg=171 F/L/R=242/79/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=1
+[TX status]
+STRAIGHT75 RUN LINEAR BRAKE mm=3770 cmd=55 enc=54 peak=593 right_cmd=0 yaw_cdeg=32 F/L/R=232/82/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=1
+STRAIGHT75 RUN FINAL GAP mm=3865 cmd=55 enc=50 peak=593 right_cmd=0 yaw_cdeg=-34 F/L/R=140/85/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=1
+[TX status]
+STRAIGHT75 RUN FINAL GAP mm=3882 cmd=52 enc=54 peak=593 right_cmd=0 yaw_cdeg=-28 F/L/R=117/84/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=1
+STRAIGHT75 RUN FINAL GAP mm=3892 cmd=40 enc=45 peak=593 right_cmd=0 yaw_cdeg=-21 F/L/R=112/86/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=1
+STRAIGHT75 RUN FINAL GAP mm=3907 cmd=21 enc=23 peak=593 right_cmd=0 yaw_cdeg=-11 F/L/R=97/87/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=1
+STRAIGHT75 RUN FINAL GAP mm=3918 cmd=14 enc=15 peak=593 right_cmd=0 yaw_cdeg=-15 F/L/R=85/89/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=1
+STRAIGHT75 RUN SETTLING mm=3923 cmd=0 enc=7 peak=593 right_cmd=0 yaw_cdeg=-14 F/L/R=79/88/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=1
+[TX status]
+STRAIGHT75 STOPPING FRONT75 mm=3924 cmd=0 enc=3 peak=593 right_cmd=0 yaw_cdeg=-15 F/L/R=78/86/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=1
+STRAIGHT75 DONE FRONT75 mm=3924 cmd=0 enc=0 peak=593 right_cmd=0 yaw_cdeg=-15 F/L/R=78/86/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=1
+[TX status]
+STRAIGHT75 DONE FRONT75 mm=3924 cmd=0 enc=0 peak=593 right_cmd=0 yaw_cdeg=-15 F/L/R=77/88/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=1
+[TX status]
+STRAIGHT75 DONE FRONT75 mm=3924 cmd=0 enc=0 peak=593 right_cmd=0 yaw_cdeg=-15 F/L/R=78/88/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=1
+[TX status]
+STRAIGHT75 DONE FRONT75 mm=3924 cmd=0 enc=0 peak=593 right_cmd=0 yaw_cdeg=-15 F/L/R=78/87/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=1
+[TX status]
+STRAIGHT75 DONE FRONT75 mm=3924 cmd=0 enc=0 peak=593 right_cmd=0 yaw_cdeg=-15 F/L/R=-1/21/-1 minL=72 profile=550/700/800 rev=B idle=A brakes=1

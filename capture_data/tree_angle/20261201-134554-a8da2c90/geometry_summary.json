@@ -1,0 +1,136 @@
+{
+  "used": 12,
+  "rejected": {},
+  "statistics": {
+    "pair_skew_ms": {
+      "median": 21.9335,
+      "min": 9.3284,
+      "max": 24.1003
+    },
+    "left_upper_z_mm": {
+      "median": 246.0,
+      "min": 246.0,
+      "max": 248.0
+    },
+    "left_lower_z_mm": {
+      "median": 330.0,
+      "min": 330.0,
+      "max": 330.0
+    },
+    "right_z_mm": {
+      "median": 340.0,
+      "min": 339.0,
+      "max": 341.0
+    },
+    "left_upper_depth_coverage": {
+      "median": 0.9981,
+      "min": 0.9943,
+      "max": 1.0
+    },
+    "left_lower_depth_coverage": {
+      "median": 0.9839,
+      "min": 0.9754,
+      "max": 0.9887
+    },
+    "right_depth_coverage": {
+      "median": 0.9991,
+      "min": 0.9868,
+      "max": 1.0
+    },
+    "delta_optical_z_mm": {
+      "median": 94.0,
+      "min": 91.0,
+      "max": 95.0
+    },
+    "delta_ground_right_mm": {
+      "median": 266.835,
+      "min": 264.3203,
+      "max": 268.5793
+    },
+    "delta_ground_forward_mm": {
+      "median": 124.4797,
+      "min": 122.4491,
+      "max": 125.4194
+    },
+    "delta_height_mm": {
+      "median": 3.0544,
+      "min": 0.33,
+      "max": 7.2289
+    },
+    "fruit_angle_deg": {
+      "median": 24.9202,
+      "min": 24.8394,
+      "max": 25.1554
+    },
+    "lower_fruit_angle_deg": {
+      "median": 25.178,
+      "min": 25.1266,
+      "max": 25.5402
+    },
+    "lower_fruit_delta_optical_z_mm": {
+      "median": 10.0,
+      "min": 9.0,
+      "max": 11.0
+    },
+    "branch_angle_deg": {
+      "median": 24.0261,
+      "min": 23.7918,
+      "max": 24.3128
+    },
+    "trunk_tilt_deg": {
+      "median": 1.2424,
+      "min": 1.0914,
+      "max": 1.486
+    },
+    "trunk_right_deg": {
+      "median": 1.2361,
+      "min": 1.0901,
+      "max": 1.475
+    },
+    "trunk_forward_deg": {
+      "median": 0.1308,
+      "min": 0.0399,
+      "max": 0.2448
+    },
+    "trunk_to_outer_floor_deg": {
+      "median": 1.3582,
+      "min": 1.2507,
+      "max": 1.5949
+    },
+    "floor_plane_normals_delta_deg": {
+      "median": 0.5211,
+      "min": 0.3304,
+      "max": 0.682
+    },
+    "platform_camera_height_mm": {
+      "median": 453.0049,
+      "min": 452.8132,
+      "max": 453.2458
+    },
+    "platform_inliers": {
+      "median": 0.9791,
+      "min": 0.9735,
+      "max": 0.9918
+    },
+    "platform_plane_rms_mm": {
+      "median": 1.4841,
+      "min": 1.47,
+      "max": 1.4965
+    },
+    "outer_floor_plane_rms_mm": {
+      "median": 2.7756,
+      "min": 2.6198,
+      "max": 2.9064
+    },
+    "trunk_fit_rms_mm": {
+      "median": 0.9672,
+      "min": 0.7871,
+      "max": 1.1668
+    },
+    "trunk_span_mm": {
+      "median": 145.6104,
+      "min": 145.5188,
+      "max": 146.1174
+    }
+  }
+}

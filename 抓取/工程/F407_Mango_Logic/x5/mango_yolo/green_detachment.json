@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "camera_serial": "AY4J53100HG",
+ "fruit_mark": 2,
+ "visible_surface": true,
+ "enabled_for_control": false,
+ "minimum": {
+  "drop": 0.38,
+  "gap": 0.1,
+  "vacancy": 0.68,
+  "overlap": 0.1
+ }
+}

@@ -1,0 +1,3 @@
+mango
+tree_trunk_branch
+canopy_foliage

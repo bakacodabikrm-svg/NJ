@@ -1,0 +1,88 @@
+{
+  "firmware_serial": "X5 rev=SHUTTLE75R29.2 eth=100M-full peer=1 bench=OFF job=0 flags=6 wheel_age=30 vFL=0/0 yaw10=428 rate10=0 arm=IDLE last=0 result=0",
+  "flash": {
+    "mode": "verify",
+    "image": "F407_Six_Furrows.hex",
+    "hex_sha256": "0d2e29a04a5e6796969cc6fb396876a189c72bd3e79dfbd4ab76b0250a06e74d",
+    "checked_bytes": 91312,
+    "read_bytes": 91312,
+    "read_sha256": "e94cb04c0e11783a0f5264a1895f2af6d4769ecf77940bad5bc680ddc74b7e9c",
+    "matched": true
+  },
+  "camera_exposure_ms": 30,
+  "first_job_R29_1": {
+    "job": 1763236287,
+    "ended_before_motion": true,
+    "last_error": "WATCHDOG_RESTORE",
+    "actual_restored_timeout_ms": [
+      0,
+      0,
+      0
+    ]
+  },
+  "R29_2": {
+    "watchdog_configuration_access_during_pick": false,
+    "job": 650790366,
+    "stop_ms": 186,
+    "fruit_mark": 1,
+    "surface_mm": 236.0,
+    "commanded_mm": 157.6,
+    "recorded_close_peak_mA": 1220,
+    "end_reason": "EMPTY_GRIP",
+    "result_code": 2,
+    "stages_observed": [
+      [
+        "IDLE",
+        null
+      ],
+      [
+        "PREFLIGHT",
+        null
+      ],
+      [
+        "APPROACH",
+        null
+      ],
+      [
+        "EXTEND",
+        null
+      ],
+      [
+        "CLOSE",
+        null
+      ],
+      [
+        "STOPPING",
+        "EMPTY_GRIP"
+      ],
+      [
+        "FAILED",
+        "EMPTY_GRIP"
+      ]
+    ],
+    "fruit_detached": false,
+    "pull_executed": false,
+    "retract_executed": false,
+    "final_motors": {
+      "1": {
+        "angle_deg": 1000.0,
+        "rpm": 0.0,
+        "phase_mA": 30,
+        "flags": 3
+      },
+      "3": {
+        "angle_deg": 9613.5,
+        "rpm": 0.0,
+        "phase_mA": 14,
+        "flags": 3
+      },
+      "5": {
+        "angle_deg": 24.3,
+        "rpm": 0.0,
+        "phase_mA": 2,
+        "flags": 1
+      }
+    },
+    "actual_slide_mm": 157.6
+  }
+}

@@ -1,0 +1,16 @@
+> status
+ARC110 READY IDLE phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=72/75/3352/425 encF/R=0/0 exitR=0 center=0 t=0 rev=SHUTTLE75R31.44-RIDGES
+> row220 can
+BASEFAULT none
+BASEWHEELS ms=46103 flags=03/03/03/03 rpm=0/0/0/0
+BASELOOP approach_ms=5 scout_can_ms=10 can_min_ms=20 position_interval_ms=0
+> x5status
+X5 rev=SHUTTLE75R31.44-RIDGES eth=waiting-for-link peer=0 bench=OFF job=0 flags=2 wheel_age=72 vFL=0/0 yaw10=0 rate10=0 arm=IDLE last=0 result=0
+> imu
+IMU yaw_cdeg=0 age_ms=4294967295 frames=0 gyro_frames=0 board_ms=47150 baud=230400 probe=0 drops=0 ore=0 bad=0 control_yaw_cdeg=0 wheel_backup=0
+> imu baud 230400
+IMUCFG baud=230400 verified=1 save_sent=1
+> imu
+IMU yaw_cdeg=-2144 age_ms=83 frames=21 gyro_frames=21 board_ms=51861 baud=230400 probe=1 drops=0 ore=0 bad=0 control_yaw_cdeg=0 wheel_backup=0
+> imu
+IMU yaw_cdeg=-2144 age_ms=93 frames=26 gyro_frames=26 board_ms=52373 baud=230400 probe=1 drops=0 ore=0 bad=0 control_yaw_cdeg=0 wheel_backup=0

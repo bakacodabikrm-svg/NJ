@@ -1,0 +1,4 @@
+Load "..\\Build\\Course_R31_33_RIDGES\\F407_Six_Furrows.axf" 
+Erase Failed!RDDI-DAP Error
+Error: Flash Download failed  -  "Cortex-M4"
+Flash Load finished at 15:01:08

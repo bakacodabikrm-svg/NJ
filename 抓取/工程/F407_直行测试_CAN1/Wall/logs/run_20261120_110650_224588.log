@@ -1,0 +1,64 @@
+TRACE ms=101428 CRUISE front/left=1892/65 fwd/side=188/28 rpm_ID1234=46/35/35/47 yaw_err_cdeg=23 ch0=H
+TRACE ms=101678 CRUISE front/left=1832/67 fwd/side=400/14 rpm_ID1234=54/62/69/65 yaw_err_cdeg=41 ch0=H
+TRACE ms=101928 CRUISE front/left=1778/63 fwd/side=566/2 rpm_ID1234=89/95/99/94 yaw_err_cdeg=53 ch0=H
+TRACE ms=102178 WAIT GYRO front/left=1672/58 fwd/side=0/0 rpm_ID1234=118/129/125/121 yaw_err_cdeg=-32768 ch0=H
+TRACE ms=102428 WAIT GYRO front/left=1586/54 fwd/side=0/0 rpm_ID1234=89/94/95/90 yaw_err_cdeg=-32768 ch0=H
+TRACE ms=102678 GYRO STRAIGHT front/left=1500/51 fwd/side=7/0 rpm_ID1234=61/65/58/55 yaw_err_cdeg=58 ch0=H
+TRACE ms=102928 CRUISE front/left=1439/50 fwd/side=188/-4 rpm_ID1234=31/39/33/27 yaw_err_cdeg=79 ch0=H
+TRACE ms=103178 CRUISE front/left=1417/49 fwd/side=400/-45 rpm_ID1234=54/57/60/59 yaw_err_cdeg=22 ch0=H
+TRACE ms=103428 CRUISE front/left=1335/56 fwd/side=566/-76 rpm_ID1234=86/87/94/89 yaw_err_cdeg=-23 ch0=H
+TRACE ms=103678 CRUISE front/left=1266/54 fwd/side=595/-79 rpm_ID1234=119/123/126/124 yaw_err_cdeg=-109 ch0=H
+TRACE ms=103928 CRUISE front/left=1121/51 fwd/side=599/-23 rpm_ID1234=155/148/140/154 yaw_err_cdeg=-126 ch0=H
+TRACE ms=104178 WAIT GYRO front/left=958/51 fwd/side=0/0 rpm_ID1234=152/142/135/148 yaw_err_cdeg=-32768 ch0=H
+TRACE ms=104428 WAIT GYRO front/left=857/53 fwd/side=0/0 rpm_ID1234=126/110/101/114 yaw_err_cdeg=-32768 ch0=H
+TRACE ms=104678 WAIT GYRO front/left=748/68 fwd/side=0/0 rpm_ID1234=89/73/60/77 yaw_err_cdeg=-32768 ch0=H
+TRACE ms=104928 CRUISE front/left=699/81 fwd/side=94/15 rpm_ID1234=57/37/38/53 yaw_err_cdeg=-70 ch0=H
+TRACE ms=105178 ACQUIRE LEFT front/left=652/96 fwd/side=307/81 rpm_ID1234=39/47/45/39 yaw_err_cdeg=68 ch0=H
+TRACE ms=105428 ACQUIRE LEFT front/left=614/93 fwd/side=512/74 rpm_ID1234=69/78/73/69 yaw_err_cdeg=68 ch0=H
+TRACE ms=105678 ACQUIRE LEFT front/left=531/98 fwd/side=0/0 rpm_ID1234=48/60/66/60 yaw_err_cdeg=74 ch0=H
+TRACE ms=105928 ACQUIRE LEFT front/left=474/100 fwd/side=154/57 rpm_ID1234=27/36/33/30 yaw_err_cdeg=73 ch0=H
+TRACE ms=106178 APPROACH front/left=449/93 fwd/side=363/103 rpm_ID1234=32/59/74/52 yaw_err_cdeg=33 ch0=H
+TRACE ms=106428 WAIT GYRO front/left=373/89 fwd/side=0/0 rpm_ID1234=73/95/100/75 yaw_err_cdeg=-32768 ch0=H
+TRACE ms=106678 WAIT GYRO front/left=317/86 fwd/side=0/0 rpm_ID1234=42/58/57/38 yaw_err_cdeg=-32768 ch0=H
+TRACE ms=106928 APPROACH front/left=261/75 fwd/side=94/1 rpm_ID1234=3/26/35/13 yaw_err_cdeg=59 ch0=H
+TRACE ms=107178 APPROACH front/left=230/67 fwd/side=221/14 rpm_ID1234=41/46/44/35 yaw_err_cdeg=45 ch0=H
+TRACE ms=107428 APPROACH front/left=198/68 fwd/side=184/14 rpm_ID1234=53/62/62/51 yaw_err_cdeg=49 ch0=H
+TRACE ms=107678 APPROACH front/left=138/72 fwd/side=121/13 rpm_ID1234=33/35/37/33 yaw_err_cdeg=6 ch0=H
+TRACE ms=107928 APPROACH front/left=114/72 fwd/side=69/12 rpm_ID1234=14/19/22/17 yaw_err_cdeg=-15 ch0=H
+TRACE ms=108178 APPROACH front/left=92/67 fwd/side=33/10 rpm_ID1234=3/8/8/2 yaw_err_cdeg=-38 ch0=H
+TRACE ms=108428 APPROACH front/left=80/60 fwd/side=15/1 rpm_ID1234=3/4/3/3 yaw_err_cdeg=-20 ch0=H
+TRACE ms=108678 SETTLING front/left=77/71 fwd/side=0/0 rpm_ID1234=0/0/0/0 yaw_err_cdeg=-20 ch0=H
+TRACE ms=108963 AT WALL front/left=78/74 fwd/side=0/0 rpm_ID1234=0/0/0/0 yaw_err_cdeg=-22 ch0=H
+WALL DONE AT WALL fw=WALL7 field_max=700 cruise_mm_s=600 last_ctl=77/76 raw=200/331 cmd_fwd_mm_s=0 cmd_left_mm_s=0 rpm_ID1234=0/0/0/0 yaw_err_cdeg=17927
+TRACE ms=101178 CRUISE front/left=1923/63 fwd/side=7/0 rpm_ID1234=77/67/62/75 yaw_err_cdeg=-15 ch0=H
+TRACE ms=101428 CRUISE front/left=1892/65 fwd/side=188/28 rpm_ID1234=46/35/35/47 yaw_err_cdeg=23 ch0=H
+TRACE ms=101678 CRUISE front/left=1832/67 fwd/side=400/14 rpm_ID1234=54/62/69/65 yaw_err_cdeg=41 ch0=H
+TRACE ms=101928 CRUISE front/left=1778/63 fwd/side=566/2 rpm_ID1234=89/95/99/94 yaw_err_cdeg=53 ch0=H
+TRACE ms=102178 WAIT GYRO front/left=1672/58 fwd/side=0/0 rpm_ID1234=118/129/125/121 yaw_err_cdeg=-32768 ch0=H
+TRACE ms=102428 WAIT GYRO front/left=1586/54 fwd/side=0/0 rpm_ID1234=89/94/95/90 yaw_err_cdeg=-32768 ch0=H
+TRACE ms=102678 GYRO STRAIGHT front/left=1500/51 fwd/side=7/0 rpm_ID1234=61/65/58/55 yaw_err_cdeg=58 ch0=H
+TRACE ms=102928 CRUISE front/left=1439/50 fwd/side=188/-4 rpm_ID1234=31/39/33/27 yaw_err_cdeg=79 ch0=H
+TRACE ms=103178 CRUISE front/left=1417/49 fwd/side=400/-45 rpm_ID1234=54/57/60/59 yaw_err_cdeg=22 ch0=H
+TRACE ms=103428 CRUISE front/left=1335/56 fwd/side=566/-76 rpm_ID1234=86/87/94/89 yaw_err_cdeg=-23 ch0=H
+TRACE ms=103678 CRUISE front/left=1266/54 fwd/side=595/-79 rpm_ID1234=119/123/126/124 yaw_err_cdeg=-109 ch0=H
+TRACE ms=103928 CRUISE front/left=1121/51 fwd/side=599/-23 rpm_ID1234=155/148/140/154 yaw_err_cdeg=-126 ch0=H
+TRACE ms=104178 WAIT GYRO front/left=958/51 fwd/side=0/0 rpm_ID1234=152/142/135/148 yaw_err_cdeg=-32768 ch0=H
+TRACE ms=104428 WAIT GYRO front/left=857/53 fwd/side=0/0 rpm_ID1234=126/110/101/114 yaw_err_cdeg=-32768 ch0=H
+TRACE ms=104678 WAIT GYRO front/left=748/68 fwd/side=0/0 rpm_ID1234=89/73/60/77 yaw_err_cdeg=-32768 ch0=H
+TRACE ms=104928 CRUISE front/left=699/81 fwd/side=94/15 rpm_ID1234=57/37/38/53 yaw_err_cdeg=-70 ch0=H
+TRACE ms=105178 ACQUIRE LEFT front/left=652/96 fwd/side=307/81 rpm_ID1234=39/47/45/39 yaw_err_cdeg=68 ch0=H
+TRACE ms=105428 ACQUIRE LEFT front/left=614/93 fwd/side=512/74 rpm_ID1234=69/78/73/69 yaw_err_cdeg=68 ch0=H
+TRACE ms=105678 ACQUIRE LEFT front/left=531/98 fwd/side=0/0 rpm_ID1234=48/60/66/60 yaw_err_cdeg=74 ch0=H
+TRACE ms=105928 ACQUIRE LEFT front/left=474/100 fwd/side=154/57 rpm_ID1234=27/36/33/30 yaw_err_cdeg=73 ch0=H
+TRACE ms=106178 APPROACH front/left=449/93 fwd/side=363/103 rpm_ID1234=32/59/74/52 yaw_err_cdeg=33 ch0=H
+TRACE ms=106428 WAIT GYRO front/left=373/89 fwd/side=0/0 rpm_ID1234=73/95/100/75 yaw_err_cdeg=-32768 ch0=H
+TRACE ms=106678 WAIT GYRO front/left=317/86 fwd/side=0/0 rpm_ID1234=42/58/57/38 yaw_err_cdeg=-32768 ch0=H
+TRACE ms=106928 APPROACH front/left=261/75 fwd/side=94/1 rpm_ID1234=3/26/35/13 yaw_err_cdeg=59 ch0=H
+TRACE ms=107178 APPROACH front/left=230/67 fwd/side=221/14 rpm_ID1234=41/46/44/35 yaw_err_cdeg=45 ch0=H
+TRACE ms=107428 APPROACH front/left=198/68 fwd/side=184/14 rpm_ID1234=53/62/62/51 yaw_err_cdeg=49 ch0=H
+TRACE ms=107678 APPROACH front/left=138/72 fwd/side=121/13 rpm_ID1234=33/35/37/33 yaw_err_cdeg=6 ch0=H
+TRACE ms=107928 APPROACH front/left=114/72 fwd/side=69/12 rpm_ID1234=14/19/22/17 yaw_err_cdeg=-15 ch0=H
+TRACE ms=108178 APPROACH front/left=92/67 fwd/side=33/10 rpm_ID1234=3/8/8/2 yaw_err_cdeg=-38 ch0=H
+TRACE ms=108428 APPROACH front/left=80/60 fwd/side=15/1 rpm_ID1234=3/4/3/3 yaw_err_cdeg=-20 ch0=H
+TRACE ms=108678 SETTLING front/left=77/71 fwd/side=0/0 rpm_ID1234=0/0/0/0 yaw_err_cdeg=-20 ch0=H
+TRACE ms=108963 AT WALL front/left=78/74 fwd/side=0/0 rpm_ID1234=0/0/0/0 yaw_err_cdeg=-22 ch0=H

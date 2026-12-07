@@ -1,0 +1,613 @@
+{
+  "pick_id": "20261202_214828_94_m1_200.0mm",
+  "started_at": "2026-12-02T21:48:28.946",
+  "mark": 1,
+  "requested_stroke_mm": null,
+  "resolved_stroke_mm": 200.0,
+  "manual_override": false,
+  "front_laser_mm": 66.0,
+  "rear_laser_mm": 64.0,
+  "yaw_deg": 7.32,
+  "depth_mm": 257.0,
+  "outward_mm": null,
+  "height_mm": 457.2,
+  "matched_target": {
+    "bbox": [
+      447,
+      48,
+      518,
+      144
+    ],
+    "confidence": 0.8351,
+    "class_name": "green_mango",
+    "depth_mm": 257.0,
+    "height_mm": 457.2,
+    "mark": 1,
+    "stroke_mm": 213.5,
+    "required_stroke_mm": 213.5,
+    "excess_mm": 13.5,
+    "stroke_limit_mm": 200,
+    "range_status": "measured",
+    "reason": "unverified_grasp_window",
+    "details": {
+      "high_height_mm": 462.0,
+      "low_height_mm": 369.0,
+      "tolerance_mm": 25,
+      "high_error_mm": -4.8,
+      "low_error_mm": 88.2,
+      "lift_deg": null,
+      "basis": "fixed_height",
+      "surface_support": 1648,
+      "clearance": "not_measured",
+      "camera_center_mm": [
+        125.07776676569844,
+        -66.4915573975228,
+        278.3115676085238
+      ]
+    }
+  },
+  "chassis_before": {
+    "route": {
+      "state": "READY",
+      "run_id": null,
+      "phase": null,
+      "s_mm": null,
+      "goal_mm": null,
+      "target_id": null,
+      "reason": "IDLE",
+      "age_s": 0.829,
+      "fresh": true
+    },
+    "drive": null,
+    "can1": {
+      "wheel_age_ms": 72,
+      "valid": true,
+      "velocity_mm_s": [
+        0,
+        0
+      ],
+      "age_s": 0.985,
+      "fresh": true
+    },
+    "arm": {
+      "phase": "DONE",
+      "job": 0,
+      "last_job": 3049763609,
+      "last_result": 1,
+      "bench": "OFF",
+      "age_s": 0.985,
+      "fresh": true
+    },
+    "imu": {
+      "yaw_deg": 7.32,
+      "sample_age_ms": 26,
+      "valid": true,
+      "age_s": 2.016,
+      "fresh": true
+    },
+    "ethernet": {
+      "link": "100M-full",
+      "peer": true,
+      "age_s": 0.985,
+      "fresh": true
+    },
+    "fault": {
+      "cause": null,
+      "id": null,
+      "op": null,
+      "frame": null,
+      "run_id": null,
+      "age_s": 1.672,
+      "fresh": true
+    },
+    "row_fault": null,
+    "arm_step": null,
+    "arm_end": null,
+    "scale": {
+      "left_milli": 1000,
+      "right_milli": 1000,
+      "forward_milli": 1000,
+      "age_s": 0.157,
+      "fresh": true
+    },
+    "power": null,
+    "wheel_status": {
+      "board_ms": 318560,
+      "flags": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "rpm": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "age_s": 1.672,
+      "fresh": true
+    },
+    "torque": null,
+    "laser": {
+      "distance_mm": [
+        66,
+        64,
+        null,
+        728
+      ],
+      "age_ms": [
+        27,
+        98,
+        34,
+        59
+      ],
+      "raw_status": [
+        9,
+        9,
+        5,
+        9
+      ],
+      "valid": [
+        true,
+        true,
+        null,
+        true
+      ],
+      "age_s": 2.36,
+      "fresh": true,
+      "have_line": false
+    },
+    "connected": true,
+    "revision": "SHUTTLE75R31.34-RIDGES",
+    "mode": "RIDGES",
+    "port": "COM20",
+    "port_open": true,
+    "connection_epoch": 2,
+    "last_action": "",
+    "error": "",
+    "upper_fault": "",
+    "remote_supported": true,
+    "can_start": true,
+    "can_jog": true,
+    "train_supported": true,
+    "scored_training_supported": true,
+    "trials": null,
+    "training_active": false,
+    "training_message": "",
+    "slip_milli": null,
+    "training_heading": null,
+    "last_training_fit": null,
+    "jog_right2200_supported": true,
+    "jog_right_max_mm": null,
+    "jog_long": true,
+    "jog_auto_pick": true,
+    "jog_speed_max_mm_s": 650,
+    "jog_torque_max_ma": 5000,
+    "train_adaptive_mm": 3000,
+    "train_adaptive_speed_max_mm_s": 550,
+    "train_adaptive_target_ms": 10000,
+    "ridge_jog_supported": true,
+    "lean_supported": true,
+    "lean_target_mm": 0,
+    "rolling_pick_supported": true,
+    "rolling_pick_enabled": false,
+    "live_load": null,
+    "can_read_power": true,
+    "power_supported": true,
+    "power_fault_stop": false,
+    "can_set_torque": false,
+    "torque_wait": "等待机械臂空闲回报",
+    "upper_read_supported": true,
+    "can_read_upper": true,
+    "can_calibrate_forward": true,
+    "jog_range_mm": [
+      20,
+      1000
+    ],
+    "can_stop": true
+  },
+  "before": {
+    "frame_id": "6177716342000-12",
+    "rgb_file": "before_rgb.jpg",
+    "depth_file": "before_depth.png",
+    "vision": {
+      "version": 1,
+      "frame_id": "6177716342000-12",
+      "width": 640,
+      "height": 360,
+      "timestamp": 1796219308.6791823,
+      "captured_at": 1796219308.5561333,
+      "camera_serial": "AY4J53100HG",
+      "image_file": "frame-0.jpg",
+      "image_sha256": "f7a11e1f2b63ebca5f503a1d57aec3470195bd463f12bf4eef1123b7c9581361",
+      "state": "detected",
+      "mode": "standby",
+      "targets": [
+        {
+          "bbox": [
+            447,
+            48,
+            518,
+            144
+          ],
+          "confidence": 0.8351,
+          "class_name": "green_mango",
+          "depth_mm": 257.0,
+          "height_mm": 457.2,
+          "mark": 1,
+          "stroke_mm": 213.5,
+          "required_stroke_mm": 213.5,
+          "excess_mm": 13.5,
+          "stroke_limit_mm": 200,
+          "range_status": "measured",
+          "reason": "unverified_grasp_window",
+          "details": {
+            "high_height_mm": 462.0,
+            "low_height_mm": 369.0,
+            "tolerance_mm": 25,
+            "high_error_mm": -4.8,
+            "low_error_mm": 88.2,
+            "lift_deg": null,
+            "basis": "fixed_height",
+            "surface_support": 1648,
+            "clearance": "not_measured",
+            "camera_center_mm": [
+              125.07776676569844,
+              -66.4915573975228,
+              278.3115676085238
+            ]
+          }
+        },
+        {
+          "bbox": [
+            359,
+            156,
+            415,
+            216
+          ],
+          "confidence": 0.7075,
+          "class_name": "green_mango",
+          "depth_mm": 316.0,
+          "height_mm": 366.4,
+          "mark": 2,
+          "stroke_mm": 213.1,
+          "required_stroke_mm": 213.1,
+          "excess_mm": 13.1,
+          "stroke_limit_mm": 200,
+          "range_status": "measured",
+          "reason": "unverified_grasp_window",
+          "details": {
+            "high_height_mm": 462.0,
+            "low_height_mm": 369.0,
+            "tolerance_mm": 25,
+            "high_error_mm": -95.6,
+            "low_error_mm": -2.6,
+            "lift_deg": null,
+            "basis": "fixed_height",
+            "surface_support": 644,
+            "clearance": "not_measured",
+            "camera_center_mm": [
+              58.916904837511716,
+              3.196215452306242,
+              336.66802764292413
+            ]
+          }
+        }
+      ],
+      "run_id": null,
+      "phase": "idle",
+      "last_run": {
+        "run_id": 1790235992,
+        "phase": "fault",
+        "s_mm": 76,
+        "timestamp": 1796214741.882749
+      },
+      "last_pick": {
+        "run_id": 2543074966,
+        "phase": "done",
+        "s_mm": 2499,
+        "timestamp": 1796190621.5212274,
+        "target_id": 3,
+        "status": "empty",
+        "reason": "empty_grip_and_arm_returned",
+        "timestamp_basis": "pick_result"
+      },
+      "devices": {
+        "x5": true,
+        "camera": true,
+        "depth": true,
+        "f407": true
+      },
+      "depth_file": "depth-0.png",
+      "depth_sha256": "a55b585cdf95499109128c5f94e04fa79bcb8be453a3aec8bca9c976c18bbb97"
+    }
+  },
+  "status": "error",
+  "finished_at": "2026-12-02T21:48:40.407",
+  "duration_s": 11.46,
+  "ok": false,
+  "message": "X5 抓取下发失败: F407 reported execution failed",
+  "raw_result": {
+    "ok": false,
+    "status": "error",
+    "message": "X5 抓取下发失败: F407 reported execution failed"
+  },
+  "chassis_after": {
+    "route": {
+      "state": "READY",
+      "run_id": null,
+      "phase": null,
+      "s_mm": null,
+      "goal_mm": null,
+      "target_id": null,
+      "reason": "IDLE",
+      "age_s": 1.016,
+      "fresh": true
+    },
+    "drive": null,
+    "can1": {
+      "wheel_age_ms": 6,
+      "valid": true,
+      "velocity_mm_s": [
+        0,
+        0
+      ],
+      "age_s": 1.172,
+      "fresh": true
+    },
+    "arm": {
+      "phase": "RELEASE",
+      "job": 1784727028,
+      "last_job": 3049763609,
+      "last_result": 1,
+      "bench": "OFF",
+      "age_s": 1.172,
+      "fresh": true
+    },
+    "imu": {
+      "yaw_deg": 7.32,
+      "sample_age_ms": 41,
+      "valid": true,
+      "age_s": 2.219,
+      "fresh": true
+    },
+    "ethernet": {
+      "link": "100M-full",
+      "peer": true,
+      "age_s": 1.172,
+      "fresh": true
+    },
+    "fault": {
+      "cause": null,
+      "id": null,
+      "op": null,
+      "frame": null,
+      "run_id": null,
+      "age_s": 1.86,
+      "fresh": true
+    },
+    "row_fault": null,
+    "arm_step": null,
+    "arm_end": null,
+    "scale": {
+      "left_milli": 1000,
+      "right_milli": 1000,
+      "forward_milli": 1000,
+      "age_s": 0.313,
+      "fresh": true
+    },
+    "power": null,
+    "wheel_status": {
+      "board_ms": 329829,
+      "flags": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "rpm": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "age_s": 1.86,
+      "fresh": true
+    },
+    "torque": null,
+    "laser": {
+      "distance_mm": [
+        65,
+        66,
+        null,
+        734
+      ],
+      "age_ms": [
+        23,
+        18,
+        5,
+        92
+      ],
+      "raw_status": [
+        9,
+        9,
+        5,
+        9
+      ],
+      "valid": [
+        true,
+        true,
+        null,
+        true
+      ],
+      "age_s": 2.563,
+      "fresh": true,
+      "have_line": false
+    },
+    "connected": true,
+    "revision": "SHUTTLE75R31.34-RIDGES",
+    "mode": "RIDGES",
+    "port": "COM20",
+    "port_open": true,
+    "connection_epoch": 2,
+    "last_action": "",
+    "error": "",
+    "upper_fault": "",
+    "remote_supported": true,
+    "can_start": false,
+    "can_jog": false,
+    "train_supported": true,
+    "scored_training_supported": true,
+    "trials": null,
+    "training_active": false,
+    "training_message": "",
+    "slip_milli": null,
+    "training_heading": null,
+    "last_training_fit": null,
+    "jog_right2200_supported": true,
+    "jog_right_max_mm": null,
+    "jog_long": true,
+    "jog_auto_pick": true,
+    "jog_speed_max_mm_s": 650,
+    "jog_torque_max_ma": 5000,
+    "train_adaptive_mm": 3000,
+    "train_adaptive_speed_max_mm_s": 550,
+    "train_adaptive_target_ms": 10000,
+    "ridge_jog_supported": true,
+    "lean_supported": true,
+    "lean_target_mm": 0,
+    "rolling_pick_supported": true,
+    "rolling_pick_enabled": false,
+    "live_load": null,
+    "can_read_power": false,
+    "power_supported": true,
+    "power_fault_stop": false,
+    "can_set_torque": false,
+    "torque_wait": "等待机械臂空闲回报",
+    "upper_read_supported": true,
+    "can_read_upper": false,
+    "can_calibrate_forward": false,
+    "jog_range_mm": [
+      20,
+      1000
+    ],
+    "can_stop": true
+  },
+  "after": {
+    "frame_id": "6178860222000-19",
+    "rgb_file": "after_rgb.jpg",
+    "depth_file": "after_depth.png",
+    "vision": {
+      "version": 1,
+      "frame_id": "6178860222000-19",
+      "width": 640,
+      "height": 360,
+      "timestamp": 1796219309.8315728,
+      "captured_at": 1796219309.7000132,
+      "camera_serial": "AY4J53100HG",
+      "image_file": "frame-1.jpg",
+      "image_sha256": "f653dd186228a8aafb33754e869f981a2143de3e9a88b789ba8d6bab0cfd7e6e",
+      "state": "detected",
+      "mode": "standby",
+      "targets": [
+        {
+          "bbox": [
+            445,
+            56,
+            520,
+            146
+          ],
+          "confidence": 0.8351,
+          "class_name": "green_mango",
+          "depth_mm": 259.0,
+          "height_mm": 453.3,
+          "mark": 1,
+          "stroke_mm": 214.6,
+          "required_stroke_mm": 214.6,
+          "excess_mm": 14.6,
+          "stroke_limit_mm": 200,
+          "range_status": "measured",
+          "reason": "unverified_grasp_window",
+          "details": {
+            "high_height_mm": 462.0,
+            "low_height_mm": 369.0,
+            "tolerance_mm": 25,
+            "high_error_mm": -8.7,
+            "low_error_mm": 84.3,
+            "lift_deg": null,
+            "basis": "fixed_height",
+            "surface_support": 1588,
+            "clearance": "not_measured",
+            "camera_center_mm": [
+              126.59619582519936,
+              -64.1681748598519,
+              281.6874116729092
+            ]
+          }
+        },
+        {
+          "bbox": [
+            359,
+            156,
+            415,
+            216
+          ],
+          "confidence": 0.7075,
+          "class_name": "green_mango",
+          "depth_mm": 316.0,
+          "height_mm": 367.1,
+          "mark": 2,
+          "stroke_mm": 213.7,
+          "required_stroke_mm": 213.7,
+          "excess_mm": 13.7,
+          "stroke_limit_mm": 200,
+          "range_status": "measured",
+          "reason": "unverified_grasp_window",
+          "details": {
+            "high_height_mm": 462.0,
+            "low_height_mm": 369.0,
+            "tolerance_mm": 25,
+            "high_error_mm": -94.9,
+            "low_error_mm": -1.9,
+            "lift_deg": null,
+            "basis": "fixed_height",
+            "surface_support": 644,
+            "clearance": "not_measured",
+            "camera_center_mm": [
+              58.916904837511716,
+              2.237350816614369,
+              336.66802764292413
+            ]
+          }
+        }
+      ],
+      "run_id": null,
+      "phase": "idle",
+      "last_run": {
+        "run_id": 1790235992,
+        "phase": "fault",
+        "s_mm": 76,
+        "timestamp": 1796214741.882749
+      },
+      "last_pick": {
+        "run_id": 2543074966,
+        "phase": "done",
+        "s_mm": 2499,
+        "timestamp": 1796190621.5212274,
+        "target_id": 3,
+        "status": "empty",
+        "reason": "empty_grip_and_arm_returned",
+        "timestamp_basis": "pick_result"
+      },
+      "devices": {
+        "x5": true,
+        "camera": true,
+        "depth": true,
+        "f407": true
+      },
+      "depth_file": "depth-1.png",
+      "depth_sha256": "e7c2486006573ddb3ffed63457d9342ea7ce5db303aafd2763afc45bb655369c"
+    }
+  }
+}

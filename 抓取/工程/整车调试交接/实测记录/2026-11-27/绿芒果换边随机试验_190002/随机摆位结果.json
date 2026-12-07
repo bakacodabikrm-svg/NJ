@@ -1,0 +1,359 @@
+{
+  "camera_axes": [
+    "right",
+    "down",
+    "forward"
+  ],
+  "counts": {
+    "pregrasp_interruption": 4,
+    "missed": 6,
+    "gripped_and_detached": 2,
+    "unconfirmed": 2
+  },
+  "records": [
+    {
+      "start": "2026-11-27T19:01:36+08:00",
+      "source_log": "C:\\Users\\zhoushuo\\AppData\\Local\\MangoRobot\\上层调试\\ID3_一键采摘_20261127_190136_668654.jsonl",
+      "pose": null,
+      "controller_result": "cycle_failed",
+      "controller_reason": "驱动状态 0x02（未使能）",
+      "outcome": "pregrasp_interruption",
+      "note": "选择高果后预检报驱动未使能，未发升降、伸缩或合爪指令。本轮不计入抓取成败。",
+      "evidence": {}
+    },
+    {
+      "start": "2026-11-27T19:01:50+08:00",
+      "source_log": "C:\\Users\\zhoushuo\\AppData\\Local\\MangoRobot\\上层调试\\ID3_一键采摘_20261127_190150_036502.jsonl",
+      "pose": {
+        "type": "high",
+        "camera_serial": "AY4J53100HG",
+        "fruit_center_camera_mm": [
+          152.9,
+          -22.5,
+          350.8
+        ],
+        "fruit_center_from_surface": false,
+        "fruit_surface_z_mm": 334.0,
+        "requested_stroke_mm": 200,
+        "stroke_note": "果面超出上果标定深度，按 200 mm 行程封顶",
+        "lift_deg": 1000.7,
+        "slide_deg": 12200.2,
+        "jaw_contact_ma": 1460,
+        "jaw_contact_deg": 72.0,
+        "contact_s": 1.0256438255310059
+      },
+      "controller_result": "complete",
+      "controller_reason": null,
+      "outcome": "missed",
+      "note": "ID3 伸满 200 mm 后，果身靠近一侧爪指，夹爪收拢、下降和移开后绿果仍在原挂点。彩色重叠不足以判断与指垫的实际进深。",
+      "evidence": {
+        "pre_contact": "1795777323045.jpg",
+        "closed": "1795777324133.jpg",
+        "fruit_still_attached": "1795777325541.jpg"
+      }
+    },
+    {
+      "start": "2026-11-27T19:02:46+08:00",
+      "source_log": "C:\\Users\\zhoushuo\\AppData\\Local\\MangoRobot\\上层调试\\ID3_一键采摘_20261127_190246_618816.jsonl",
+      "pose": {
+        "type": "high",
+        "camera_serial": "AY4J53100HG",
+        "fruit_center_camera_mm": [
+          165.3,
+          2.6,
+          302.4
+        ],
+        "fruit_center_from_surface": false,
+        "fruit_surface_z_mm": 285.0,
+        "requested_stroke_mm": 200,
+        "stroke_note": "果面超出上果标定深度，按 200 mm 行程封顶",
+        "lift_deg": 1000.6,
+        "slide_deg": 12200.0,
+        "jaw_contact_ma": 1266,
+        "jaw_contact_deg": 53.7,
+        "contact_s": 0.8980636596679688
+      },
+      "controller_result": "complete",
+      "controller_reason": null,
+      "outcome": "missed",
+      "note": "果子从画面投影看贴在靠右的一侧爪指，闭爪后果架轻微摆动。下拉及退开后绿果仍挂在树上。",
+      "evidence": {
+        "pre_contact": "1795777377477.jpg",
+        "closed": "1795777378517.jpg",
+        "fruit_still_attached": "1795777379861.jpg"
+      }
+    },
+    {
+      "start": "2026-11-27T19:03:06+08:00",
+      "source_log": "C:\\Users\\zhoushuo\\AppData\\Local\\MangoRobot\\上层调试\\ID3_一键采摘_20261127_190306_842288.jsonl",
+      "pose": {
+        "type": "high",
+        "camera_serial": "AY4J53100HG",
+        "fruit_center_camera_mm": [
+          144.8,
+          4.8,
+          295.6
+        ],
+        "fruit_center_from_surface": false,
+        "fruit_surface_z_mm": 278.0,
+        "requested_stroke_mm": 200,
+        "stroke_note": "果面超出上果标定深度，按 200 mm 行程封顶",
+        "lift_deg": 1000.6,
+        "slide_deg": 12199.7,
+        "jaw_contact_ma": 1500,
+        "jaw_contact_deg": 39.3,
+        "contact_s": 1.2398197650909424
+      },
+      "controller_result": "complete",
+      "controller_reason": null,
+      "outcome": "gripped_and_detached",
+      "note": "合拢后两侧爪指包住果身中段，下拉时果与爪同移，原挂点露出，收臂初段仍看见果留在爪中。筐口不可见。",
+      "evidence": {
+        "pre_contact": "1795777397141.jpg",
+        "closed": "1795777398485.jpg",
+        "detached": "1795777399893.jpg",
+        "held_during_retract": "1795777400293.jpg"
+      }
+    },
+    {
+      "start": "2026-11-27T19:03:31+08:00",
+      "source_log": "C:\\Users\\zhoushuo\\AppData\\Local\\MangoRobot\\上层调试\\ID3_一键采摘_20261127_190331_998641.jsonl",
+      "pose": {
+        "type": "high",
+        "camera_serial": "AY4J53100HG",
+        "fruit_center_camera_mm": [
+          121.1,
+          2.8,
+          297.4
+        ],
+        "fruit_center_from_surface": false,
+        "fruit_surface_z_mm": 281.0,
+        "requested_stroke_mm": 200,
+        "stroke_note": "果面超出上果标定深度，按 200 mm 行程封顶",
+        "lift_deg": 1000.6,
+        "slide_deg": 12199.7,
+        "jaw_contact_ma": 1256,
+        "jaw_contact_deg": 50.2,
+        "contact_s": 0.8909876346588135
+      },
+      "controller_result": "complete",
+      "controller_reason": null,
+      "outcome": "missed",
+      "note": "果子较成功组偏画面左侧，未被爪指包住，下拉和收回时绿果仍在原挂点。",
+      "evidence": {
+        "pre_contact": "1795777422341.jpg",
+        "closed": "1795777423317.jpg",
+        "fruit_still_attached": "1795777424773.jpg"
+      }
+    },
+    {
+      "start": "2026-11-27T19:03:53+08:00",
+      "source_log": "C:\\Users\\zhoushuo\\AppData\\Local\\MangoRobot\\上层调试\\ID3_一键采摘_20261127_190353_492548.jsonl",
+      "pose": {
+        "type": "high",
+        "camera_serial": "AY4J53100HG",
+        "fruit_center_camera_mm": [
+          166.5,
+          -0.2,
+          306.3
+        ],
+        "fruit_center_from_surface": false,
+        "fruit_surface_z_mm": 290.0,
+        "requested_stroke_mm": 200,
+        "stroke_note": "果面超出上果标定深度，按 200 mm 行程封顶",
+        "lift_deg": 1000.6,
+        "slide_deg": 12199.7,
+        "jaw_contact_ma": 1248,
+        "jaw_contact_deg": 50.2,
+        "contact_s": 0.8834002017974854
+      },
+      "controller_result": "complete",
+      "controller_reason": null,
+      "outcome": "missed",
+      "note": "果子偏画面右侧，彩色画面部分被夹爪遮挡，爪下拉后可见绿果仍挂树。",
+      "evidence": {
+        "pre_contact": "1795777444117.jpg",
+        "closed": "1795777445125.jpg",
+        "fruit_still_attached": "1795777446517.jpg"
+      }
+    },
+    {
+      "start": "2026-11-27T19:04:29+08:00",
+      "source_log": "C:\\Users\\zhoushuo\\AppData\\Local\\MangoRobot\\上层调试\\ID3_一键采摘_20261127_190429_508450.jsonl",
+      "pose": {
+        "type": "high",
+        "camera_serial": "AY4J53100HG",
+        "fruit_center_camera_mm": [
+          130.6,
+          2.9,
+          297.8
+        ],
+        "fruit_center_from_surface": false,
+        "fruit_surface_z_mm": 281.0,
+        "requested_stroke_mm": 200,
+        "stroke_note": "果面超出上果标定深度，按 200 mm 行程封顶",
+        "lift_deg": 1000.7,
+        "slide_deg": 12199.7,
+        "jaw_contact_ma": 1262,
+        "jaw_contact_deg": 50.0,
+        "contact_s": 0.8912110328674316
+      },
+      "controller_result": "complete",
+      "controller_reason": null,
+      "outcome": "missed",
+      "note": "果身较成功摆位偏画面左，爪指闭合后果子留在原挂点，下拉和收臂时可见果爪分离。",
+      "evidence": {
+        "pre_contact": "1795777480165.jpg",
+        "closed": "1795777481109.jpg",
+        "fruit_still_attached": "1795777482501.jpg"
+      }
+    },
+    {
+      "start": "2026-11-27T19:05:20+08:00",
+      "source_log": "C:\\Users\\zhoushuo\\AppData\\Local\\MangoRobot\\上层调试\\ID3_一键采摘_20261127_190520_317525.jsonl",
+      "pose": null,
+      "controller_result": "cycle_failed",
+      "controller_reason": "ID1 未确认停稳",
+      "outcome": "pregrasp_interruption",
+      "note": "ID1 升降到位后的停稳复核中止，未外伸和闭爪。本轮按电机日志判定，不计抓取成败。",
+      "evidence": {}
+    },
+    {
+      "start": "2026-11-27T19:05:45+08:00",
+      "source_log": "C:\\Users\\zhoushuo\\AppData\\Local\\MangoRobot\\上层调试\\ID3_一键采摘_20261127_190545_546896.jsonl",
+      "pose": {
+        "type": "high",
+        "camera_serial": "AY4J53100HG",
+        "fruit_center_camera_mm": [
+          169.0,
+          0.2,
+          307.3
+        ],
+        "fruit_center_from_surface": false,
+        "fruit_surface_z_mm": 290.0,
+        "requested_stroke_mm": 200,
+        "stroke_note": "果面超出上果标定深度，按 200 mm 行程封顶",
+        "lift_deg": 1000.9,
+        "slide_deg": 12199.7,
+        "jaw_contact_ma": 1258,
+        "jaw_contact_deg": 46.9,
+        "contact_s": 0.8894522190093994
+      },
+      "controller_result": "complete",
+      "controller_reason": null,
+      "outcome": "unconfirmed",
+      "note": "动作日志完整，处于两段录像中间，没有可配对的抓取画面。",
+      "evidence": {}
+    },
+    {
+      "start": "2026-11-27T19:06:00+08:00",
+      "source_log": "C:\\Users\\zhoushuo\\AppData\\Local\\MangoRobot\\上层调试\\ID3_一键采摘_20261127_190600_859251.jsonl",
+      "pose": {
+        "type": "high",
+        "camera_serial": "AY4J53100HG",
+        "fruit_center_camera_mm": [
+          137.2,
+          2.1,
+          299.4
+        ],
+        "fruit_center_from_surface": false,
+        "fruit_surface_z_mm": 282.0,
+        "requested_stroke_mm": 200,
+        "stroke_note": "果面超出上果标定深度，按 200 mm 行程封顶",
+        "lift_deg": 1000.7,
+        "slide_deg": 12199.8,
+        "jaw_contact_ma": 1500,
+        "jaw_contact_deg": 39.3,
+        "contact_s": 1.2066075801849365
+      },
+      "controller_result": "complete",
+      "controller_reason": null,
+      "outcome": "unconfirmed",
+      "note": "动作日志完整，处于两段录像中间，没有可配对的抓取画面。",
+      "evidence": {}
+    },
+    {
+      "start": "2026-11-27T19:06:31+08:00",
+      "source_log": "C:\\Users\\zhoushuo\\AppData\\Local\\MangoRobot\\上层调试\\ID3_一键采摘_20261127_190631_789588.jsonl",
+      "pose": null,
+      "controller_result": "cycle_failed",
+      "controller_reason": "ID3 未确认停稳",
+      "outcome": "pregrasp_interruption",
+      "note": "ID3 外伸到 148.7 mm 后停稳复核未通过，未闭爪。",
+      "evidence": {}
+    },
+    {
+      "start": "2026-11-27T19:06:49+08:00",
+      "source_log": "C:\\Users\\zhoushuo\\AppData\\Local\\MangoRobot\\上层调试\\ID3_一键采摘_20261127_190649_872493.jsonl",
+      "pose": null,
+      "controller_result": "cycle_failed",
+      "controller_reason": "采摘前请确认伸缩已回内端、升降基准有效",
+      "outcome": "pregrasp_interruption",
+      "note": "前一轮停在外伸处，本次预检因未回内端中止。",
+      "evidence": {}
+    },
+    {
+      "start": "2026-11-27T19:07:36+08:00",
+      "source_log": "C:\\Users\\zhoushuo\\AppData\\Local\\MangoRobot\\上层调试\\ID3_一键采摘_20261127_190736_449745.jsonl",
+      "pose": {
+        "type": "high",
+        "camera_serial": "AY4J53100HG",
+        "fruit_center_camera_mm": [
+          133.1,
+          16.9,
+          272.0
+        ],
+        "fruit_center_from_surface": false,
+        "fruit_surface_z_mm": 255.0,
+        "requested_stroke_mm": 178.9,
+        "stroke_note": "",
+        "lift_deg": 1000.2,
+        "slide_deg": 10912.5,
+        "jaw_contact_ma": 1242,
+        "jaw_contact_deg": 29.6,
+        "contact_s": 0.8796918392181396
+      },
+      "controller_result": "complete",
+      "controller_reason": null,
+      "outcome": "missed",
+      "note": "果面深度在原标定范围内；闭合后果子仍挂在枝上。画面里的轮廓重叠没有形成包住果身的三维接触。",
+      "evidence": {
+        "pre_contact": "1795777667860.jpg",
+        "closed": "1795777668836.jpg",
+        "fruit_still_attached": "1795777670276.jpg"
+      }
+    },
+    {
+      "start": "2026-11-27T19:07:58+08:00",
+      "source_log": "C:\\Users\\zhoushuo\\AppData\\Local\\MangoRobot\\上层调试\\ID3_一键采摘_20261127_190758_694957.jsonl",
+      "pose": {
+        "type": "high",
+        "camera_serial": "AY4J53100HG",
+        "fruit_center_camera_mm": [
+          156.8,
+          30.3,
+          254.8
+        ],
+        "fruit_center_from_surface": true,
+        "fruit_surface_z_mm": 233.0,
+        "requested_stroke_mm": 154.3,
+        "stroke_note": "",
+        "lift_deg": 1000.8,
+        "slide_deg": 9412.0,
+        "jaw_contact_ma": 1498,
+        "jaw_contact_deg": 17.7,
+        "contact_s": 1.2278928756713867
+      },
+      "controller_result": "complete",
+      "controller_reason": null,
+      "outcome": "gripped_and_detached",
+      "note": "在较近摆位，果身完整进入爪口，闭合后果子随爪下移且挂点变空，收臂初段果子仍在爪中。筐口不可见。",
+      "evidence": {
+        "pre_contact": "1795777688996.jpg",
+        "closed": "1795777690276.jpg",
+        "detached": "1795777691652.jpg",
+        "held_during_retract": "1795777692164.jpg"
+      }
+    }
+  ]
+}

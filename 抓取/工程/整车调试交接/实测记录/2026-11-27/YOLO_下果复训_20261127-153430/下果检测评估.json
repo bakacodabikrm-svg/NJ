@@ -1,0 +1,107 @@
+{
+  "score_threshold": 0.45,
+  "iou_threshold": 0.5,
+  "baseline": {
+    "original_holdout": {
+      "frames": 18,
+      "targets": 18,
+      "matched": 18,
+      "false_boxes": 0,
+      "all_targets_matched_frames": 18
+    },
+    "current_holdout": {
+      "frames": 17,
+      "targets": 17,
+      "matched": 17,
+      "false_boxes": 0,
+      "all_targets_matched_frames": 17,
+      "lower_targets": 17,
+      "lower_matched": 17,
+      "lower_median": 0.7761,
+      "lower_p10": 0.6739,
+      "lower_min": 0.6667
+    },
+    "earlier_pair_holdout": {
+      "frames": 12,
+      "targets": 24,
+      "matched": 24,
+      "false_boxes": 0,
+      "all_targets_matched_frames": 12,
+      "lower_targets": 12,
+      "lower_matched": 12,
+      "lower_median": 0.9401,
+      "lower_p10": 0.9332,
+      "lower_min": 0.9302
+    },
+    "older_lower_holdout": {
+      "frames": 9,
+      "targets": 9,
+      "matched": 9,
+      "false_boxes": 0,
+      "all_targets_matched_frames": 9,
+      "lower_targets": 9,
+      "lower_matched": 9,
+      "lower_median": 0.8731,
+      "lower_p10": 0.8062,
+      "lower_min": 0.8053
+    }
+  },
+  "candidate": {
+    "original_holdout": {
+      "frames": 18,
+      "targets": 18,
+      "matched": 18,
+      "false_boxes": 0,
+      "all_targets_matched_frames": 18
+    },
+    "current_holdout": {
+      "frames": 17,
+      "targets": 17,
+      "matched": 17,
+      "false_boxes": 0,
+      "all_targets_matched_frames": 17,
+      "lower_targets": 17,
+      "lower_matched": 17,
+      "lower_median": 0.788,
+      "lower_p10": 0.7723,
+      "lower_min": 0.7629
+    },
+    "earlier_pair_holdout": {
+      "frames": 12,
+      "targets": 24,
+      "matched": 24,
+      "false_boxes": 0,
+      "all_targets_matched_frames": 12,
+      "lower_targets": 12,
+      "lower_matched": 12,
+      "lower_median": 0.8532,
+      "lower_p10": 0.8459,
+      "lower_min": 0.836
+    },
+    "older_lower_holdout": {
+      "frames": 9,
+      "targets": 9,
+      "matched": 9,
+      "false_boxes": 0,
+      "all_targets_matched_frames": 9,
+      "lower_targets": 9,
+      "lower_matched": 9,
+      "lower_median": 0.7946,
+      "lower_p10": 0.7821,
+      "lower_min": 0.782
+    }
+  },
+  "sampling": {
+    "train_new_frames": 21,
+    "train_new_crops": 21,
+    "lower_test_frames": 38,
+    "current_holdout": "same physical setup as current_train, separate RGB-D acquisition",
+    "older_pair_holdout": "earlier indoor arrangement with two green fruits"
+  },
+  "current_holdout_rgbd_stride3": {
+    "synchronized_frames": 22,
+    "baseline_valid_fruit_depth_frames": 0,
+    "candidate_valid_fruit_depth_frames": 0
+  },
+  "comparison_frame": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00016.png"
+}

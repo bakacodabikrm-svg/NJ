@@ -1,0 +1,113 @@
+{
+  "test": "历史停车绿果图像 + 模拟横移、停车和背景；所有协议字节均在内存",
+  "timestamp": "2026-11-29T16:53:30+08:00",
+  "camera": "AY4J53100HG",
+  "trials": [
+    {
+      "original_trial": 14,
+      "original_fruit_level": 1,
+      "original_pose_file": "绿芒果换边随机试验_190002/原始画面/1795777686468.jpg",
+      "frames": 28,
+      "packet_counts": {
+        "ROW_READY_RIGHT": 1,
+        "ROW_OBSERVE_RIGHT": 3,
+        "ROW_PLAN": 1,
+        "ROW_QUERY": 5,
+        "ROW_PICK": 1
+      },
+      "plan_pick_packets": [
+        {
+          "command": "ROW_PLAN",
+          "side": 0,
+          "target": 1,
+          "run": 2901,
+          "xyz": [
+            1003,
+            868,
+            135
+          ],
+          "claw": [
+            0,
+            0,
+            0
+          ],
+          "age_ms": 21,
+          "hex": "a5 5a 02 12 00 00 55 0b 00 00 01 00 00 00 eb 03 64 03 87 00 00 00 00 00 00 00 15 00 1d 91"
+        },
+        {
+          "command": "ROW_PICK",
+          "side": 0,
+          "target": 1,
+          "run": 2901,
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "claw": [
+            1,
+            1543,
+            0
+          ],
+          "age_ms": 20,
+          "hex": "a5 5a 02 13 00 00 55 0b 00 00 01 00 00 00 00 00 00 00 00 00 01 00 07 06 00 00 14 00 ec d3"
+        }
+      ],
+      "verified_protocol_mark": 1,
+      "verified_protocol_extension_mm": 154.3
+    },
+    {
+      "original_trial": 3,
+      "original_fruit_level": 2,
+      "original_pose_file": "夹爪区域试验_182211/原始画面/1795775299487.jpg",
+      "frames": 28,
+      "packet_counts": {
+        "ROW_READY_RIGHT": 1,
+        "ROW_OBSERVE_RIGHT": 3,
+        "ROW_PLAN": 1,
+        "ROW_QUERY": 4,
+        "ROW_PICK": 1
+      },
+      "plan_pick_packets": [
+        {
+          "command": "ROW_PLAN",
+          "side": 0,
+          "target": 1,
+          "run": 2902,
+          "xyz": [
+            1000,
+            876,
+            124
+          ],
+          "claw": [
+            0,
+            0,
+            0
+          ],
+          "age_ms": 21,
+          "hex": "a5 5a 02 12 00 00 56 0b 00 00 01 00 00 00 e8 03 6c 03 7c 00 00 00 00 00 00 00 15 00 4f 71"
+        },
+        {
+          "command": "ROW_PICK",
+          "side": 0,
+          "target": 1,
+          "run": 2902,
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "claw": [
+            2,
+            1803,
+            0
+          ],
+          "age_ms": 21,
+          "hex": "a5 5a 02 13 00 00 56 0b 00 00 01 00 00 00 00 00 00 00 00 00 02 00 0b 07 00 00 15 00 72 3f"
+        }
+      ],
+      "verified_protocol_mark": 2,
+      "verified_protocol_extension_mm": 180.3
+    }
+  ]
+}

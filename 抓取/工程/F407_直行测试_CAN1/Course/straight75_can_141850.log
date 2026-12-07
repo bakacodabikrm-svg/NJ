@@ -1,0 +1,6 @@
+CAN ESR=00000000 busoff=False TEC=0 REC=0 TSR=1c000003
+mode=3 lastID=4 lastOp=0xf6 lastTx=45225 lastCmd=45220 lastOdom=45217 fault=1 stopConfirmed=0
+ID=1 stopSubmitted=1 stopAck=1 zeroConfirmed=1 lastStopMs=45226 lastRpmMs=258686 rpm=0.0
+ID=3 stopSubmitted=1 stopAck=1 zeroConfirmed=1 lastStopMs=45228 lastRpmMs=258682 rpm=-0.0
+ID=2 stopSubmitted=1 stopAck=1 zeroConfirmed=1 lastStopMs=45230 lastRpmMs=258684 rpm=0.0
+ID=4 stopSubmitted=1 stopAck=0 zeroConfirmed=0 lastStopMs=258672 lastRpmMs=45221 rpm=-0.0

@@ -1,0 +1,56 @@
+{
+  "training": {
+    "architecture": "YOLOv8n",
+    "initial_weights": "COCO yolov8n.pt",
+    "input_size": 384,
+    "epochs": 17,
+    "best_epoch": 7,
+    "images": {
+      "train": 74,
+      "val": 20,
+      "test": 18
+    },
+    "augmented_training_inputs": 131,
+    "model_sha256": "612edf50e5b77fc5466f5770aa539241009b67e0756ce2c72fb5081932b08234",
+    "ultralytics": "8.4.219"
+  },
+  "test_metrics": {
+    "metrics/precision(B)": 0.9912482327586798,
+    "metrics/recall(B)": 1.0,
+    "metrics/mAP50(B)": 1.0,
+    "metrics/mAP50-95(B)": 0.9388772531099263,
+    "fitness": 0.9388772531099263
+  },
+  "onnx_score_threshold": 0.45,
+  "onnx_at_iou_50": {
+    "val": {
+      "frames": 20,
+      "tp": 20,
+      "miss": 0,
+      "fp": 0
+    },
+    "test": {
+      "frames": 18,
+      "tp": 18,
+      "miss": 0,
+      "fp": 0
+    }
+  },
+  "heldout_left_background_crops": {
+    "crops": 38,
+    "boxes": 0,
+    "clear": 38
+  },
+  "live": {
+    "frames": 56,
+    "detected_frames": 56,
+    "extra_boxes": 1,
+    "synced": 45,
+    "centres": 13,
+    "measured_range_frames": 38,
+    "median_optical_surface_mm": 315.0,
+    "median_estimated_height_mm": 363.7,
+    "serial": "AY4J53100HG",
+    "report": "工程/整车调试交接/实测记录/2026-11-26/YOLO_现场检验_01/现场果面与果心.json"
+  }
+}

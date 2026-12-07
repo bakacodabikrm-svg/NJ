@@ -1,0 +1,17 @@
+
+[]
+
+[status]
+
+[trace]
+COURSE6 END step=1 lane=6 ENTRY mm=3896 ray=94
+
+[imu]
+IMU yaw_cdeg=7765 age_ms=36 frames=649
+
+[laser]
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=885/2600 cross=0 v=0 yaw_cdeg=-20 F/B/L/R=13/125/528/-1 entry=CH0v2
+
+[status]
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=885/2600 cross=0 v=0 yaw_cdeg=-20 F/B/L/R=11/127/533/-1 entry=CH0v2
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=885/2600 cross=0 v=0 yaw_cdeg=-20 F/B/L/R=12/126/538/-1 entry=CH0v2

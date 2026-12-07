@@ -1,0 +1,18 @@
+
+[]
+
+[status]
+
+[trace]
+TRACE ms=9423 APPROACH leg=FORWARD front/right=556/593 back_mm=0 fwd/side=65/0 rpm_ID1234=17/17/17/17 yaw_err_cdeg=2 ch0=H ch7=H yaw_src=G byte_ms=1 yaw_ms=98 rate_ms=9 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=1 poll_rx=0 rx_en=F
+TRACE ms=9673 APPROACH leg=FORWARD front/right=524/519 back_mm=0 fwd/side=65/0 rpm_ID1234=16/15/15/15 yaw_err_cdeg=-1 ch0=H ch7=H yaw_src=G byte_ms=47 yaw_ms=47 rate_ms=58 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pn_ms=45 poll_rx=0 rx_en=F
+TRACE ms=10773 K1 leg=FORWARD front/right=511/91 back_mm=0 fwd/side=0/0 rpm_ID1234=0/0/0/0 yaw_err_cdeg=0 ch0=H ch7=H yaw_src=G byte_ms=42 yaw_ms=42 rate_ms=54 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=43 poll_rx=0 rx_en=F
+
+[imu]
+IMU pin_ms=38 byte_ms=37 yaw_ms=37 edges=14435 bytes=7040 yaw_frames=320 poll_rx=0 rx_en=F
+
+[laser]
+LASER SDA=1 SCL=1 front=546 left=2931 right=383 rear=1646 mm weak_mask=0x00
+
+[status]
+WALL STOPPED K1 fw=WALL11 leg=FORWARD field_max=700 cruise_mm_s=600 front/right=548/381 back_mm=0 cmd_fwd_mm_s=0 cmd_left_mm_s=0 rpm_ID1234=0/0/0/0 yaw_err_cdeg=-197 yaw_src=G

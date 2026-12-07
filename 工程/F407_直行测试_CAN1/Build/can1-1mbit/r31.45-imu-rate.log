@@ -1,0 +1,19 @@
+> status
+ARC110 READY IDLE phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=70/73/3374/414 encF/R=0/0 exitR=0 center=0 t=0 rev=SHUTTLE75R31.45-RIDGES
+> row220 can
+BASEFAULT none
+BASEWHEELS ms=33921 flags=03/03/03/03 rpm=0/0/0/0
+BASELOOP approach_ms=5 scout_can_ms=10 can_min_ms=20 position_interval_ms=0
+> x5status
+X5 rev=SHUTTLE75R31.45-RIDGES eth=100M-full peer=1 bench=OFF job=0 flags=6 wheel_age=49 vFL=0/0 yaw10=-215 rate10=0 arm=IDLE last=0 result=0
+> imu
+IMU yaw_cdeg=-2145 age_ms=42 frames=348 gyro_frames=348 board_ms=34965 baud=230400 probe=0 drops=0 ore=0 bad=0 dma_idle=348 dma_errors=0 line_errors=0 control_yaw_cdeg=0 wheel_backup=0
+> imu rate max
+IMUCFG RATE TRY code=13 target_hz=1000 angle_hz=994 gyro_hz=994
+IMUCFG RATE VERIFIED target_hz=1000 angle_hz=994 gyro_hz=994 save_sent=1
+> imu
+IMU yaw_cdeg=-2145 age_ms=1 frames=9005 gyro_frames=9005 board_ms=45939 baud=230400 probe=0 drops=0 ore=0 bad=0 dma_idle=10561 dma_errors=0 line_errors=0 control_yaw_cdeg=0 wheel_backup=0
+> imu
+IMU yaw_cdeg=-2145 age_ms=1 frames=14449 gyro_frames=14449 board_ms=51405 baud=230400 probe=0 drops=0 ore=0 bad=0 dma_idle=16003 dma_errors=0 line_errors=0 control_yaw_cdeg=0 wheel_backup=0
+{'frames': 5444, 'gyro_frames': 5444, 'drops': 0, 'ore': 0, 'bad': 0, 'dma_idle': 5442, 'dma_errors': 0, 'line_errors': 0, 'elapsed_ms': 5466, 'angle_hz': 995.98, 'gyro_hz': 995.98}
+{"revision":"SHUTTLE75R31.45-RIDGES","state":"READY","arm":"IDLE","baud":230400,"duration_ms":14909,"angle_hz":995.98,"gyro_hz":995.91,"dma_idle":14844,"drops":0,"ore":0,"bad":0,"dma_errors":0,"line_errors":0}

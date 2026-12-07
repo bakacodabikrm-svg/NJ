@@ -1,0 +1,6 @@
+ARC110 READY K0 phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=518/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=0 rev=STOP75
+TOF bits F/B/L/R weak=0 idle=A SDA/SCL=3 frame_age_ms=39/14438/14438/14438
+ARC110 READY K0 phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=524/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=0 rev=STOP75
+TOF bits F/B/L/R weak=0 idle=A SDA/SCL=3 frame_age_ms=18/15477/15477/15477
+TOF bits F/B/L/R weak=0 idle=A SDA/SCL=2 frame_age_ms=48/15991/15991/15991
+ARC110 READY K0 phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=521/-1/-1/-1 encF/R=0/0 exitR=0 center=0 t=0 rev=STOP75

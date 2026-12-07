@@ -1,0 +1,321 @@
+ARC110 READY IDLE phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=41/92/3434/400 encF/R=0/0 exitR=0 center=0 t=0 rev=SHUTTLE75R31.39-RIDGES
+BASEFAULT none
+BASEWHEELS ms=470840 flags=03/03/03/03 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=20 position_interval_ms=0
+ARC110 READY IDLE phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=43/90/3437/408 encF/R=0/0 exitR=0 center=0 t=0 rev=SHUTTLE75R31.39-RIDGES
+ARC110 READY IDLE phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=41/92/3446/404 encF/R=0/0 exitR=0 center=0 t=0 rev=SHUTTLE75R31.39-RIDGES
+BASEFAULT none
+BASEWHEELS ms=473688 flags=03/03/03/03 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=20 position_interval_ms=0
+ROWLASER F/B/L/R=44/92/3451/404
+COMMAND row220 jog pick ridge right 2400 rearover 10
+ROW220 RUN run=0 phase=7 dir=-1 s=0 goal=2400 target=0 why=ROW220 WAIT X5/STOW mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=0 scale_milli=1000
+ROW220 RUN run=0 phase=7 dir=-1 s=0 goal=2400 target=0 why=ROW220 WAIT X5/STOW mode=RIDGES rev=SHUTTLE75JOGLOAD run=407395154 start_ms=474380 req_ms=474425 ms=474425 id=3 goal_raw=2 s=0 phase_mA=73
+JOGLOAD run=407395154 start_ms=474380 req_ms=474465 ms=474465 id=2 goal_raw=-3 s=0 phase_mA=41
+ROWDRV t=474477 run=407395154 ph=1 pose=1 obs=0 s=0 x=0 line=-24 yaw10=0 rate10=-2 turn10=2 cmdFL=0/-14 velFL=0/0 wheelGoal=4/-4/-4/4 rpm=0/0/0/0
+ROWLINE F/B=43/90 age_ms=72/31 haveLine=1 sinceLine_mm=0 wheelMask=F posMask=F imuFresh=1
+JOGLOAD run=407395154 start_ms=474380 req_ms=474545 ms=474545 id=1 goal_raw=6 s=0 bus_mV=15446
+JOGLOAD run=407395154 start_ms=474380 req_ms=474585 ms=474585 id=3 goal_raw=8 s=0 bus_mV=15371
+JOGLOAD run=407395154 start_ms=474380 req_ms=474625 ms=474625 id=2 goal_raw=-9 s=0 bus_mV=15401
+BASEFAULT none
+BASEWHEELS ms=474639 flags=03/01/01/01 rpm=1/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+JOGLOAD run=407395154 start_ms=474380 req_ms=474665 ms=474665 id=4 goal_raw=-11 s=0 bus_mV=15307
+JOGLOAD run=407395154 start_ms=474380 req_ms=474705 ms=474705 id=1 goal_raw=12 s=0 phase_mA=2282
+JOGLOAD run=407395154 start_ms=474380 req_ms=474745 ms=474745 id=3 goal_raw=13 s=1 phase_mA=1546
+JOGLOAD run=407395154 start_ms=474380 req_ms=474785 ms=474785 id=2 goal_raw=-16 s=1 phase_mA=2135
+ROW220 RUN run=407395154 phase=1 dir=-1 s=1 goal=2400 target=0 why=ROW220 SCOUT mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=1 scale_milli=1000
+JOGLOAD run=407395154 start_ms=474380 req_ms=474825 ms=474825 id=4 goal_raw=-18 s=1 phase_mA=2427
+ROW220 RUN run=407395154 phase=1 dir=-1 s=1 goal=2400 target=0 why=ROW220 SCOUT mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=1 scale_milli=1000
+JOGLOAD run=407395154 start_ms=474380 req_ms=474865 ms=474865 id=1 goal_raw=18 s=2 bus_mV=14191
+JOGLOAD run=407395154 start_ms=474380 req_ms=474905 ms=474905 id=3 goal_raw=19 s=2 bus_mV=14322
+JOGLOAD run=407395154 start_ms=474380 req_ms=474945 ms=474945 id=2 goal_raw=-23 s=2 bus_mV=17344
+ROWDRV t=474958 run=407395154 ph=1 pose=1 obs=0 s=2 x=1 line=-25 yaw10=-1 rate10=-8 turn10=11 cmdFL=0/-88 velFL=4/-4 wheelGoal=21/-21/-23/23 rpm=0/0/0/4
+ROWLINE F/B=41/92 age_ms=23/18 haveLine=1 sinceLine_mm=0 wheelMask=F posMask=F imuFresh=1
+JOGLOAD run=407395154 start_ms=474380 req_ms=474985 ms=474985 id=4 goal_raw=-25 s=2 bus_mV=18605
+JOGLOAD run=407395154 start_ms=474380 req_ms=475025 ms=475025 id=1 goal_raw=24 s=2 phase_mA=5214
+JOGLOAD run=407395154 start_ms=474380 req_ms=475105 ms=475105 id=2 goal_raw=-30 s=2 phase_mA=2657
+BASEFAULT none
+BASEWHEELS ms=475118 flags=05/05/05/05 rpm=0/-3/0/-1
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+JOGLOAD run=407395154 start_ms=474380 req_ms=475145 ms=475145 id=4 goal_raw=-31 s=3 phase_mA=2619
+JOGLOAD run=407395154 start_ms=474380 req_ms=475185 ms=475185 id=1 goal_raw=31 s=3 bus_mV=14580
+JOGLOAD run=407395154 start_ms=474380 req_ms=475225 ms=475225 id=3 goal_raw=32 s=3 bus_mV=20477
+JOGLOAD run=407395154 start_ms=474380 req_ms=475265 ms=475265 id=2 goal_raw=-37 s=3 bus_mV=15512
+ROW220 RUN run=407395154 phase=1 dir=-1 s=3 goal=2400 target=0 why=ROW220 SCOUT mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=3 scale_milli=1000
+JOGLOAD run=407395154 start_ms=474380 req_ms=475305 ms=475305 id=4 goal_raw=-39 s=3 bus_mV=17035
+JOGLOAD run=407395154 start_ms=474380 req_ms=475345 ms=475345 id=1 goal_raw=38 s=3 phase_mA=5286
+JOGLOAD run=407395154 start_ms=474380 req_ms=475385 ms=475385 id=3 goal_raw=40 s=3 phase_mA=2604
+JOGLOAD run=407395154 start_ms=474380 req_ms=475425 ms=475425 id=2 goal_raw=-44 s=3 phase_mA=1343
+ROWDRV t=475446 run=407395154 ph=1 pose=1 obs=0 s=4 x=2 line=-24 yaw10=-5 rate10=-9 turn10=30 cmdFL=0/-182 velFL=22/-13 wheelGoal=40/-40/-44/45 rpm=22/-6/11/3
+ROWLINE F/B=43/91 age_ms=90/13 haveLine=1 sinceLine_mm=0 wheelMask=F posMask=F imuFresh=1
+JOGLOAD run=407395154 start_ms=474380 req_ms=475465 ms=475465 id=4 goal_raw=-45 s=5 phase_mA=2739
+JOGLOAD run=407395154 start_ms=474380 req_ms=475505 ms=475505 id=1 goal_raw=40 s=11 bus_mV=14699
+JOGLOAD run=407395154 start_ms=474380 req_ms=475545 ms=475545 id=3 goal_raw=35 s=17 bus_mV=14936
+JOGLOAD run=407395154 start_ms=474380 req_ms=475585 ms=475585 id=2 goal_raw=-41 s=21 bus_mV=16979
+BASEFAULT none
+BASEWHEELS ms=475598 flags=01/01/01/01 rpm=95/-36/34/-3
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+JOGLOAD run=407395154 start_ms=474380 req_ms=475625 ms=475625 id=4 goal_raw=-45 s=26 bus_mV=16404
+JOGLOAD run=407395154 start_ms=474380 req_ms=475705 ms=475705 id=3 goal_raw=-2 s=37 phase_mA=1092
+ROW220 RUN run=407395154 phase=1 dir=-1 s=40 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=40 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=42 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=42 scale_milli=1000
+ROWDRV t=475901 run=407395154 ph=1 pose=1 obs=0 s=49 x=25 line=-19 yaw10=-113 rate10=-145 turn10=0 cmdFL=0/0 velFL=85/-107 wheelGoal=0/0/0/0 rpm=7/6/2/91
+ROWLINE F/B=36/117 age_ms=15/74 haveLine=1 sinceLine_mm=13 wheelMask=F posMask=0 imuFresh=1
+BASEFAULT none
+BASEWHEELS ms=476081 flags=05/01/01/01 rpm=3/-7/-7/-3
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=476402 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=9 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=43/110 age_ms=83/88 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=476745 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=44/111 age_ms=8/37 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=476903 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=477216 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=43/114 age_ms=55/14 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=477402 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=477714 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=45/112 age_ms=23/18 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=478196 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=45/111 age_ms=78/13 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=478508 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=44/113 age_ms=72/25 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=478836 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=41/111 age_ms=82/59 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+BASEFAULT none
+BASEWHEELS ms=479008 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=479321 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=44/114 age_ms=34/51 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=0 imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=479492 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=479807 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=42/111 age_ms=96/49 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=479996 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=480310 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=45/111 age_ms=69/58 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=0 imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=480653 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=46/114 age_ms=97/8 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+BASEFAULT none
+BASEWHEELS ms=480825 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=481152 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=46/113 age_ms=66/13 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+BASEFAULT none
+BASEWHEELS ms=481325 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=481635 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=46/111 age_ms=13/2 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=481949 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=43/110 age_ms=12/23 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=482276 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=44/112 age_ms=21/56 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=482442 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=482769 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=45/113 age_ms=90/55 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=482940 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=483251 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=46/113 age_ms=39/44 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=0 imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=483404 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=483714 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=43/111 age_ms=78/19 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=483907 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=484226 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=46/113 age_ms=60/37 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=484396 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=484735 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=43/111 age_ms=36/53 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=484890 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=485216 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=45/111 age_ms=93/46 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=485403 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=485714 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=43/113 age_ms=61/50 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=486064 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=46/111 age_ms=96/7 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+BASEFAULT none
+BASEWHEELS ms=486227 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=486742 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=487058 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=44/112 age_ms=24/13 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=487395 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=43/111 age_ms=46/57 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+BASEFAULT none
+BASEWHEELS ms=487566 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=487893 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=44/112 age_ms=14/61 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+BASEFAULT none
+BASEWHEELS ms=488063 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=488404 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=43/111 age_ms=101/84 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=488746 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=46/111 age_ms=16/33 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+BASEFAULT none
+BASEWHEELS ms=488915 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=489224 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=45/113 age_ms=70/17 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=489396 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=489706 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=45/112 age_ms=22/5 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=489892 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=490219 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=45/113 age_ms=2/25 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=490545 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=46/112 age_ms=10/57 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+BASEFAULT none
+BASEWHEELS ms=490718 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=491206 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=491517 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=47/113 age_ms=25/48 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=491960 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=45/112 age_ms=44/97 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=0 imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=492284 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=45/111 age_ms=50/27 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=492595 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=45/114 age_ms=43/38 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=492900 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=43/113 age_ms=33/50 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=0 imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=493231 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=45/113 age_ms=46/87 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=0 imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=493389 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=493715 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=44/112 age_ms=0/77 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=493899 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=494399 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=494724 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=45/111 age_ms=52/5 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=495070 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=44/112 age_ms=80/57 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=0 imuFresh=1
+BASEFAULT none
+BASEWHEELS ms=495243 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROW220 RUN run=407395154 phase=1 dir=-1 s=56 goal=2400 target=0 why=ROW220 WAIT RIDGES mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+ROWDRV t=495555 run=407395154 ph=1 pose=1 obs=0 s=56 x=22 line=-19 yaw10=-101 rate10=0 turn10=0 cmdFL=0/0 velFL=0/0 wheelGoal=0/0/0/0 rpm=0/0/0/0
+ROWLINE F/B=44/113 age_ms=32/49 haveLine=1 sinceLine_mm=21 wheelMask=F posMask=F imuFresh=1
+BASEFAULT none
+BASEWHEELS ms=495729 flags=01/01/05/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=10 position_interval_ms=10
+ROW220 FAULT run=407395154 phase=1 why=ROW220 RIDGE COVERAGE arm=IDLE mode=RIDGES s=56 target=2400
+RSAFETY STOP
+OW220 STOPPED run=407395154 phase=6 dir=-1 s=56 goal=2400 target=0 why=ROW220 RIDGE COVERAGE mode=RIDGES rev=SHUTTLE75R31.39-RIDGES raw_mm=56 scale_milli=1000
+BASEFAULT none
+BASEWHEELS ms=496510 flags=01/01/01/01 rpm=0/0/0/0
+BASELOOP approach_ms=1 scout_can_ms=10 can_min_ms=20 position_interval_ms=10

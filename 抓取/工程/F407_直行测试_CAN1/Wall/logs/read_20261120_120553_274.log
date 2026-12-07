@@ -1,0 +1,28 @@
+WALL DONE BACK COMPLETE fw=WALL10 leg=BACK field_max=700 cruise_mm_s=600 front/right=1441/154 back_mm=99 cmd_fwd_mm_s=0 cmd_left_mm_s=0 rpm_ID1234=0/0/0/0 yaw_err_cdeg=17701 yaw_src=G
+LASER SDA=0 SCL=0 front=1442 left=1886 right=152 rear=2201 mm weak_mask=0x00
+pin_ms=25 poll_rx=0 rx_en=F
+TRACE ms=21862 CRUISE leg=RIGHT front/right=549/1271 back_mm=0 fwd/side=0/-359 rpm_ID1234=92/-85/-99/91 yaw_err_cdeg=-47 ch0=H ch7=H yaw_src=G byte_ms=73 yaw_ms=73 rate_ms=85 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=74 poll_rx=0 rx_en=F
+TRACE ms=22112 CRUISE leg=RIGHT front/right=-1/1197 back_mm=0 fwd/side=0/-359 rpm_ID1234=93/-93/-91/91 yaw_err_cdeg=36 ch0=W ch7=H yaw_src=G byte_ms=22 yaw_ms=22 rate_ms=34 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 TRACE ms=22362 CRUISE leg=RIGHT front/right=544/1130 back_mm=0 fwd/side=0/-359 rpm_ID1234=88/-95/-93/90 yaw_err_cdeg=0 ch0=H ch7=H yaw_src=G byte_ms=71 yaw_ms=71 rate_ms=83 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=72 poll_rx=0 rx_en=F
+pin_ms=20 poll_rx=0 rx_en=F
+pin_ms=70 poll_rx=0 rx_en=F
+TRACE ms=23112 CRUISE leg=RIGHT front/right=-1/848 back_mm=0 fwd/side=0/-359 rpm_ID1234=93/-92/-88/88 yaw_err_cdeg=-37 ch0=W ch7=H yaw_src=G byte_ms=18 yaw_ms=18 rate_ms=30 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=18 poll_rx=0 rx_en=F
+TRACE ms=23362 CRUISE leg=RIGHT front/right=-1/765 back_mm=0 fwd/side=0/-359 rpm_ID1234=88/-95/-87/95 yaw_err_cdeg=12 ch0=W ch7=H yaw_src=G byte_ms=67 yaw_ms=67 rate_ms=79 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=67 poll_rx=0 rx_en=F
+in_ms=16 poll_rx=0 rx_en=F
+TRACE ms=23862 CRUISE leg=RIGHT front/right=-1/601 back_mm=0 fwd/side=0/-359 rpm_ID1234=93/-95/-92/93 yaw_err_cdeg=1 ch0=W ch7=H yaw_src=G byte_ms=65 yaw_ms=65 rate_ms=77 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=66 poll_rx=0 rx_en=F
+ pin_ms=14 poll_rx=0 rx_en=F
+TRACE ms=24612 APPROACH leg=RIGHT front/right=-1/346 back_mm=0 fwd/side=0/-353 rpm_ID1234=90/-93/-92/87 yaw_err_cdeg=-31 ch0=W ch7=H yaw_src=G byte_ms=12 yaw_ms=12 rate_ms=23 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=13 poll_rx=0 rx_en=F
+0 pin_ms=61 poll_rx=0 rx_en=F
+TRACE ms=25362 APPROACH leg=RIGHT front/right=-1/149 back_mm=0 fwd/side=0/-134 rpm_ID1234=46/-34/-41/38 yaw_err_cdeg=-16 ch0=W ch7=H yaw_src=G byte_ms=59 yaw_ms=59 rate_ms=71 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=59 poll_rx=0 rx_en=F
+TRACE ms=25862 APPROACH leg=RIGHT front/right=-1/101 back_mm=0 fwd/side=0/-44 rpm_ID1234=9/-20/-9/11 yaw_err_cdeg=34 ch0=W ch7=H yaw_src=G byte_ms=57 yaw_ms=57 rate_ms=69 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=58 poll_rx=0 rx_en=F
+s=6 poll_rx=0 rx_en=F
+TRACE ms=26362 APPROACH leg=RIGHT front/right=-1/81 back_mm=0 fwd/side=0/-11 rpm_ID1234=4/-4/-1/8 yaw_err_cdeg=9 ch0=W ch7=H yaw_src=G byte_ms=55 yaw_ms=55 rate_ms=66 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=55 poll_rx=0 rx_en=F
+TRACE ms=26612 APPROACH leg=RIGHT front/right=496/86 back_mm=0 fwd/side=0/-11 rpm_ID1234=3/0/0/2 yaw_err_cdeg=-8 ch0=H ch7=H yaw_src=G byte_ms=4 yaw_ms=4 rate_ms=15 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=454 poll_rx=0 rx_en=F
+oll_rx=0 rx_en=F
+TRACE ms=27252 RIGHT WALL leg=RIGHT front/right=634/75 back_mm=0 fwd/side=0/0 rpm_ID1234=0/0/0/0 yaw_err_cdeg=-6 ch0=H ch7=H yaw_src=G byte_ms=41 yaw_ms=41 rate_ms=53 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=42 poll_rx=0 rx_en=F
+TRACE ms=27362 BACK ENCODER leg=BACK front/right=567/75 back_mm=0 fwd/side=-33/0 rpm_ID1234=0/0/0/0 yaw_err_cdeg=-7 ch0=H ch7=H yaw_src=G byte_ms=51 yaw_ms=51 rate_ms=62 gap_ms=100 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=51 poll_rx=0 rx_en=F
+TRACE ms=27862 BACK ENCODER leg=BACK front/right=-1/75 back_mm=49 fwd/side=-110/0 rpm_ID1234=-29/-27/-29/-26 yaw_err_cdeg=4 ch0=W ch7=H yaw_src=G byte_ms=49 yaw_ms=49 rate_ms=60 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=49 poll_rx=0 rx_en=F
+TRACE ms=28112 BACK ENCODER leg=BACK front/right=-1/79 back_mm=72 fwd/side=-68/0 rpm_ID1234=-20/-20/-21/-20 yaw_err_cdeg=0 ch0=W ch7=H yaw_src=G byte_ms=1 yaw_ms=98 rate_ms=9 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/TRACE ms=28362 BACK ENCODER leg=BACK front/right=624/76 back_mm=87 fwd/side=-36/0 rpm_ID1234=-14/-15/-16/-16 yaw_err_cdeg=5 ch0=H ch7=H yaw_src=G byte_ms=47 yaw_ms=47 rate_ms=58 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=47 poll_rx=0 rx_en=F
+ pin_ms=1 poll_rx=0 rx_en=F
+TRACE ms=28862 BACK ENCODER leg=BACK front/right=-1/71 back_mm=98 fwd/side=-6/0 rpm_ID1234=-1/-3/-1/-2 yaw_err_cdeg=4 ch0=I ch7=H yaw_src=G byte_ms=45 yaw_ms=45 rate_ms=56 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=45 poll_rx=0 rx_en=F
+TRACE ms=29127 BACK COMPLETE leg=BACK front/right=628/74 back_mm=99 fwd/side=0/0 rpm_ID1234=0/0/0/0 yaw_err_cdeg=4 ch0=H ch7=H yaw_src=G byte_ms=9 yaw_ms=9 rate_ms=20 gap_ms=101 parse/tick/i2c/can_ms=1/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=9 poll_rx=0 rx_en=F
+WALL DONE BACK COMPLETE fw=WALL10 leg=BACK field_max=700 cruise_mm_s=600 front/right=1442/154 back_mm=99 cmd_fwd_mm_s=0 cmd_left_mm_s=0 rpm_ID1234=0/0/0/0 yaw_err_cdeg=17701 yaw_src=G

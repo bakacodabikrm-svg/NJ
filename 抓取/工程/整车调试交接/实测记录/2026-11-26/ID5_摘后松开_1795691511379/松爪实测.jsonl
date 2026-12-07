@@ -1,0 +1,24 @@
+{"t": 1795691587.6493282, "stage": "before", "motor": {"q": -20314.3, "rpm": 0.0, "mA": 11, "flags": 2, "target": -20314.3}, "mv": 16032, "health": 3, "rgb": "rgb_00000.png", "heartbeat": 0}
+{"t": 1795691587.6884363, "stage": "enable", "ack": "02"}
+{"t": 1795691587.8479593, "stage": "release_accepted", "ack": "02", "goal": -24814.3, "data": "0175300000afc8020007d0"}
+{"t": 1795691587.858911, "stage": "release", "motor": {"q": -20314.4, "rpm": 0.0, "mA": 31, "flags": 1, "target": -24814.3}, "rgb": "rgb_00005.png", "mv": 15582, "health": 3}
+{"t": 1795691587.8773346, "stage": "release", "motor": {"q": -20377.5, "rpm": -192.2, "mA": 367, "flags": 1, "target": -24814.3}, "rgb": "rgb_00005.png", "mv": 15695, "health": 3}
+{"t": 1795691587.8969514, "stage": "release", "motor": {"q": -20484.5, "rpm": -544.9, "mA": 603, "flags": 1, "target": -24814.3}, "rgb": "rgb_00005.png", "mv": 15702, "health": 3}
+{"t": 1795691587.9158347, "stage": "release", "motor": {"q": -20618.9, "rpm": -953.7, "mA": 663, "flags": 1, "target": -24814.3}, "rgb": "rgb_00006.png", "mv": 15687, "health": 3}
+{"t": 1795691587.93513, "stage": "release", "motor": {"q": -20780.4, "rpm": -1197.3, "mA": 599, "flags": 1, "target": -24814.3}, "rgb": "rgb_00006.png", "mv": 15719, "health": 3}
+{"t": 1795691587.9534366, "stage": "release", "motor": {"q": -20971.1, "rpm": -1440.7, "mA": 547, "flags": 1, "target": -24814.3}, "rgb": "rgb_00007.png", "mv": 15718, "health": 3}
+{"t": 1795691587.972412, "stage": "release", "motor": {"q": -21210.5, "rpm": -1798.9, "mA": 511, "flags": 1, "target": -24814.3}, "rgb": "rgb_00007.png", "mv": 15703, "health": 3}
+{"t": 1795691587.9908383, "stage": "release", "motor": {"q": -21537.8, "rpm": -2284.7, "mA": 463, "flags": 1, "target": -24814.3}, "rgb": "rgb_00007.png", "mv": 15751, "health": 3}
+{"t": 1795691588.009258, "stage": "release", "motor": {"q": -21855.9, "rpm": -2710.6, "mA": 407, "flags": 1, "target": -24814.3}, "rgb": "rgb_00008.png", "mv": 15822, "health": 3}
+{"t": 1795691588.0279975, "stage": "release", "motor": {"q": -22169.4, "rpm": -2874.9, "mA": 355, "flags": 1, "target": -24814.3}, "rgb": "rgb_00008.png", "mv": 15822, "health": 3}
+{"t": 1795691588.045193, "stage": "release", "motor": {"q": -22481.8, "rpm": -2827.5, "mA": 331, "flags": 1, "target": -24814.3}, "rgb": "rgb_00009.png", "mv": 15776, "health": 3}
+{"t": 1795691588.063798, "stage": "release", "motor": {"q": -22769.2, "rpm": -2807.9, "mA": 319, "flags": 1, "target": -24814.3}, "rgb": "rgb_00009.png", "mv": 15793, "health": 3}
+{"t": 1795691588.0818477, "stage": "release", "motor": {"q": -23084.0, "rpm": -2805.6, "mA": 319, "flags": 1, "target": -24814.3}, "rgb": "rgb_00009.png", "mv": 15800, "health": 3}
+{"t": 1795691588.1000998, "stage": "release", "motor": {"q": -23391.1, "rpm": -2811.3, "mA": 323, "flags": 1, "target": -24814.3}, "rgb": "rgb_00010.png", "mv": 15801, "health": 3}
+{"t": 1795691588.1188757, "stage": "release", "motor": {"q": -23699.3, "rpm": -2800.9, "mA": 325, "flags": 1, "target": -24814.3}, "rgb": "rgb_00010.png", "mv": 15845, "health": 3}
+{"t": 1795691588.1372702, "stage": "release", "motor": {"q": -23985.0, "rpm": -2729.7, "mA": 323, "flags": 1, "target": -24814.3}, "rgb": "rgb_00011.png", "mv": 15725, "health": 3}
+{"t": 1795691588.156399, "stage": "stop", "ack": "02"}
+{"t": 1795691588.157367, "stage": "disable", "ack": "02"}
+{"t": 1795691588.202687, "stage": "final_disable", "ack": "02"}
+{"t": 1795691588.6039636, "stage": "parked", "motor": {"q": -24697.6, "rpm": 0.0, "mA": 11, "flags": 2, "target": -24381.4}, "mv": 16034, "hb": 260}
+{"t": 1795691588.604418, "stage": "error", "reason": "still moving"}

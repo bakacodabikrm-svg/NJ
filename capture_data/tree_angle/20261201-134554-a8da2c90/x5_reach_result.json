@@ -1,0 +1,321 @@
+{
+  "replay_backend": "bpu",
+  "samples": 12,
+  "target": "right_green_mango",
+  "scope": "stationary_fixture_observed_pose",
+  "fruit_optical_z_mm": [
+    339.0,
+    341.0
+  ],
+  "tree_yaw_evidence_deg": [
+    23.792,
+    25.155
+  ],
+  "stroke_diagnostic_by_level_mm": {
+    "1": [
+      263.0,
+      265.0
+    ],
+    "2": [
+      240.6,
+      243.0
+    ]
+  },
+  "existing_geometry_status": {
+    "unknown_height": 11,
+    "depth_pending": 1
+  },
+  "observed_decision": {
+    "status": "far_at_observed_positions",
+    "reason": "remaining_current_row_not_resolved",
+    "station_mm": null,
+    "required_stroke_mm": [
+      240.6,
+      265.0
+    ]
+  },
+  "historical_near_reference": {
+    "level": 2,
+    "labelled_success": true,
+    "optical_z_mm": 272,
+    "camera_right_mm": 148.7,
+    "required_stroke_mm": 158.8,
+    "matches_verified_window": true
+  },
+  "policy_cases": {
+    "calibrated_upper_depth_mm": 256,
+    "calibrated_upper_stroke_mm": 180.0,
+    "above_20_deg_with_reachable_later_stop": {
+      "status": "near",
+      "reason": "verified_stop_candidate",
+      "station_mm": 800.0,
+      "required_stroke_mm": [
+        180.0,
+        180.0
+      ]
+    },
+    "above_20_deg_if_all_stops_confirmed_far": {
+      "status": "defer_next_row",
+      "reason": "all_stops_overtravel_on_far_side",
+      "station_mm": 780.0,
+      "required_stroke_mm": [
+        240.6,
+        265.0
+      ]
+    },
+    "at_20_deg_if_all_stops_confirmed_far": {
+      "status": "far_in_current_row",
+      "reason": "all_stops_overtravel_without_next_row_evidence",
+      "station_mm": 780.0,
+      "required_stroke_mm": [
+        240.6,
+        265.0
+      ]
+    },
+    "interval_crosses_rail_limit": {
+      "status": "reobserve",
+      "reason": "stroke_or_grasp_window_unconfirmed",
+      "station_mm": 800.0,
+      "required_stroke_mm": [
+        197.0,
+        203.0
+      ]
+    },
+    "one_stop_has_missing_depth": {
+      "status": "reobserve",
+      "reason": "missing_station_geometry",
+      "station_mm": null,
+      "required_stroke_mm": null
+    }
+  },
+  "observations": [
+    {
+      "frame": "00_rgb.png",
+      "fruit_optical_mm": 341.0,
+      "fruit_camera_xyz_mm": [
+        151.05,
+        -128.88,
+        341.0
+      ],
+      "fruit_ground_forward_mm": 346.13,
+      "fruit_ground_right_mm": 149.0,
+      "fruit_angle_deg": 25.004,
+      "branch_angle_deg": 23.903,
+      "fruit_side": "right",
+      "in_window_depth_fraction": 1.0,
+      "frame_pair_skew_ms": 11.1,
+      "existing_geometry": "unknown_height",
+      "existing_mark": null,
+      "existing_required_mm": null
+    },
+    {
+      "frame": "01_rgb.png",
+      "fruit_optical_mm": 340.0,
+      "fruit_camera_xyz_mm": [
+        151.05,
+        -128.88,
+        340.0
+      ],
+      "fruit_ground_forward_mm": 345.45,
+      "fruit_ground_right_mm": 148.98,
+      "fruit_angle_deg": 24.839,
+      "branch_angle_deg": 24.029,
+      "fruit_side": "right",
+      "in_window_depth_fraction": 1.0,
+      "frame_pair_skew_ms": 18.03,
+      "existing_geometry": "unknown_height",
+      "existing_mark": null,
+      "existing_required_mm": null
+    },
+    {
+      "frame": "02_rgb.png",
+      "fruit_optical_mm": 341.0,
+      "fruit_camera_xyz_mm": [
+        151.05,
+        -128.88,
+        341.0
+      ],
+      "fruit_ground_forward_mm": 346.12,
+      "fruit_ground_right_mm": 149.01,
+      "fruit_angle_deg": 25.032,
+      "branch_angle_deg": 24.053,
+      "fruit_side": "right",
+      "in_window_depth_fraction": 0.9981,
+      "frame_pair_skew_ms": 22.39,
+      "existing_geometry": "unknown_height",
+      "existing_mark": null,
+      "existing_required_mm": null
+    },
+    {
+      "frame": "03_rgb.png",
+      "fruit_optical_mm": 340.0,
+      "fruit_camera_xyz_mm": [
+        151.05,
+        -129.02,
+        340.0
+      ],
+      "fruit_ground_forward_mm": 345.45,
+      "fruit_ground_right_mm": 149.02,
+      "fruit_angle_deg": 24.907,
+      "branch_angle_deg": 23.792,
+      "fruit_side": "right",
+      "in_window_depth_fraction": 1.0,
+      "frame_pair_skew_ms": 21.83,
+      "existing_geometry": "unknown_height",
+      "existing_mark": null,
+      "existing_required_mm": null
+    },
+    {
+      "frame": "04_rgb.png",
+      "fruit_optical_mm": 340.0,
+      "fruit_camera_xyz_mm": [
+        151.06,
+        -128.95,
+        340.0
+      ],
+      "fruit_ground_forward_mm": 345.44,
+      "fruit_ground_right_mm": 148.98,
+      "fruit_angle_deg": 24.865,
+      "branch_angle_deg": 23.933,
+      "fruit_side": "right",
+      "in_window_depth_fraction": 0.9981,
+      "frame_pair_skew_ms": 22.8,
+      "existing_geometry": "unknown_height",
+      "existing_mark": null,
+      "existing_required_mm": null
+    },
+    {
+      "frame": "05_rgb.png",
+      "fruit_optical_mm": 341.0,
+      "fruit_camera_xyz_mm": [
+        151.05,
+        -128.88,
+        341.0
+      ],
+      "fruit_ground_forward_mm": 346.18,
+      "fruit_ground_right_mm": 149.02,
+      "fruit_angle_deg": 24.996,
+      "branch_angle_deg": 24.031,
+      "fruit_side": "right",
+      "in_window_depth_fraction": 1.0,
+      "frame_pair_skew_ms": 23.3,
+      "existing_geometry": "unknown_height",
+      "existing_mark": null,
+      "existing_required_mm": null
+    },
+    {
+      "frame": "06_rgb.png",
+      "fruit_optical_mm": 340.0,
+      "fruit_camera_xyz_mm": [
+        151.05,
+        -129.01,
+        340.0
+      ],
+      "fruit_ground_forward_mm": 345.54,
+      "fruit_ground_right_mm": 149.0,
+      "fruit_angle_deg": 24.932,
+      "branch_angle_deg": 24.024,
+      "fruit_side": "right",
+      "in_window_depth_fraction": 1.0,
+      "frame_pair_skew_ms": 23.29,
+      "existing_geometry": "unknown_height",
+      "existing_mark": null,
+      "existing_required_mm": null
+    },
+    {
+      "frame": "07_rgb.png",
+      "fruit_optical_mm": 340.0,
+      "fruit_camera_xyz_mm": [
+        151.05,
+        -128.88,
+        340.0
+      ],
+      "fruit_ground_forward_mm": 345.44,
+      "fruit_ground_right_mm": 149.05,
+      "fruit_angle_deg": 24.917,
+      "branch_angle_deg": 23.919,
+      "fruit_side": "right",
+      "in_window_depth_fraction": 1.0,
+      "frame_pair_skew_ms": 20.77,
+      "existing_geometry": "unknown_height",
+      "existing_mark": null,
+      "existing_required_mm": null
+    },
+    {
+      "frame": "08_rgb.png",
+      "fruit_optical_mm": 340.0,
+      "fruit_camera_xyz_mm": [
+        151.04,
+        -128.94,
+        340.0
+      ],
+      "fruit_ground_forward_mm": 345.42,
+      "fruit_ground_right_mm": 149.01,
+      "fruit_angle_deg": 24.869,
+      "branch_angle_deg": 24.313,
+      "fruit_side": "right",
+      "in_window_depth_fraction": 0.9981,
+      "frame_pair_skew_ms": 24.1,
+      "existing_geometry": "unknown_height",
+      "existing_mark": null,
+      "existing_required_mm": null
+    },
+    {
+      "frame": "09_rgb.png",
+      "fruit_optical_mm": 340.0,
+      "fruit_camera_xyz_mm": [
+        151.06,
+        -128.94,
+        340.0
+      ],
+      "fruit_ground_forward_mm": 345.33,
+      "fruit_ground_right_mm": 149.02,
+      "fruit_angle_deg": 24.923,
+      "branch_angle_deg": 24.27,
+      "fruit_side": "right",
+      "in_window_depth_fraction": 0.9981,
+      "frame_pair_skew_ms": 22.04,
+      "existing_geometry": "unknown_height",
+      "existing_mark": null,
+      "existing_required_mm": null
+    },
+    {
+      "frame": "10_rgb.png",
+      "fruit_optical_mm": 340.0,
+      "fruit_camera_xyz_mm": [
+        151.04,
+        -128.87,
+        340.0
+      ],
+      "fruit_ground_forward_mm": 345.4,
+      "fruit_ground_right_mm": 149.04,
+      "fruit_angle_deg": 24.902,
+      "branch_angle_deg": 23.971,
+      "fruit_side": "right",
+      "in_window_depth_fraction": 0.9981,
+      "frame_pair_skew_ms": 21.7,
+      "existing_geometry": "unknown_height",
+      "existing_mark": null,
+      "existing_required_mm": null
+    },
+    {
+      "frame": "11_rgb.png",
+      "fruit_optical_mm": 339.0,
+      "fruit_camera_xyz_mm": [
+        150.67,
+        -132.29,
+        339.0
+      ],
+      "fruit_ground_forward_mm": 346.79,
+      "fruit_ground_right_mm": 148.55,
+      "fruit_angle_deg": 25.155,
+      "branch_angle_deg": 24.272,
+      "fruit_side": "right",
+      "in_window_depth_fraction": 0.9868,
+      "frame_pair_skew_ms": 9.33,
+      "existing_geometry": "depth_pending",
+      "existing_mark": null,
+      "existing_required_mm": null
+    }
+  ]
+}

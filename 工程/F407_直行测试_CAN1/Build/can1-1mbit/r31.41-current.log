@@ -1,0 +1,6 @@
+{"revision":"SHUTTLE75R31.41-RIDGES","route":"READY","rpm":[0,0,0,0],"arm":"IDLE"}
+{"message":"闭环电流设置已发送，等待四轮回读","generation":10}
+{"state":"partial","requested_ma":4500,"wheels":{"2":{"ma":4500,"result":"VERIFIED"},"3":{"ma":4500,"result":"VERIFIED"},"4":{"ma":4500,"result":"VERIFIED"}},"board_verified":true,"age_s":0.078,"fresh":true}
+{"revision":"SHUTTLE75R31.41-RIDGES","route":"READY","rpm":[0,0,0,0],"current_limit_ma":{},"power_state":"awaiting","can_fault":null}
+{"attempt":1,"revision":"SHUTTLE75R31.41-RIDGES","state":"partial","route":"READY","rpm":[0,0,0,0],"limits_mA":{"1":4500,"3":4500,"2":4500},"can_fault":null}
+{"attempt":2,"revision":"SHUTTLE75R31.41-RIDGES","state":"done","route":"READY","rpm":[0,0,0,0],"limits_mA":{"4":4500,"1":4500,"3":4500,"2":4500},"can_fault":null}

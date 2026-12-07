@@ -1,0 +1,109 @@
+{
+    "summary": {
+        "BPU OPs per frame (effective)": 2184620544,
+        "BPU OPs per run (effective)": 2184620544,
+        "BPU PE number": 1,
+        "BPU core number": 1,
+        "BPU march": "B25E",
+        "DDR bytes per frame": 4160640,
+        "DDR bytes per run": 4160640,
+        "DDR bytes per second": 3255286288,
+        "DDR megabytes per frame": 3.968,
+        "DDR megabytes per run": 3.968,
+        "DDR megabytes per second": 3104.5,
+        "FPS": 782.4,
+        "HBDK version": "3.49.14",
+        "compiling options": "-f hbir -m /tmp/tmpk3hfr4c2/main_graph_subgraph_0.hbir -o /tmp/tmpk3hfr4c2/main_graph_subgraph_0.hbm --march bayes-e --progressbar --O2 --core-num 1 --fast --jobs 4 --input-layout NHWC --output-layout NHWC --input-source pyramid",
+        "frame per run": 1,
+        "frame per second": 782.4,
+        "input features": [
+            [
+                "input name",
+                "input size"
+            ],
+            [
+                "images",
+                "1x288x384x3"
+            ]
+        ],
+        "interval computing unit utilization": [
+            0.829,
+            0.968,
+            0.819,
+            0.923,
+            0.926,
+            0.972,
+            0.981,
+            0.991,
+            0.952,
+            0.959,
+            0.998,
+            0.905,
+            0.484
+        ],
+        "interval computing units utilization": [
+            0.829,
+            0.968,
+            0.819,
+            0.923,
+            0.926,
+            0.972,
+            0.981,
+            0.991,
+            0.952,
+            0.959,
+            0.998,
+            0.905,
+            0.484
+        ],
+        "interval loading bandwidth (megabytes/s)": [
+            2026,
+            1931,
+            3302,
+            4988,
+            4505,
+            2964,
+            3016,
+            3446,
+            2565,
+            1071,
+            351,
+            550,
+            1449
+        ],
+        "interval number": 13,
+        "interval storing bandwidth (megabytes/s)": [
+            0,
+            0,
+            202,
+            527,
+            422,
+            97,
+            0,
+            0,
+            1875,
+            2265,
+            546,
+            722,
+            588
+        ],
+        "interval time (ms)": 0.1,
+        "latency (ms)": 1.28,
+        "latency (ms) by segments": [
+            1.278
+        ],
+        "latency (us)": 1278.1,
+        "loaded bytes per frame": 3398336,
+        "loaded bytes per run": 3398336,
+        "model json CRC": "23f3e7e9",
+        "model json file": "/tmp/tmpk3hfr4c2/main_graph_subgraph_0.hbir",
+        "model name": "main_graph_subgraph_0",
+        "model param CRC": "00000000",
+        "multicore sync time (ms)": 0.0,
+        "run per second": 782.4,
+        "runtime version": "3.15.54.0",
+        "stored bytes per frame": 762304,
+        "stored bytes per run": 762304,
+        "worst FPS": 782.4
+    }
+}

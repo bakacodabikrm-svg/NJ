@@ -1,0 +1,61 @@
+[TX 0.001 status]
+[TX 0.931 status]
+COURSE6 READY K0 step=0/13 lane=0 complete=0 phase=BAY along=0/0 cross=0 v=0 yaw_cdeg=0 F/B/L/R=538/2213/-1/385 entry=CH0v3
+[TX 1.834 imu]
+IMU yaw_cdeg=7708 age_ms=21 frames=834
+[TX 2.695 entrytest]
+COURSE6136/2779/390 entry=CH0v3
+[TX 4.344 status]
+COURSE6 RUN TRAVEL step=1/13 lane=6 complete=0 phase=ENTRY along=932/4200 cross=0 v=439 yaw_cdeg=-4 F/B/L/R=640/550/80/-1 entry=CH0v3
+COURSE6 RUN TRAVEL step=1/13 lane=6 complete=0 phase=ENTRY along=1172/4200 cross=1 v=539 yaw_cdeg=-52 F/B/L/R=576/1263/86/596 entry=CH0v3
+[TX 5.978 status]
+COURSE6 RUN TRAVEL step=1/13 lane=6 complete=0 phase=ENTRY along=1323/4200 cross=0 v=536 yaw_cdeg=9 F/B/L/R=524/1513/83/85 entry=CH0v3
+[TX 7.636 status]
+COURSE6 RUN TRAVEL step=1/13 lane=6 complete=0 phase=ENTRY along=2177/4200 cross=0 v=550 yaw_cdeg=15 F/B/L/R=571/632/87/93 entry=CH0v3
+COURSE6 RUN TRAVEL step=1/13 lane=6 complete=0 phase=ENTRY along=2945/4200 cross=2 v=550 yaw_cdeg=21 F/B/L/R=668/680/82/68 entry=CH0v3
+[TX 9.282 status]
+[TX 10.897 status]
+COURSE6 RUN ENTRY TO RIGHT step=2/13 lane=6 complete=0 phase=ROW along=0/2600 cross=-17 v=12 yaw_cdeg=49 F/B/L/R=113/-1/98/637 entry=CH0v3
+[TX 12.527 status]
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=65 F/B/L/R=1/620/132/673 entry=CH0v3
+[TX 14.165 status]
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=1/609/135/655 entry=CH0v3
+[TX 15.809 status]
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=-1/602/134/651 entry=CH0v3
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=-1/578/133/645 entry=CH0v3
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=-1/601/133/651 entry=CH0v3
+[TX 17.465 status]
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=-1/610/132/694 entry=CH0v3
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=-1/661/132/668 entry=CH0v3
+[TX 19.091 status]
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=2/596/130/674 entry=CH0v3
+[TX 20.710 status]
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=-1/599/130/625 entr[TX 22.333 status]
+[TX 23.950 status]
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=1/600/131/727 entry=CH0v3
+[TX 25.592 status]
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=-1/606/132/702 entry=CH0v3
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=-1/594/129/648 entry=CH0v3
+[TX 27.209 status]
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=4/587/129/660 entry=CH0v3
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=4/587/129/660 entry=CH0v3
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=2/594/130/690 entry=CH0v3
+[TX 28.826 status]
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=1/634/130/655 entry=CH0v3
+[TX 30.469 status]
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=-1/600/130/712 entry=CH0v3
+[TX 32.112 status]
+COURSE6 RUN CHECK SIDE CLEARANCE step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=2/600/132/620 entry=CH0v3
+COURSE6 STOPPED ENTRY TEST TIMEOUT step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=2/587/130/662 entry=CH0v3
+[TX 32.959 status]
+COURSE6 STOPPED ENTRY TEST TIMEOUT step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=3/609/131/626 entry=CH0v3
+[TX 34.071 trace]
+COURSE6 END step=1 lane=6 ENTRY mm=3896 ray=113 peak_fwd_mm_s=607 at_right_mm_s=277
+[TX 35.016 trace]
+COURSE6 END step=1 lane=6 ENTRY mm=3896 ray=113 peak_fwd_mm_s=607 at_right_mm_s=277
+[TX 35.961 trace]
+COURSE6 END step=1 lane=6 ENTRY mm=3896 ray=113 peak_fwd_mm_s=607 at_right_mm_s=277
+[TX 36.909 trace]
+COURSE6 END step=1 lane=6 ENTRY mm=3896 ray=113 peak_fwd_mm_s=607 at_right_mm_s=277
+[TX 37.850 status]
+COURSE6 STOPPED ENTRY TEST TIMEOUT step=2/13 lane=6 complete=0 phase=ROW along=67/2600 cross=114 v=0 yaw_cdeg=62 F/B/L/R=-1/593/130/660 entry=CH0v3

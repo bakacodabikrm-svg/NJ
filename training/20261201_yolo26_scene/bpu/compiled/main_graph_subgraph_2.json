@@ -1,0 +1,117 @@
+{
+    "summary": {
+        "BPU OPs per frame (effective)": 22492800,
+        "BPU OPs per run (effective)": 22492800,
+        "BPU PE number": 1,
+        "BPU core number": 1,
+        "BPU march": "B25E",
+        "DDR bytes per frame": 805152,
+        "DDR bytes per run": 805152,
+        "DDR bytes per second": 3131498090,
+        "DDR megabytes per frame": 0.768,
+        "DDR megabytes per run": 0.768,
+        "DDR megabytes per second": 2986.4,
+        "FPS": 3889.33,
+        "HBDK version": "3.49.14",
+        "compiling options": "-f hbir -m /tmp/tmpvitin4km/main_graph_subgraph_2.hbir -o /tmp/tmpvitin4km/main_graph_subgraph_2.hbm --march bayes-e --progressbar --O2 --core-num 1 --fast --jobs 4 --input-layout NHWC --output-layout NHWC --input-source ddr,ddr,ddr,ddr,ddr,ddr,ddr,ddr,ddr,ddr",
+        "frame per run": 1,
+        "frame per second": 3889.33,
+        "input features": [
+            [
+                "input name",
+                "input size"
+            ],
+            [
+                "/model.22/m.0/m.0.1/attn/Transpose_1_output_0_calibrated_quantized",
+                "1x2x45x45"
+            ],
+            [
+                "/model.22/m.0/m.0.1/attn/Split_nhwc2nchw_transposed_output2",
+                "1x2x64x45"
+            ],
+            [
+                "/model.22/m.0/m.0.1/attn/pe/conv/Conv_nchw2nhwc_transposed_input0",
+                "1x5x9x128"
+            ],
+            [
+                "/model.22/m.0/m.0.0/Add_output_0_quantized",
+                "1x5x9x128"
+            ],
+            [
+                "/model.22/Split_output_0_calibrated_Requantize_requantized_output",
+                "1x5x9x128"
+            ],
+            [
+                "/model.22/Split_output_1_calibrated_Requantize_requantized_output",
+                "1x5x9x128"
+            ],
+            [
+                "/model.23/Reshape_output_0_quantized",
+                "1x1x4x720"
+            ],
+            [
+                "/model.23/Reshape_1_output_0_quantized",
+                "1x1x4x180"
+            ],
+            [
+                "/model.23/Reshape_3_output_0_quantized",
+                "1x1x3x720"
+            ],
+            [
+                "/model.23/Reshape_4_output_0_quantized",
+                "1x1x3x180"
+            ]
+        ],
+        "interval computing unit utilization": [
+            0.905,
+            0.994,
+            0.959,
+            0.606,
+            0.174,
+            0.08
+        ],
+        "interval computing units utilization": [
+            0.905,
+            0.994,
+            0.959,
+            0.606,
+            0.174,
+            0.08
+        ],
+        "interval loading bandwidth (megabytes/s)": [
+            588,
+            1044,
+            2263,
+            3042,
+            4260,
+            2738
+        ],
+        "interval number": 6,
+        "interval storing bandwidth (megabytes/s)": [
+            0,
+            0,
+            0,
+            700,
+            725,
+            152
+        ],
+        "interval time (ms)": 0.05,
+        "latency (ms)": 0.26,
+        "latency (ms) by segments": [
+            0.257
+        ],
+        "latency (us)": 257.1,
+        "loaded bytes per frame": 715680,
+        "loaded bytes per run": 715680,
+        "model json CRC": "6276709e",
+        "model json file": "/tmp/tmpvitin4km/main_graph_subgraph_2.hbir",
+        "model name": "main_graph_subgraph_2",
+        "model param CRC": "00000000",
+        "multicore sync time (ms)": 0.0,
+        "run per second": 3889.33,
+        "runtime version": "3.15.54.0",
+        "stored bytes per frame": 89472,
+        "stored bytes per run": 89472,
+        "worst FPS": 3889.33
+    }
+}

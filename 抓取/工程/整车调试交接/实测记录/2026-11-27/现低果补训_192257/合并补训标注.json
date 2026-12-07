@@ -1,0 +1,2362 @@
+[
+  {
+    "key": "current_train_00001",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集A/rgb_00001.png",
+    "split": "train",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_train",
+    "positive_crop_xyxy": [
+      284,
+      150,
+      575,
+      355
+    ]
+  },
+  {
+    "key": "current_train_00008",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集A/rgb_00008.png",
+    "split": "train",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_train",
+    "positive_crop_xyxy": [
+      284,
+      150,
+      575,
+      355
+    ]
+  },
+  {
+    "key": "current_train_00016",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集A/rgb_00016.png",
+    "split": "train",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_train",
+    "positive_crop_xyxy": [
+      284,
+      150,
+      575,
+      355
+    ]
+  },
+  {
+    "key": "current_train_00025",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集A/rgb_00025.png",
+    "split": "train",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_train",
+    "positive_crop_xyxy": [
+      284,
+      150,
+      575,
+      355
+    ]
+  },
+  {
+    "key": "current_train_00033",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集A/rgb_00033.png",
+    "split": "train",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_train",
+    "positive_crop_xyxy": [
+      284,
+      150,
+      575,
+      355
+    ]
+  },
+  {
+    "key": "current_train_00044",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集A/rgb_00044.png",
+    "split": "train",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_train",
+    "positive_crop_xyxy": [
+      284,
+      150,
+      575,
+      355
+    ]
+  },
+  {
+    "key": "current_train_00052",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集A/rgb_00052.png",
+    "split": "train",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_train",
+    "positive_crop_xyxy": [
+      284,
+      150,
+      575,
+      355
+    ]
+  },
+  {
+    "key": "current_train_00061",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集A/rgb_00061.png",
+    "split": "train",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_train",
+    "positive_crop_xyxy": [
+      284,
+      150,
+      575,
+      355
+    ]
+  },
+  {
+    "key": "current_train_00072",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集A/rgb_00072.png",
+    "split": "train",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_train",
+    "positive_crop_xyxy": [
+      284,
+      150,
+      575,
+      355
+    ]
+  },
+  {
+    "key": "current_train_00082",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集A/rgb_00082.png",
+    "split": "train",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_train",
+    "positive_crop_xyxy": [
+      284,
+      150,
+      575,
+      355
+    ]
+  },
+  {
+    "key": "current_train_00092",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集A/rgb_00092.png",
+    "split": "train",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_train",
+    "positive_crop_xyxy": [
+      284,
+      150,
+      575,
+      355
+    ]
+  },
+  {
+    "key": "current_train_00103",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集A/rgb_00103.png",
+    "split": "train",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_train",
+    "positive_crop_xyxy": [
+      284,
+      150,
+      575,
+      355
+    ]
+  },
+  {
+    "key": "earlier_pair_train_00001",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_train/rgb_00001.png",
+    "split": "train",
+    "boxes": [
+      [
+        510,
+        172,
+        581,
+        253
+      ],
+      [
+        411,
+        275,
+        468,
+        341
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_train",
+    "positive_crop_xyxy": [
+      320,
+      190,
+      494,
+      358
+    ]
+  },
+  {
+    "key": "earlier_pair_train_00005",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_train/rgb_00005.png",
+    "split": "train",
+    "boxes": [
+      [
+        510,
+        172,
+        581,
+        253
+      ],
+      [
+        411,
+        275,
+        468,
+        341
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_train",
+    "positive_crop_xyxy": [
+      320,
+      190,
+      494,
+      358
+    ]
+  },
+  {
+    "key": "earlier_pair_train_00009",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_train/rgb_00009.png",
+    "split": "train",
+    "boxes": [
+      [
+        510,
+        172,
+        581,
+        253
+      ],
+      [
+        411,
+        275,
+        468,
+        341
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_train",
+    "positive_crop_xyxy": [
+      320,
+      190,
+      494,
+      358
+    ]
+  },
+  {
+    "key": "earlier_pair_train_00013",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_train/rgb_00013.png",
+    "split": "train",
+    "boxes": [
+      [
+        510,
+        172,
+        581,
+        253
+      ],
+      [
+        411,
+        275,
+        468,
+        341
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_train",
+    "positive_crop_xyxy": [
+      320,
+      190,
+      494,
+      358
+    ]
+  },
+  {
+    "key": "earlier_pair_train_00017",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_train/rgb_00017.png",
+    "split": "train",
+    "boxes": [
+      [
+        510,
+        172,
+        581,
+        253
+      ],
+      [
+        411,
+        275,
+        468,
+        341
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_train",
+    "positive_crop_xyxy": [
+      320,
+      190,
+      494,
+      358
+    ]
+  },
+  {
+    "key": "earlier_pair_train_00021",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_train/rgb_00021.png",
+    "split": "train",
+    "boxes": [
+      [
+        510,
+        172,
+        581,
+        253
+      ],
+      [
+        411,
+        275,
+        468,
+        341
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_train",
+    "positive_crop_xyxy": [
+      320,
+      190,
+      494,
+      358
+    ]
+  },
+  {
+    "key": "earlier_pair_train_00025",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_train/rgb_00025.png",
+    "split": "train",
+    "boxes": [
+      [
+        510,
+        172,
+        581,
+        253
+      ],
+      [
+        411,
+        275,
+        468,
+        341
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_train",
+    "positive_crop_xyxy": [
+      320,
+      190,
+      494,
+      358
+    ]
+  },
+  {
+    "key": "earlier_pair_train_00029",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_train/rgb_00029.png",
+    "split": "train",
+    "boxes": [
+      [
+        510,
+        172,
+        581,
+        253
+      ],
+      [
+        411,
+        275,
+        468,
+        341
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_train",
+    "positive_crop_xyxy": [
+      320,
+      190,
+      494,
+      358
+    ]
+  },
+  {
+    "key": "earlier_pair_train_00034",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_train/rgb_00034.png",
+    "split": "train",
+    "boxes": [
+      [
+        510,
+        172,
+        581,
+        253
+      ],
+      [
+        411,
+        275,
+        468,
+        341
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_train",
+    "positive_crop_xyxy": [
+      320,
+      190,
+      494,
+      358
+    ]
+  },
+  {
+    "key": "current_holdout_00001",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00001.png",
+    "split": "test",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_holdout"
+  },
+  {
+    "key": "current_holdout_00006",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00006.png",
+    "split": "test",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_holdout"
+  },
+  {
+    "key": "current_holdout_00011",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00011.png",
+    "split": "test",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_holdout"
+  },
+  {
+    "key": "current_holdout_00016",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00016.png",
+    "split": "test",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_holdout"
+  },
+  {
+    "key": "current_holdout_00021",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00021.png",
+    "split": "test",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_holdout"
+  },
+  {
+    "key": "current_holdout_00026",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00026.png",
+    "split": "test",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_holdout"
+  },
+  {
+    "key": "current_holdout_00031",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00031.png",
+    "split": "test",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_holdout"
+  },
+  {
+    "key": "current_holdout_00036",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00036.png",
+    "split": "test",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_holdout"
+  },
+  {
+    "key": "current_holdout_00041",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00041.png",
+    "split": "test",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_holdout"
+  },
+  {
+    "key": "current_holdout_00046",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00046.png",
+    "split": "test",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_holdout"
+  },
+  {
+    "key": "current_holdout_00051",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00051.png",
+    "split": "test",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_holdout"
+  },
+  {
+    "key": "current_holdout_00056",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00056.png",
+    "split": "test",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_holdout"
+  },
+  {
+    "key": "current_holdout_00061",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00061.png",
+    "split": "test",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_holdout"
+  },
+  {
+    "key": "current_holdout_00066",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00066.png",
+    "split": "test",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_holdout"
+  },
+  {
+    "key": "current_holdout_00071",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00071.png",
+    "split": "test",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_holdout"
+  },
+  {
+    "key": "current_holdout_00076",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00076.png",
+    "split": "test",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_holdout"
+  },
+  {
+    "key": "current_holdout_00081",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/采集B/rgb_00081.png",
+    "split": "test",
+    "boxes": [
+      [
+        398,
+        253,
+        454,
+        314
+      ]
+    ],
+    "lower_index": 0,
+    "group": "current_holdout"
+  },
+  {
+    "key": "earlier_pair_holdout_00001",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_holdout/rgb_00001.png",
+    "split": "test",
+    "boxes": [
+      [
+        481,
+        172,
+        550,
+        255
+      ],
+      [
+        389,
+        282,
+        443,
+        344
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_holdout"
+  },
+  {
+    "key": "earlier_pair_holdout_00006",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_holdout/rgb_00006.png",
+    "split": "test",
+    "boxes": [
+      [
+        481,
+        172,
+        550,
+        255
+      ],
+      [
+        389,
+        282,
+        443,
+        344
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_holdout"
+  },
+  {
+    "key": "earlier_pair_holdout_00011",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_holdout/rgb_00011.png",
+    "split": "test",
+    "boxes": [
+      [
+        481,
+        172,
+        550,
+        255
+      ],
+      [
+        389,
+        282,
+        443,
+        344
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_holdout"
+  },
+  {
+    "key": "earlier_pair_holdout_00016",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_holdout/rgb_00016.png",
+    "split": "test",
+    "boxes": [
+      [
+        481,
+        172,
+        550,
+        255
+      ],
+      [
+        389,
+        282,
+        443,
+        344
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_holdout"
+  },
+  {
+    "key": "earlier_pair_holdout_00021",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_holdout/rgb_00021.png",
+    "split": "test",
+    "boxes": [
+      [
+        481,
+        172,
+        550,
+        255
+      ],
+      [
+        389,
+        282,
+        443,
+        344
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_holdout"
+  },
+  {
+    "key": "earlier_pair_holdout_00026",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_holdout/rgb_00026.png",
+    "split": "test",
+    "boxes": [
+      [
+        481,
+        172,
+        550,
+        255
+      ],
+      [
+        389,
+        282,
+        443,
+        344
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_holdout"
+  },
+  {
+    "key": "earlier_pair_holdout_00031",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_holdout/rgb_00031.png",
+    "split": "test",
+    "boxes": [
+      [
+        481,
+        172,
+        550,
+        255
+      ],
+      [
+        389,
+        282,
+        443,
+        344
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_holdout"
+  },
+  {
+    "key": "earlier_pair_holdout_00036",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_holdout/rgb_00036.png",
+    "split": "test",
+    "boxes": [
+      [
+        481,
+        172,
+        550,
+        255
+      ],
+      [
+        389,
+        282,
+        443,
+        344
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_holdout"
+  },
+  {
+    "key": "earlier_pair_holdout_00041",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_holdout/rgb_00041.png",
+    "split": "test",
+    "boxes": [
+      [
+        481,
+        172,
+        550,
+        255
+      ],
+      [
+        389,
+        282,
+        443,
+        344
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_holdout"
+  },
+  {
+    "key": "earlier_pair_holdout_00046",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_holdout/rgb_00046.png",
+    "split": "test",
+    "boxes": [
+      [
+        481,
+        172,
+        550,
+        255
+      ],
+      [
+        389,
+        282,
+        443,
+        344
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_holdout"
+  },
+  {
+    "key": "earlier_pair_holdout_00051",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_holdout/rgb_00051.png",
+    "split": "test",
+    "boxes": [
+      [
+        481,
+        172,
+        550,
+        255
+      ],
+      [
+        389,
+        282,
+        443,
+        344
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_holdout"
+  },
+  {
+    "key": "earlier_pair_holdout_00058",
+    "source": "工程/整车调试交接/实测记录/2026-11-27/YOLO_下果复训_20261127-153430/earlier_pair_holdout/rgb_00058.png",
+    "split": "test",
+    "boxes": [
+      [
+        481,
+        172,
+        550,
+        255
+      ],
+      [
+        389,
+        282,
+        443,
+        344
+      ]
+    ],
+    "lower_index": 1,
+    "group": "earlier_pair_holdout"
+  },
+  {
+    "key": "older_lower_holdout_00001",
+    "source": "工程/整车调试交接/实测记录/2026-11-26/YOLO_现场检验_01/rgb_00001.png",
+    "split": "test",
+    "boxes": [
+      [
+        401,
+        253,
+        451,
+        313
+      ]
+    ],
+    "lower_index": 0,
+    "group": "older_lower_holdout"
+  },
+  {
+    "key": "older_lower_holdout_00008",
+    "source": "工程/整车调试交接/实测记录/2026-11-26/YOLO_现场检验_01/rgb_00008.png",
+    "split": "test",
+    "boxes": [
+      [
+        401,
+        253,
+        451,
+        313
+      ]
+    ],
+    "lower_index": 0,
+    "group": "older_lower_holdout"
+  },
+  {
+    "key": "older_lower_holdout_00015",
+    "source": "工程/整车调试交接/实测记录/2026-11-26/YOLO_现场检验_01/rgb_00015.png",
+    "split": "test",
+    "boxes": [
+      [
+        401,
+        253,
+        451,
+        313
+      ]
+    ],
+    "lower_index": 0,
+    "group": "older_lower_holdout"
+  },
+  {
+    "key": "older_lower_holdout_00022",
+    "source": "工程/整车调试交接/实测记录/2026-11-26/YOLO_现场检验_01/rgb_00022.png",
+    "split": "test",
+    "boxes": [
+      [
+        401,
+        253,
+        451,
+        313
+      ]
+    ],
+    "lower_index": 0,
+    "group": "older_lower_holdout"
+  },
+  {
+    "key": "older_lower_holdout_00027",
+    "source": "工程/整车调试交接/实测记录/2026-11-26/YOLO_现场检验_01/rgb_00027.png",
+    "split": "test",
+    "boxes": [
+      [
+        401,
+        253,
+        451,
+        313
+      ]
+    ],
+    "lower_index": 0,
+    "group": "older_lower_holdout"
+  },
+  {
+    "key": "older_lower_holdout_00034",
+    "source": "工程/整车调试交接/实测记录/2026-11-26/YOLO_现场检验_01/rgb_00034.png",
+    "split": "test",
+    "boxes": [
+      [
+        401,
+        253,
+        451,
+        313
+      ]
+    ],
+    "lower_index": 0,
+    "group": "older_lower_holdout"
+  },
+  {
+    "key": "older_lower_holdout_00041",
+    "source": "工程/整车调试交接/实测记录/2026-11-26/YOLO_现场检验_01/rgb_00041.png",
+    "split": "test",
+    "boxes": [
+      [
+        401,
+        253,
+        451,
+        313
+      ]
+    ],
+    "lower_index": 0,
+    "group": "older_lower_holdout"
+  },
+  {
+    "key": "older_lower_holdout_00048",
+    "source": "工程/整车调试交接/实测记录/2026-11-26/YOLO_现场检验_01/rgb_00048.png",
+    "split": "test",
+    "boxes": [
+      [
+        401,
+        253,
+        451,
+        313
+      ]
+    ],
+    "lower_index": 0,
+    "group": "older_lower_holdout"
+  },
+  {
+    "key": "older_lower_holdout_00054",
+    "source": "工程/整车调试交接/实测记录/2026-11-26/YOLO_现场检验_01/rgb_00054.png",
+    "split": "test",
+    "boxes": [
+      [
+        401,
+        253,
+        451,
+        313
+      ]
+    ],
+    "lower_index": 0,
+    "group": "older_lower_holdout"
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777306965.jpg",
+    "key": "left_branch_1795777306965",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_a",
+    "boxes": [
+      [
+        455,
+        126,
+        500,
+        189
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777312005.jpg",
+    "key": "left_branch_1795777312005",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_a",
+    "boxes": [
+      [
+        455,
+        126,
+        500,
+        189
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777317765.jpg",
+    "key": "left_branch_1795777317765",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_a",
+    "boxes": [
+      [
+        455,
+        126,
+        500,
+        189
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777321973.jpg",
+    "key": "left_branch_1795777321973",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_a",
+    "boxes": [
+      [
+        455,
+        126,
+        500,
+        189
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777365157.jpg",
+    "key": "left_branch_1795777365157",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_b",
+    "boxes": [
+      [
+        488,
+        149,
+        546,
+        219
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777368421.jpg",
+    "key": "left_branch_1795777368421",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_b",
+    "boxes": [
+      [
+        488,
+        149,
+        546,
+        219
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777372869.jpg",
+    "key": "left_branch_1795777372869",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_b",
+    "boxes": [
+      [
+        488,
+        149,
+        546,
+        219
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777375989.jpg",
+    "key": "left_branch_1795777375989",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_b",
+    "boxes": [
+      [
+        488,
+        149,
+        546,
+        219
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777386773.jpg",
+    "key": "left_branch_1795777386773",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_c",
+    "boxes": [
+      [
+        470,
+        151,
+        524,
+        223
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777390405.jpg",
+    "key": "left_branch_1795777390405",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_c",
+    "boxes": [
+      [
+        470,
+        150,
+        525,
+        223
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777395717.jpg",
+    "key": "left_branch_1795777395717",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_c",
+    "boxes": [
+      [
+        470,
+        150,
+        525,
+        223
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777401381.jpg",
+    "key": "left_branch_1795777401381",
+    "split": "train",
+    "group": "left_branch_empty",
+    "placement": "left_branch_c",
+    "boxes": []
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777402245.jpg",
+    "key": "left_branch_1795777402245",
+    "split": "train",
+    "group": "left_branch_empty",
+    "placement": "left_branch_c",
+    "boxes": []
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777412053.jpg",
+    "key": "left_branch_1795777412053",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_d",
+    "boxes": [
+      [
+        441,
+        148,
+        493,
+        220
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777415173.jpg",
+    "key": "left_branch_1795777415173",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_d",
+    "boxes": [
+      [
+        441,
+        148,
+        493,
+        220
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777418581.jpg",
+    "key": "left_branch_1795777418581",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_d",
+    "boxes": [
+      [
+        441,
+        148,
+        493,
+        220
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777420997.jpg",
+    "key": "left_branch_1795777420997",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_d",
+    "boxes": [
+      [
+        441,
+        148,
+        493,
+        220
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777433557.jpg",
+    "key": "left_branch_1795777433557",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_e",
+    "boxes": [
+      [
+        487,
+        146,
+        543,
+        216
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777436181.jpg",
+    "key": "left_branch_1795777436181",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_e",
+    "boxes": [
+      [
+        488,
+        146,
+        543,
+        216
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777440213.jpg",
+    "key": "left_branch_1795777440213",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_e",
+    "boxes": [
+      [
+        488,
+        146,
+        543,
+        216
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777442981.jpg",
+    "key": "left_branch_1795777442981",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_e",
+    "boxes": [
+      [
+        487,
+        145,
+        543,
+        216
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777469573.jpg",
+    "key": "left_branch_1795777469573",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_f",
+    "boxes": [
+      [
+        451,
+        149,
+        505,
+        221
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777472773.jpg",
+    "key": "left_branch_1795777472773",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_f",
+    "boxes": [
+      [
+        451,
+        149,
+        505,
+        221
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777476501.jpg",
+    "key": "left_branch_1795777476501",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_f",
+    "boxes": [
+      [
+        451,
+        149,
+        505,
+        221
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777478725.jpg",
+    "key": "left_branch_1795777478725",
+    "split": "train",
+    "group": "left_branch",
+    "placement": "left_branch_f",
+    "boxes": [
+      [
+        451,
+        149,
+        505,
+        221
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777636020.jpg",
+    "key": "left_branch_1795777636020",
+    "split": "val",
+    "group": "left_branch",
+    "placement": "left_branch_g",
+    "boxes": [
+      [
+        478,
+        175,
+        544,
+        255
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777641028.jpg",
+    "key": "left_branch_1795777641028",
+    "split": "val",
+    "group": "left_branch",
+    "placement": "left_branch_g",
+    "boxes": [
+      [
+        478,
+        175,
+        544,
+        255
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777647556.jpg",
+    "key": "left_branch_1795777647556",
+    "split": "val",
+    "group": "left_branch",
+    "placement": "left_branch_g",
+    "boxes": [
+      [
+        478,
+        175,
+        544,
+        255
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777656484.jpg",
+    "key": "left_branch_1795777656484",
+    "split": "val",
+    "group": "left_branch",
+    "placement": "left_branch_h",
+    "boxes": [
+      [
+        467,
+        164,
+        527,
+        242
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777661284.jpg",
+    "key": "left_branch_1795777661284",
+    "split": "val",
+    "group": "left_branch",
+    "placement": "left_branch_h",
+    "boxes": [
+      [
+        467,
+        164,
+        527,
+        242
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777665092.jpg",
+    "key": "left_branch_1795777665092",
+    "split": "val",
+    "group": "left_branch",
+    "placement": "left_branch_h",
+    "boxes": [
+      [
+        467,
+        164,
+        527,
+        242
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777666884.jpg",
+    "key": "left_branch_1795777666884",
+    "split": "val",
+    "group": "left_branch",
+    "placement": "left_branch_h",
+    "boxes": [
+      [
+        467,
+        164,
+        527,
+        242
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777679508.jpg",
+    "key": "left_branch_1795777679508",
+    "split": "test",
+    "group": "left_branch",
+    "placement": "left_branch_i",
+    "boxes": [
+      [
+        503,
+        184,
+        579,
+        265
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777683028.jpg",
+    "key": "left_branch_1795777683028",
+    "split": "test",
+    "group": "left_branch",
+    "placement": "left_branch_i",
+    "boxes": [
+      [
+        503,
+        184,
+        579,
+        265
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777687780.jpg",
+    "key": "left_branch_1795777687780",
+    "split": "test",
+    "group": "left_branch",
+    "placement": "left_branch_i",
+    "boxes": [
+      [
+        503,
+        184,
+        579,
+        265
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777692868.jpg",
+    "key": "left_branch_1795777692868",
+    "split": "test",
+    "group": "left_branch_empty",
+    "placement": "left_branch_i",
+    "boxes": []
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777694068.jpg",
+    "key": "left_branch_1795777694068",
+    "split": "test",
+    "group": "left_branch_empty",
+    "placement": "left_branch_i",
+    "boxes": []
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777696228.jpg",
+    "key": "left_branch_1795777696228",
+    "split": "test",
+    "group": "left_branch",
+    "placement": "left_branch_j",
+    "boxes": [
+      [
+        487,
+        181,
+        557,
+        263
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777712020.jpg",
+    "key": "left_branch_1795777712020",
+    "split": "test",
+    "group": "left_branch",
+    "placement": "left_branch_j",
+    "boxes": [
+      [
+        518,
+        188,
+        594,
+        276
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/绿芒果换边随机试验_190002/原始画面/1795777757956.jpg",
+    "key": "left_branch_1795777757956",
+    "split": "test",
+    "group": "left_branch",
+    "placement": "left_branch_j",
+    "boxes": [
+      [
+        518,
+        188,
+        595,
+        276
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795775234015.jpg",
+    "key": "low_current_archive_182712_1795775234015",
+    "split": "train",
+    "group": "low_current_archive_placement_182712",
+    "boxes": [
+      [
+        409,
+        256,
+        460,
+        319
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795775241519.jpg",
+    "key": "low_current_archive_182712_1795775241519",
+    "split": "train",
+    "group": "low_current_archive_placement_182712",
+    "boxes": [
+      [
+        408,
+        256,
+        460,
+        319
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795775267983.jpg",
+    "key": "low_current_archive_182811_1795775267983",
+    "split": "train",
+    "group": "low_current_archive_placement_182811",
+    "boxes": [
+      [
+        412,
+        273,
+        461,
+        340
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795775294031.jpg",
+    "key": "low_current_archive_182811_1795775294031",
+    "split": "train",
+    "group": "low_current_archive_placement_182811",
+    "boxes": [
+      [
+        412,
+        273,
+        461,
+        340
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795775301439.jpg",
+    "key": "low_current_archive_182811_1795775301439",
+    "split": "train",
+    "group": "low_current_archive_placement_182811",
+    "boxes": [
+      [
+        412,
+        273,
+        461,
+        340
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795775320047.jpg",
+    "key": "low_current_archive_182839_1795775320047",
+    "split": "train",
+    "group": "low_current_archive_placement_182839",
+    "boxes": [
+      [
+        420,
+        276,
+        474,
+        346
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795775328559.jpg",
+    "key": "low_current_archive_182839_1795775328559",
+    "split": "train",
+    "group": "low_current_archive_placement_182839",
+    "boxes": [
+      [
+        420,
+        277,
+        474,
+        346
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795775335535.jpg",
+    "key": "low_current_archive_182839_1795775335535",
+    "split": "train",
+    "group": "low_current_archive_placement_182839",
+    "boxes": []
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795775368351.jpg",
+    "key": "low_current_archive_182929_1795775368351",
+    "split": "train",
+    "group": "low_current_archive_placement_182929",
+    "boxes": [
+      [
+        416,
+        267,
+        466,
+        332
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795775373471.jpg",
+    "key": "low_current_archive_182929_1795775373471",
+    "split": "train",
+    "group": "low_current_archive_placement_182929",
+    "boxes": [
+      [
+        417,
+        266,
+        466,
+        333
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795775378991.jpg",
+    "key": "low_current_archive_182929_1795775378991",
+    "split": "train",
+    "group": "low_current_archive_placement_182929",
+    "boxes": [
+      [
+        416,
+        266,
+        466,
+        332
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795775383567.jpg",
+    "key": "low_current_archive_182929_1795775383567",
+    "split": "train",
+    "group": "low_current_archive_placement_182929",
+    "boxes": []
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795775446175.jpg",
+    "key": "low_current_archive_183017_1795775446175",
+    "split": "val",
+    "group": "low_current_archive_placement_183017",
+    "boxes": [
+      [
+        435,
+        277,
+        491,
+        343
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795775450975.jpg",
+    "key": "low_current_archive_183017_1795775450975",
+    "split": "val",
+    "group": "low_current_archive_placement_183017",
+    "boxes": [
+      [
+        435,
+        275,
+        491,
+        344
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795775454047.jpg",
+    "key": "low_current_archive_183017_1795775454047",
+    "split": "val",
+    "group": "low_current_archive_placement_183017",
+    "boxes": [
+      [
+        435,
+        278,
+        491,
+        344
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795775459167.jpg",
+    "key": "low_current_archive_183017_1795775459167",
+    "split": "val",
+    "group": "low_current_archive_placement_183017",
+    "boxes": []
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795776022751.jpg",
+    "key": "low_current_archive_184018_1795776022751",
+    "split": "train",
+    "group": "low_current_archive_placement_184018",
+    "boxes": [
+      [
+        477,
+        275,
+        538,
+        343
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795776024911.jpg",
+    "key": "low_current_archive_184018_1795776024911",
+    "split": "train",
+    "group": "low_current_archive_placement_184018",
+    "boxes": [
+      [
+        477,
+        275,
+        538,
+        343
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795776025983.jpg",
+    "key": "low_current_archive_184018_1795776025983",
+    "split": "train",
+    "group": "low_current_archive_placement_184018",
+    "boxes": [
+      [
+        477,
+        275,
+        538,
+        343
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795776041535.jpg",
+    "key": "low_current_archive_184040_1795776041535",
+    "split": "val",
+    "group": "low_current_archive_placement_184040",
+    "boxes": [
+      [
+        442,
+        266,
+        498,
+        326
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795776044527.jpg",
+    "key": "low_current_archive_184040_1795776044527",
+    "split": "val",
+    "group": "low_current_archive_placement_184040",
+    "boxes": [
+      [
+        442,
+        265,
+        498,
+        327
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795776049983.jpg",
+    "key": "low_current_archive_184040_1795776049983",
+    "split": "val",
+    "group": "low_current_archive_placement_184040",
+    "boxes": [
+      [
+        442,
+        263,
+        495,
+        327
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795776086367.jpg",
+    "key": "low_current_archive_184126_1795776086367",
+    "split": "val",
+    "group": "low_current_archive_placement_184126",
+    "boxes": [
+      [
+        450,
+        264,
+        508,
+        327
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795776095487.jpg",
+    "key": "low_current_archive_184126_1795776095487",
+    "split": "val",
+    "group": "low_current_archive_placement_184126",
+    "boxes": [
+      [
+        451,
+        263,
+        507,
+        327
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795776142639.jpg",
+    "key": "low_current_archive_184216_1795776142639",
+    "split": "test",
+    "group": "low_current_archive_placement_184216",
+    "boxes": [
+      [
+        472,
+        287,
+        533,
+        358
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795776145007.jpg",
+    "key": "low_current_archive_184216_1795776145007",
+    "split": "test",
+    "group": "low_current_archive_placement_184216",
+    "boxes": [
+      [
+        471,
+        286,
+        533,
+        358
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795776152030.jpg",
+    "key": "low_current_archive_184216_1795776152030",
+    "split": "test",
+    "group": "low_current_archive_placement_184216",
+    "boxes": []
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795776166302.jpg",
+    "key": "low_current_archive_184242_1795776166302",
+    "split": "test",
+    "group": "low_current_archive_placement_184242",
+    "boxes": [
+      [
+        495,
+        277,
+        551,
+        345
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/夹爪区域试验_182211/原始画面/1795776171022.jpg",
+    "key": "low_current_archive_184242_1795776171022",
+    "split": "test",
+    "group": "low_current_archive_placement_184242",
+    "boxes": [
+      [
+        495,
+        278,
+        551,
+        345
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/现低果补训_192257/当前画面/1795778577643.jpg",
+    "key": "current_low_edge_1795778577643",
+    "split": "train",
+    "group": "current_low_edge_pose",
+    "placement": "single_192257_fixed_low_right_near_yellow",
+    "boxes": [
+      [
+        561,
+        283,
+        630,
+        355
+      ]
+    ],
+    "positive_crop_xyxy": [
+      444,
+      162,
+      640,
+      360
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/现低果补训_192257/当前画面/1795778581307.jpg",
+    "key": "current_low_edge_1795778581307",
+    "split": "train",
+    "group": "current_low_edge_pose",
+    "placement": "single_192257_fixed_low_right_near_yellow",
+    "boxes": [
+      [
+        561,
+        283,
+        630,
+        355
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/现低果补训_192257/当前画面/1795778585675.jpg",
+    "key": "current_low_edge_1795778585675",
+    "split": "train",
+    "group": "current_low_edge_pose",
+    "placement": "single_192257_fixed_low_right_near_yellow",
+    "boxes": [
+      [
+        561,
+        283,
+        630,
+        355
+      ]
+    ],
+    "positive_crop_xyxy": [
+      444,
+      162,
+      640,
+      360
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/现低果补训_192257/当前画面/1795778589659.jpg",
+    "key": "current_low_edge_1795778589659",
+    "split": "train",
+    "group": "current_low_edge_pose",
+    "placement": "single_192257_fixed_low_right_near_yellow",
+    "boxes": [
+      [
+        561,
+        283,
+        630,
+        355
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/现低果补训_192257/当前画面/1795778593867.jpg",
+    "key": "current_low_edge_1795778593867",
+    "split": "train",
+    "group": "current_low_edge_pose",
+    "placement": "single_192257_fixed_low_right_near_yellow",
+    "boxes": [
+      [
+        561,
+        283,
+        630,
+        355
+      ]
+    ],
+    "positive_crop_xyxy": [
+      444,
+      162,
+      640,
+      360
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/现低果补训_192257/当前画面/1795778598411.jpg",
+    "key": "current_low_edge_1795778598411",
+    "split": "train",
+    "group": "current_low_edge_pose",
+    "placement": "single_192257_fixed_low_right_near_yellow",
+    "boxes": [
+      [
+        561,
+        283,
+        630,
+        355
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/现低果补训_192257/当前画面/1795778602955.jpg",
+    "key": "current_low_edge_1795778602955",
+    "split": "train",
+    "group": "current_low_edge_pose",
+    "placement": "single_192257_fixed_low_right_near_yellow",
+    "boxes": [
+      [
+        561,
+        283,
+        630,
+        355
+      ]
+    ],
+    "positive_crop_xyxy": [
+      444,
+      162,
+      640,
+      360
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/现低果补训_192257/当前画面/1795778607355.jpg",
+    "key": "current_low_edge_1795778607355",
+    "split": "train",
+    "group": "current_low_edge_pose",
+    "placement": "single_192257_fixed_low_right_near_yellow",
+    "boxes": [
+      [
+        561,
+        283,
+        630,
+        355
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/现低果补训_192257/当前画面/1795778612683.jpg",
+    "key": "current_low_edge_1795778612683",
+    "split": "train",
+    "group": "current_low_edge_pose",
+    "placement": "single_192257_fixed_low_right_near_yellow",
+    "boxes": [
+      [
+        561,
+        283,
+        630,
+        355
+      ]
+    ],
+    "positive_crop_xyxy": [
+      444,
+      162,
+      640,
+      360
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/现低果补训_192257/当前画面/1795778617259.jpg",
+    "key": "current_low_edge_1795778617259",
+    "split": "train",
+    "group": "current_low_edge_pose",
+    "placement": "single_192257_fixed_low_right_near_yellow",
+    "boxes": [
+      [
+        561,
+        283,
+        630,
+        355
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/现低果补训_192257/当前画面/1795778622667.jpg",
+    "key": "current_low_edge_1795778622667",
+    "split": "train",
+    "group": "current_low_edge_pose",
+    "placement": "single_192257_fixed_low_right_near_yellow",
+    "boxes": [
+      [
+        561,
+        283,
+        630,
+        355
+      ]
+    ],
+    "positive_crop_xyxy": [
+      444,
+      162,
+      640,
+      360
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/现低果补训_192257/当前画面/1795778627851.jpg",
+    "key": "current_low_edge_1795778627851",
+    "split": "train",
+    "group": "current_low_edge_pose",
+    "placement": "single_192257_fixed_low_right_near_yellow",
+    "boxes": [
+      [
+        561,
+        283,
+        630,
+        355
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/现低果补训_192257/当前画面/1795778633451.jpg",
+    "key": "current_low_edge_1795778633451",
+    "split": "train",
+    "group": "current_low_edge_pose",
+    "placement": "single_192257_fixed_low_right_near_yellow",
+    "boxes": [
+      [
+        561,
+        283,
+        630,
+        355
+      ]
+    ],
+    "positive_crop_xyxy": [
+      444,
+      162,
+      640,
+      360
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/现低果补训_192257/当前画面/1795778638891.jpg",
+    "key": "current_low_edge_1795778638891",
+    "split": "train",
+    "group": "current_low_edge_pose",
+    "placement": "single_192257_fixed_low_right_near_yellow",
+    "boxes": [
+      [
+        561,
+        283,
+        630,
+        355
+      ]
+    ]
+  },
+  {
+    "source": "工程/整车调试交接/实测记录/2026-11-27/现低果补训_192257/当前画面/1795778642235.jpg",
+    "key": "current_low_edge_1795778642235",
+    "split": "train",
+    "group": "current_low_edge_pose",
+    "placement": "single_192257_fixed_low_right_near_yellow",
+    "boxes": [
+      [
+        561,
+        283,
+        630,
+        355
+      ]
+    ],
+    "positive_crop_xyxy": [
+      444,
+      162,
+      640,
+      360
+    ]
+  }
+]

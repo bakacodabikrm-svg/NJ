@@ -1,0 +1,1 @@
+PASS: K0/K1, gyro, CAN sync, 200/100, both scales, moving yaw, timed brake under sustained offset, active hold, hysteresis, full-run peak, stop override, feedback loss.

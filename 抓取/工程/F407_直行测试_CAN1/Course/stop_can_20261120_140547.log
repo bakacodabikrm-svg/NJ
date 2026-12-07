@@ -1,0 +1,1 @@
+{'mode': 4, 'last_expected_id': 4, 'last_expected_op': '0x3a', 'last_sent_ms': 226042, 'last_goal_ms': 226035, 'last_odom_ms': 226032, 'fault': 1, 'stop_confirmed': 1, 'wheel_rpm_after_stop': (0.0, -0.0, 0.0, -0.0), 'CAN_ESR_after_stop': '0x0', 'TEC': 0, 'REC': 0, 'busoff': False}

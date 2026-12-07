@@ -1,0 +1,169 @@
+
+[TX +0.000 status]
+
+[TX +0.859 status]
+ARC110 READY K0 phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=526/-1/2778/-1 encF/R=0/0 exitR=0 rev=F
+
+[TX +0.875 arctest]
+ARC110 RUN TRAVEL phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=526/-1/2778/-1 encF/R=0/0 exitR=0 rev=F
+ARC110 RUN WAIT WHEELS phase=0 mm=0 cmdF=0 cmdR=0 peakF=0 peakR=0 exitF=-1 yaw_cdeg=0 F/B/L/R=526/-1/2778/-1 encF/R=0/0 exitR=0 rev=F
+ARC110 RUN ENTRY CRUISE phase=0 mm=37 cmdF=383 cmdR=0 peakF=177 peakR=1 exitF=-1 yaw_cdeg=-3 F/B/L/R=534/-1/2809/-1 encF/R=177/0 exitR=0 rev=F
+
+[TX +1.542 status]
+ARC110 RUN ENTRY CRUISE phase=0 mm=74 cmdF=527 cmdR=0 peakF=268 peakR=3 exitF=-1 yaw_cdeg=-1 F/B/L/R=495/-1/2800/-1 encF/R=268/-5 exitR=0 rev=F
+ARC110 RUN ENTRY CRUISE phase=0 mm=186 cmdF=833 cmdR=0 peakF=415 peakR=8 exitF=-1 yaw_cdeg=-52 F/B/L/R=497/-1/2766/-1 encF/R=415/-6 exitR=0 rev=F
+ARC110 RUN ENTRY CRUISE phase=0 mm=474 cmdF=1100 cmdR=0 peakF=672 peakR=17 exitF=-1 yaw_cdeg=-64 F/B/L/R=499/-1/84/-1 encF/R=672/-10 exitR=0 rev=F
+
+[TX +2.464 status]
+ARC110 RUN ENTRY CRUISE phase=0 mm=531 cmdF=1100 cmdR=0 peakF=710 peakR=17 exitF=-1 yaw_cdeg=-87 F/B/L/R=501/-1/84/-1 encF/R=710/-20 exitR=0 rev=F
+ARC110 RUN ENTRY CRUISE phase=0 mm=857 cmdF=1100 cmdR=23 peakF=899 peakR=17 exitF=-1 yaw_cdeg=-107 F/B/L/R=644/-1/72/-1 encF/R=866/-17 exitR=0 rev=F
+
+[TX +3.366 status]
+ARC110 RUN ENTRY CRUISE phase=0 mm=1393 cmdF=1100 cmdR=77 peakF=1115 peakR=49 exitF=-1 yaw_cdeg=-75 F/B/L/R=524/-1/53/-1 encF/R=1103/49 exitR=0 rev=F
+ARC110 RUN ENTRY CRUISE phase=0 mm=1393 cmdF=1100 cmdR=77 peakF=1115 peakR=49 exitF=-1 yaw_cdeg=-75 F/B/L/R=524/-1/53/-1 encF/R=1103/49 exitR=0 rev=F
+ARC110 RUN ENTRY CRUISE phase=0 mm=1920 cmdF=1100 cmdR=91 peakF=1117 peakR=145 exitF=-1 yaw_cdeg=-127 F/B/L/R=548/-1/59/-1 encF/R=1072/59 exitR=0 rev=F
+
+[TX +4.287 status]
+ARC110 RUN ENTRY APPROACH phase=0 mm=2404 cmdF=1098 cmdR=35 peakF=1121 peakR=145 exitF=-1 yaw_cdeg=23 F/B/L/R=560/-1/73/-1 encF/R=1090/44 exitR=0 rev=F
+ARC110 RUN ENTRY APPROACH phase=0 mm=2492 cmdF=1059 cmdR=45 peakF=1121 peakR=145 exitF=-1 yaw_cdeg=10 F/B/L/R=560/-1/67/-1 encF/R=1101/31 exitR=0 rev=F
+
+[TX +5.249 status]
+ARC110 RUN ENTRY APPROACH phase=0 mm=3274 cmdF=547 cmdR=0 peakF=1121 peakR=145 exitF=-1 yaw_cdeg=191 F/B/L/R=680/766/90/604 encF/R=692/59 exitR=0 rev=F
+ARC110 RUN ENTRY APPROACH phase=0 mm=3351 cmdF=481 cmdR=0 peakF=1121 peakR=145 exitF=-1 yaw_cdeg=200 F/B/L/R=654/788/91/625 encF/R=619/45 exitR=0 rev=F
+ARC110 RUN ENTRY APPROACH phase=0 mm=3589 cmdF=324 cmdR=-12 peakF=1121 peakR=145 exitF=-1 yaw_cdeg=318 F/B/L/R=453/694/100/61 encF/R=381/42 exitR=0 rev=F
+
+[TX +6.202 status]
+ARC110 RUN ENTRY APPROACH phase=0 mm=3695 cmdF=224 cmdR=-24 peakF=1121 peakR=145 exitF=-1 yaw_cdeg=405 F/B/L/R=349/-1/108/56 encF/R=276/15 exitR=0 rev=F
+ARC110 RUN ENTRY APPROACH phase=0 mm=3744 cmdF=186 cmdR=-27 peakF=1121 peakR=145 exitF=-1 yaw_cdeg=351 F/B/L/R=300/-1/109/57 encF/R=240/-10 exitR=0 rev=F
+ARC110 RUN ENTRY APPROACH phase=0 mm=3813 cmdF=88 cmdR=-20 peakF=1121 peakR=145 exitF=-1 yaw_cdeg=-15 F/B/L/R=221/-1/102/600 encF/R=97/-20 exitR=0 rev=F
+
+[TX +7.119 status]
+ARC110 RUN ENTRY APPROACH phase=0 mm=3837 cmdF=194 cmdR=-7 peakF=1121 peakR=145 exitF=-1 yaw_cdeg=-76 F/B/L/R=192/793/98/629 encF/R=138/-30 exitR=0 rev=F
+ARC110 RUN BEND phase=1 mm=3883 cmdF=70 cmdR=94 peakF=1121 peakR=145 exitF=-1 yaw_cdeg=-94 F/B/L/R=144/747/99/614 encF/R=133/-2 exitR=0 rev=F
+
+[TX +8.083 status]
+ARC110 RUN BEND phase=1 mm=3931 cmdF=11 cmdR=209 peakF=1121 peakR=216 exitF=-1 yaw_cdeg=-146 F/B/L/R=102/669/147/660 encF/R=43/196 exitR=0 rev=F
+ARC110 RUN TRAVEL phase=2 mm=0 cmdF=-23 cmdR=217 peakF=1121 peakR=221 exitF=82 yaw_cdeg=-63 F/B/L/R=85/678/214/692 encF/R=37/203 exitR=203 rev=F
+ARC110 RUN ROW RIGHT phase=2 mm=114 cmdF=2 cmdR=511 peakF=1121 peakR=372 exitF=82 yaw_cdeg=-52 F/B/L/R=71/47/283/708 encF/R=-7/372 exitR=203 rev=F
+
+[TX +9.052 status]
+ARC110 RUN ROW RIGHT phase=2 mm=202 cmdF=16 cmdR=550 peakF=1121 peakR=487 exitF=82 yaw_cdeg=-35 F/B/L/R=63/54/330/759 encF/R=-6/448 exitR=203 rev=F
+ARC110 RUN ROW RIGHT phase=2 mm=374 cmdF=-12 cmdR=397 peakF=1121 peakR=567 exitF=82 yaw_cdeg=-12 F/B/L/R=20/114/426/700 encF/R=22/526 exitR=203 rev=F
+
+[TX +10.017 status]
+ARC110 RUN ROW RIGHT phase=2 mm=650 cmdF=-65 cmdR=140 peakF=1121 peakR=567 exitF=82 yaw_cdeg=-142 F/B/L/R=3/127/629/966 encF/R=-70/140 exitR=203 rev=F
+ARC110 RUN ROW RIGHT phase=2 mm=718 cmdF=-32 cmdR=140 peakF=1121 peakR=567 exitF=82 yaw_cdeg=-25 F/B/L/R=31/100/674/-1 encF/R=-29/138 exitR=203 rev=F
+
+[TX +10.964 status]
+ARC110 RUN ROW RIGHT phase=2 mm=735 cmdF=-24 cmdR=140 peakF=1121 peakR=567 exitF=82 yaw_cdeg=3 F/B/L/R=34/99/677/-1 encF/R=-39/133 exitR=203 rev=F
+ARC110 RUN ROW RIGHT phase=2 mm=791 cmdF=-27 cmdR=140 peakF=1121 peakR=567 exitF=82 yaw_cdeg=21 F/B/L/R=33/92/713/-1 encF/R=-13/142 exitR=203 rev=F
+A
+[TX +11.895 status]
+RC110 RUN ROW RIGHT phase=2 mm=864 cmdF=-18 cmdR=140 peakF=1121 peakR=567 exitF=82 yaw_cdeg=21 F/B/L/R=36/83/756/968 encF/R=-23/181 exitR=203 rev=F
+ARC110 RUN ROW RIGHT phase=2 mm=872 cmdF=-18 cmdR=140 peakF=1121 peakR=567 exitF=82 yaw_cdeg=20 F/B/L/R=36/83/756/968 encF/R=-19/187 exitR=203 rev=F
+ARC110 RUN ROW RIGHT phase=2 mm=951 cmdF=-9 cmdR=336 peakF=1121 peakR=567 exitF=82 yaw_cdeg=-74 F/B/L/R=42/86/811/979 encF/R=-18/247 exitR=203 rev=F
+
+[TX +12.864 status]
+ARC110 RUN ROW RIGHT phase=2 mm=1132 cmdF=1 cmdR=550 peakF=1121 peakR=567 exitF=82 yaw_cdeg=27 F/B/L/R=61/59/866/971 encF/R=-6/486 exitR=203 rev=F
+ARC110 RUN ROW RIGHT phase=2 mm=1132 cmdF=1 cmdR=550 peakF=1121 peakR=567 exitF=82 yaw_cdeg=28 F/B/L/R=67/59/866/971 encF/R=-6/486 exitR=203 rev=F
+
+[TX +13.765 status]
+ARC110 RUN ROW RIGHT BRAKE phase=2 mm=1544 cmdF=43 cmdR=140 peakF=1121 peakR=588 exitF=82 yaw_cdeg=117 F/B/L/R=103/26/658/1381 encF/R=3/268 exitR=203 rev=F
+ARC110 RUN ROW RIGHT phase=2 mm=1562 cmdF=51 cmdR=140 peakF=1121 peakR=588 exitF=82 yaw_cdeg=153 F/B/L/R=105/21/647/1352 encF/R=10/225 exitR=203 rev=F
+ARC110 RUN ROW RIGHT phase=2 mm=1642 cmdF=18 cmdR=140 peakF=1121 peakR=588 exitF=82 yaw_cdeg=53 F/B/L/R=90/36/628/1285 encF/R=30/139 exitR=203 rev=F
+
+[TX +14.712 status]
+ARC110 RUN ROW RIGHT BRAKE phase=2 mm=1704 cmdF=10 cmdR=371 peakF=1121 peakR=588 exitF=82 yaw_cdeg=-70 F/B/L/R=75/51/630/1265 encF/R=26/237 exitR=203 rev=F
+ARC110 RUN ROW RIGHT BRAKE phase=2 mm=1753 cmdF=4 cmdR=463 peakF=1121 peakR=588 exitF=82 yaw_cdeg=-90 F/B/L/R=76/60/630/1237 encF/R=17/349 exitR=203 rev=F
+ARC110 RUN ROW RIGHT BRAKE phase=2 mm=1944 cmdF=-2 cmdR=247 peakF=1121 peakR=588 exitF=82 yaw_cdeg=0 F/B/L/R=50/70/624/1115 encF/R=6/264 exitR=203 rev=F
+
+[TX +15.615 status]
+ARC110 RUN ROW RIGHT phase=2 mm=2103 cmdF=5 cmdR=550 peakF=1121 peakR=588 exitF=82 yaw_cdeg=80 F/B/L/R=71/54/667/1015 encF/R=-15/406 exitR=203 rev=F
+
+[TX +16.591 status]
+ARC110 RUN ROW RIGHT phase=2 mm=2591 cmdF=13 cmdR=245 peakF=1121 peakR=588 exitF=82 yaw_cdeg=39 F/B/L/R=84/44/612/655 encF/R=16/165 exitR=203 rev=F
+
+[TX +17.540 status]
+ARC110 RUN ROW RIGHT phase=2 mm=2625 cmdF=9 cmdR=357 peakF=1121 peakR=588 exitF=82 yaw_cdeg=-69 F/B/L/R=82/45/619/628 encF/R=0/254 exitR=203 rev=F
+ARC110 RUN ROW RIGHT phase=2 mm=2736 cmdF=2 cmdR=550 peakF=1121 peakR=588 exitF=82 yaw_cdeg=-21 F/B/L/R=52/75/631/558 encF/R=-38/438 exitR=203 rev=F
+
+[TX +18.513 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2857 cmdF=-40 cmdR=116 peakF=1121 peakR=588 exitF=82 yaw_cdeg=-364 F/B/L/R=-1/-1/-1/-1 encF/R=204/76 exitR=203 rev=F
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2865 cmdF=-40 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=-519 F/B/L/R=-1/-1/-1/-1 encF/R=38/17 exitR=203 rev=F
+
+[TX +19.444 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2867 cmdF=-40 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=-196 F/B/L/R=-1/-1/-1/-1 encF/R=-31/-2 exitR=203 rev=F
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=-40 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=-43 F/B/L/R=-1/-1/-1/-1 encF/R=-32/0 exitR=203 rev=F
+
+[TX +20.363 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2867 cmdF=-40 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=-4 F/B/L/R=-1/-1/-1/-1 encF/R=-42/1 exitR=203 rev=F
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2867 cmdF=-40 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=-3 F/B/L/R=-1/-1/-1/-1 encF/R=-43/0 exitR=203 rev=F
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2867 cmdF=-22 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=13 F/B/L/R=-1/-1/-1/-1 encF/R=-33/0 exitR=203 rev=F
+
+[TX +21.281 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=-11 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=3 F/B/L/R=-1/-1/-1/-1 encF/R=-27/0 exitR=203 rev=F
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=-8 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=4 F/B/L/R=-1/-1/-1/-1 encF/R=-3/0 exitR=203 rev=F
+
+[TX +22.202 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=-5 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=7 F/B/L/R=-1/-1/-1/-1 encF/R=-1/0 exitR=203 rev=F
+
+[TX +23.159 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=-1 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=9 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=9 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=9 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+
+[TX +24.127 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+
+[TX +25.094 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+
+[TX +26.040 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+
+[TX +26.999 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+
+[TX +27.913 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+
+[TX +28.858 status]
+
+[TX +29.785 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+
+[TX +30.713 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+
+[TX +31.627 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+
+[TX +32.541 status]
+
+[TX +33.470 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+
+[TX +34.428 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+
+[TX +35.354 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+
+[TX +36.284 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=10 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=76 F/B/L/R=-1/-1/-1/-1 encF/R=0/0 exitR=203 rev=F
+
+[TX +37.196 status]
+ARC110 RUN WAIT RIGHT RANGE phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=-188 F/B/L/R=-1/-1/-1/-1 encF/R=-1/-2 exitR=203 rev=F
+
+[TX +38.159 status]
+ARC110 STOPPED HEADING phase=2 mm=2866 cmdF=0 cmdR=0 peakF=1121 peakR=588 exitF=82 yaw_cdeg=-907 F/B/L/R=-1/-1/-1/-1 encF/R=0/3 exitR=203 rev=F

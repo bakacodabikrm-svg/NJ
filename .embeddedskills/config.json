@@ -1,0 +1,7 @@
+{
+  "keil": {
+    "project": "工程/F407_直行测试_CAN1/MDK-ARM/F407_Six_Furrows.uvprojx",
+    "target": "F407_Six_Furrows",
+    "log_dir": ".embeddedskills/build"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "state": "saved",
+  "command": "row220 jog pick right 2500 rearover 10",
+  "serial": "AY4J53100HG",
+  "width": 640,
+  "height": 480,
+  "video_fps": 10,
+  "depth_unit": "mm",
+  "depth_invalid_value": 0,
+  "x5_start_epoch_s": 1796130195.1479807,
+  "x5_start_monotonic_s": 1824.719533219,
+  "final_route": {
+    "kind": "patrol",
+    "state": "DONE",
+    "run_id": 2230840335,
+    "phase": 5,
+    "direction": -1,
+    "s_mm": 2499,
+    "goal_mm": 2500,
+    "target_id": 0,
+    "reason": "ROW220 END",
+    "raw_mm": 2499,
+    "scale_milli": 1000
+  },
+  "reason": "done",
+  "frames": 202,
+  "post_trigger_frames": 193,
+  "x5_end_monotonic_s": 1845.957724697,
+  "max_frame_gap_s": 0.725
+}

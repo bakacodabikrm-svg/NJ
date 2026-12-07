@@ -1,0 +1,22 @@
+{
+  "model": "yolo26n_scene_bayese_288x160_nv12.bin",
+  "backend": "bpu",
+  "sequence": 49124,
+  "captured_monotonic_s": 2055.353078,
+  "detection_fps": 29.73,
+  "detections": [
+    {
+      "class_id": 2,
+      "name": "green_tree",
+      "score": 0.7719,
+      "box": [
+        26,
+        0,
+        289,
+        360
+      ]
+    }
+  ],
+  "latency_ms": 9.93,
+  "frame_age_ms": 50.81
+}

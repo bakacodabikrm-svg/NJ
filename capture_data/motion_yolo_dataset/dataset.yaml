@@ -1,0 +1,7 @@
+path: D:/NJ/capture_data/motion_yolo_dataset
+train: images/train
+val: images/train
+names:
+  0: mango
+  1: tree_trunk_branch
+  2: canopy_foliage

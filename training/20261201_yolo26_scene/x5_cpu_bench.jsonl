@@ -1,0 +1,4 @@
+{"model": "yolo26n_scene_raw_288x160.onnx", "threads": 3, "frames": 50, "detection_fps": 7.89, "detect_ms_p50": 120.73, "detect_ms_p95": 144.1, "frame_age_ms_p95": 203.82, "boxes_by_class": {"green_mango": 50, "yellow_mango": 100, "green_tree": 50}}
+{"model": "yolo26n_scene_qdq_288x160.onnx", "threads": 3, "frames": 71, "detection_fps": 10.77, "detect_ms_p50": 87.76, "detect_ms_p95": 93.69, "frame_age_ms_p95": 162.57, "boxes_by_class": {"green_mango": 71, "yellow_mango": 142, "green_tree": 71}}
+{"model": "yolo26n_scene_qdq_320x192.onnx", "threads": 3, "frames": 59, "detection_fps": 9.03, "detect_ms_p50": 105.85, "detect_ms_p95": 112.84, "frame_age_ms_p95": 182.45, "boxes_by_class": {"yellow_mango": 118, "green_tree": 59, "green_mango": 5}}
+

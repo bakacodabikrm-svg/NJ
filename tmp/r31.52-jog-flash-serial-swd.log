@@ -1,0 +1,10 @@
+0002269 I Loading D:\NJ\����\F407_ֱ�в���_CAN1\Build\Course_R31_33_RIDGES\F407_Six_Furrows.hex [load_cmd]
+0002422 I Erasing... [loader]
+[---|---|---|---|---|---|---|---|---|----]
+[========================================]
+0015195 I Programming... [loader]
+[---|---|---|---|---|---|---|---|---|----]
+0016443 E Error during board uninit: [session]
+0016952 E Probe error during disconnect: [session]
+0016952 C DAP_TRANSFER_BLOCK response error: response is for command ff [__main__]
+[

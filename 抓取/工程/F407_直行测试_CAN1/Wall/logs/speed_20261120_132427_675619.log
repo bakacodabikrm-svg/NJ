@@ -1,0 +1,12 @@
+WALL STOPPED K1 fw=WALL11 leg=FORWARD field_max=700 cruise_mm_s=600 front/right=556/471 back_mm=0 cmd_fwd_mm_s=0 cmd_left_mm_s=0 rpm_ID1234=0/0/0/0 yaw_err_cdeg=-88 yaw_src=G
+IMU pin_ms=14 byte_ms=13 yaw_ms=13 edges=42712 bytes=21010 yaw_frames=955 poll_rx=0 rx_en=F
+LASER SDA=1 SCL=1 front=536 left=2946 right=458 rear=1931 mm weak_mask=0x00
+TRACE ms=14365 APPROACH leg=FORWARD front/right=547/640 back_mm=0 fwd/side=65/0 rpm_ID1234=17/17/17/17 yaw_err_cdeg=-1 ch0=H ch7=H yaw_src=G byte_ms=78 yaw_ms=78 rate_ms=90 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=22 poll_rx=0 rx_en=F
+in_ms=19 poll_rx=0 rx_en=F
+in_ms=68 poll_rx=0 rx_en=F
+TRACE ms=17115 APPROACH leg=FORWARD front/right=521/98 back_mm=0 fwd/side=65/0 rpm_ID1234=16/17/17/16 yaw_err_cdeg=-6 ch0=H ch7=H yaw_src=G byte_ms=17 yaw_ms=17 rate_ms=28 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pn_ms=66 poll_rx=0 rx_en=F
+TRACE ms=17615 APPROACH leg=FORWARD front/right=521/100 back_mm=0 fwd/side=65/0 rpm_ID1234=15/15/15/16 yaw_err_cdeg=2 ch0=H ch7=H yaw_src=G byte_ms=15 yaw_ms=15 rate_ms=26 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=13 poll_rx=0 rx_en=F
+TRACE ms=18615 APPROACH leg=FORWARD front/right=544/-1 back_mm=0 fwd/side=65/0 rpm_ID1234=0/6/34/27 yaw_err_cdeg=944 ch0=H ch7=I yaw_src=G byte_ms=11 yaw_ms=11 rate_ms=22 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 piTRACE ms=19115 APPROACH leg=FORWARD front/right=-1/-1 back_mm=0 fwd/side=65/0 rpm_ID1234=10/13/20/18 yaw_err_cdeg=-24 ch0=W ch7=W yaw_src=G byte_ms=9 yaw_ms=9 rate_ms=20 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=7 poll_rx=0 rx_en=F
+TRACE ms=20115 APPROACH leg=FORWARD front/right=-1/68 back_mm=0 fwd/side=65/0 rpm_ID1234=2/4/31/29 yaw_err_cdeg=287 ch0=W ch7=H yaw_src=G byte_ms=5 yaw_ms=5 rate_ms=16 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_mTRACE ms=20615 APPROACH leg=FORWARD front/right=765/-1 back_mm=0 fwd/side=65/0 rpm_ID1234=2/3/32/30 yaw_err_cdeg=476 ch0=H ch7=W yaw_src=G byte_ms=2 yaw_ms=2 rate_ms=14 gap_ms=101 parse/tick/i2c/can_ms=0/1/0/0 ore/line/drop/sum=0/0/0/0 pin_ms=3 poll_rx=0 rx_en=F
+poll_rx=0 rx_en=F
+WALL STOPPED K1 fw=WALL11 leg=FORWARD field_max=700 cruise_mm_s=600 front/right=533/511 back_mm=0 cmd_fwd_mm_s=0 cmd_left_mm_s=0 rpm_ID1234=0/0/0/0 yaw_err_cdeg=-88 yaw_src=G
