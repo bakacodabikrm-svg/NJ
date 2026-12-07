@@ -1,0 +1,206 @@
+{
+  "yolo26n_scene_288x160/val/0.2": {
+    "green_tree": {
+      "tp": 12,
+      "fp": 20,
+      "gt": 12
+    },
+    "yellow_mango": {
+      "tp": 4,
+      "fp": 0,
+      "gt": 24
+    },
+    "green_mango": {
+      "tp": 1,
+      "fp": 0,
+      "gt": 3
+    }
+  },
+  "yolo26n_scene_288x160/val/0.3": {
+    "green_tree": {
+      "tp": 12,
+      "fp": 15,
+      "gt": 12
+    },
+    "yellow_mango": {
+      "tp": 1,
+      "fp": 0,
+      "gt": 24
+    },
+    "green_mango": {
+      "tp": 1,
+      "fp": 0,
+      "gt": 3
+    }
+  },
+  "yolo26n_scene_288x160/test/0.2": {
+    "green_tree": {
+      "tp": 8,
+      "fp": 14,
+      "gt": 10
+    },
+    "yellow_mango": {
+      "tp": 0,
+      "fp": 0,
+      "gt": 15
+    },
+    "green_mango": {
+      "tp": 4,
+      "fp": 1,
+      "gt": 5
+    }
+  },
+  "yolo26n_scene_288x160/test/0.3": {
+    "green_tree": {
+      "tp": 8,
+      "fp": 11,
+      "gt": 10
+    },
+    "yellow_mango": {
+      "tp": 0,
+      "fp": 0,
+      "gt": 15
+    },
+    "green_mango": {
+      "tp": 2,
+      "fp": 0,
+      "gt": 5
+    }
+  },
+  "yolo26n_scene_320x192/val/0.2": {
+    "green_tree": {
+      "tp": 12,
+      "fp": 16,
+      "gt": 12
+    },
+    "yellow_mango": {
+      "tp": 1,
+      "fp": 0,
+      "gt": 24
+    },
+    "green_mango": {
+      "tp": 1,
+      "fp": 0,
+      "gt": 3
+    }
+  },
+  "yolo26n_scene_320x192/val/0.3": {
+    "green_tree": {
+      "tp": 12,
+      "fp": 7,
+      "gt": 12
+    },
+    "yellow_mango": {
+      "tp": 0,
+      "fp": 0,
+      "gt": 24
+    },
+    "green_mango": {
+      "tp": 0,
+      "fp": 0,
+      "gt": 3
+    }
+  },
+  "yolo26n_scene_320x192/test/0.2": {
+    "green_tree": {
+      "tp": 8,
+      "fp": 9,
+      "gt": 10
+    },
+    "yellow_mango": {
+      "tp": 4,
+      "fp": 0,
+      "gt": 15
+    },
+    "green_mango": {
+      "tp": 1,
+      "fp": 0,
+      "gt": 5
+    }
+  },
+  "yolo26n_scene_320x192/test/0.3": {
+    "green_tree": {
+      "tp": 8,
+      "fp": 3,
+      "gt": 10
+    },
+    "yellow_mango": {
+      "tp": 2,
+      "fp": 0,
+      "gt": 15
+    },
+    "green_mango": {
+      "tp": 1,
+      "fp": 0,
+      "gt": 5
+    }
+  },
+  "yolo26n_scene_384x224/val/0.2": {
+    "green_tree": {
+      "tp": 12,
+      "fp": 15,
+      "gt": 12
+    },
+    "yellow_mango": {
+      "tp": 0,
+      "fp": 0,
+      "gt": 24
+    },
+    "green_mango": {
+      "tp": 0,
+      "fp": 0,
+      "gt": 3
+    }
+  },
+  "yolo26n_scene_384x224/val/0.3": {
+    "green_tree": {
+      "tp": 11,
+      "fp": 9,
+      "gt": 12
+    },
+    "yellow_mango": {
+      "tp": 0,
+      "fp": 0,
+      "gt": 24
+    },
+    "green_mango": {
+      "tp": 0,
+      "fp": 0,
+      "gt": 3
+    }
+  },
+  "yolo26n_scene_384x224/test/0.2": {
+    "green_tree": {
+      "tp": 8,
+      "fp": 12,
+      "gt": 10
+    },
+    "yellow_mango": {
+      "tp": 1,
+      "fp": 0,
+      "gt": 15
+    },
+    "green_mango": {
+      "tp": 0,
+      "fp": 0,
+      "gt": 5
+    }
+  },
+  "yolo26n_scene_384x224/test/0.3": {
+    "green_tree": {
+      "tp": 7,
+      "fp": 7,
+      "gt": 10
+    },
+    "yellow_mango": {
+      "tp": 0,
+      "fp": 0,
+      "gt": 15
+    },
+    "green_mango": {
+      "tp": 0,
+      "fp": 0,
+      "gt": 5
+    }
+  }
+}

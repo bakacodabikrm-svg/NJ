@@ -1,0 +1,6 @@
+{
+  "success": true,
+  "exit_code": 0,
+  "stdout": "active\nactive\n{\"model\": \"yolo26n_scene_bayese_288x160_nv12.bin\", \"backend\": \"bpu\", \"sequence\": 96606, \"captured_monotonic_s\": 3270.9951090000004, \"detection_fps\": 29.76, \"detections\": [{\"class_id\": 0, \"name\": \"green_mango\", \"score\": 0.1654, \"box\": [450, 5, 511, 87]}, {\"class_id\": 1, \"name\": \"yellow_mango\", \"score\": 0.4962, \"box\": [238, 155, 284, 222]}, {\"class_id\": 1, \"name\": \"yellow_mango\", \"score\": 0.4631, \"box\": [118, 61, 189, 153]}, {\"class_id\": 2, \"name\": \"green_tree\", \"score\": 0.9152, \"box\": [77, 0, 522, 360]}], \"latency_ms\": 12.25, \"frame_age_ms\": 57.86}",
+  "stderr": "Running as unit: mango-scene-yolo26.service\n"
+}

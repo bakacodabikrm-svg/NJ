@@ -1,0 +1,8 @@
+names:
+  0: green_mango
+  1: yellow_mango
+  2: green_tree
+path: D:/NJ/training/20261201_yolo26_scene/dataset
+test: images/test
+train: images/train
+val: images/val

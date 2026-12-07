@@ -1,0 +1,6 @@
+names:
+  0: green_mango
+path: D:/NJ/training/20261202_green_mango_bpu/dataset
+test: images/test
+train: images/train
+val: images/val

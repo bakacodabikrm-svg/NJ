@@ -1,0 +1,19 @@
+{
+  "serial": "AY4J53100HG",
+  "description": "2026-12-01 3D plane SVD fit (tabletop err 0.78mm, floor err 1.76mm) + measured lateral slip ~0.68 + motor(+200mm) jaw reference",
+  "pitch_deg": 40.2,
+  "camera_height_mm": 586.1,
+  "levels_mm": [462.0, 369.0],
+  "speed_range": [0.55, 0.95],
+  "view_rate_range": [0.55, 1.35],
+  "motor_default_x_mm": -79.4,
+  "motor_to_jaw_offset_mm": 184.4,
+  "outward_offsets_mm": {
+    "1": 42.0,
+    "2": 42.0
+  },
+  "provisional_outward_offsets_mm": {
+    "1": 39.3,
+    "2": 14.9
+  }
+}

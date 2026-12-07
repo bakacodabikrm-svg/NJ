@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN" data-stop-url="__STOP_URL__" data-motion-url="__MOTION_URL__" data-field-session="__FIELD_SESSION__"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无线采摘工作台 · 芒果疏果机器人</title><link href="/style.css" rel="stylesheet"></head>
+<body><header><div class="brand"><i class="fruit"></i><div><strong>无线采摘工作台</strong><small>芒果疏果机器人</small></div></div>
+<nav aria-label="工作区"><button class="nav active" data-page="live">实时作业</button><button class="nav" data-page="static">静态抓取</button><button class="nav" data-page="runs">趟次复盘</button><button class="nav" data-page="learn">学习与训练</button></nav>
+<button class="stop" id="quickStop" type="button">■　立即停车</button><span class="clock" id="clock">--:--:--</span></header>
+<main><div id="errorBanner" class="errorBanner" hidden><div class="errorBannerText"><strong id="errorBannerTitle">运行异常</strong><span id="errorBannerMsg"></span></div><div class="tools"><button id="errorBannerJump" type="button">查看详情</button><button id="errorBannerClear" type="button">清空记录</button></div></div><section id="live" class="page active"><div class="heading"><div><h1>实时作业</h1><p id="routeText">正在连接无线底盘与视觉服务</p></div><span class="tag" id="routeTag">连接中</span></div>
+<div class="grid"><article class="card stream"><div class="bar"><h2>右相机画面</h2><div><span id="camState" class="muted">等待画面</span>　<span id="luma" class="muted"></span>　<button id="viewDepth">深度图</button></div></div>
+<div class="viewport"><canvas width="640" height="360" id="camera"></canvas><span id="frameNotice">等待 X5 RGB-D 帧</span></div>
+<div class="streamInfo"><div><label>果面光轴深度</label><strong id="depth">—</strong></div><div><label>果位</label><strong id="mark">—</strong></div><div><label>预计伸出</label><strong id="stroke">—</strong></div></div>
+<div id="decision" class="decision">等待推理</div><div id="targetList"></div></article>
+<aside class="card control"><div class="bar"><h2>车辆控制</h2><span id="fw" class="mono muted">F407</span></div>
+<div class="controlBody"><div class="between"><label id="motionName">右移巡采</label><b class="mono" id="motionGoal">2.20 m</b></div><div class="progress"><i id="progress"></i></div><div id="mileage" class="muted mono">— / 2200 mm</div>
+<div class="actions"><button id="start" class="primary">▶　启动巡采</button><button id="stop" class="stop" type="button">■　立即停车</button></div>
+<div id="captureState" class="muted" role="status">X5 随车录像 · 等待连接</div><small id="captureFolder" class="muted"></small>
+<div class="jog"><h3>手动横移</h3><div class="between"><label for="mm">单次距离</label><div class="unit"><input id="mm" type="number" value="100" min="1" step="1"><span>mm</span></div></div>
+<div class="between"><label for="jogGuide">横移引导</label><select id="jogGuide"><option value="auto">自动</option><option value="ridge" selected>激光辅助沿垄</option></select></div>
+<div class="between"><label for="jogSpeed">手动横移限速</label><div class="unit"><input id="jogSpeed" type="number" min="80" max="650" step="1" placeholder="固件默认" disabled><span>mm/s</span></div></div>
+<div class="autoPickBox"><label class="checkRow"><input id="autoPick" type="checkbox"> <span>开启自动动态抓取</span></label>
+<label class="checkRow"><input id="rollingPickToggle" type="checkbox"> <span>移动中连续采摘 (Rolling Pick)</span></label>
+<div class="between"><label for="autoPickMode">动态动作</label><select id="autoPickMode"><option value="pick">X5 自主停靠并抓取（ID1/3/5）</option><option value="align">仅停车对位试车</option></select></div>
+<div class="between" id="alignOffset" hidden><label for="jawOffset">爪心相对电机右偏</label><div class="unit"><input id="jawOffset" type="number" value="184.4" min="100" max="300" step="0.1"><span>mm</span></div></div>
+<div class="tools"><label for="leanMm">底盘激光靠垄偏置</label><div class="unit"><input id="leanMm" type="number" min="0" max="80" step="1" value="0"><span>mm</span></div><button id="leanApply" type="button">应用靠垄</button><button id="leanReset" type="button">回中</button></div>
+<div id="autoPickStatus" class="muted" role="status"></div></div>
+<div class="actions"><button id="left">←　左移</button><button id="right">右移　→</button></div>
+<small id="jogBounds"></small></div>
+<div class="jog"><h3>垄间横移</h3><div class="between"><label for="rearOver">车尾比后激光窗口突出</label><div class="unit"><input id="rearOver" type="number" value="10" min="0" max="200" step="1" required aria-describedby="rearOverHelp"><span>mm</span></div></div>
+<small id="rearOverHelp">按此前实车估算预填，可修改。</small>
+<div class="actions"><button id="right2200">沿垄右移 2.2 米</button></div><div id="jogTime" class="muted mono" role="status"></div>
+<small id="loopHelp">从左端起步，先右后左，每程 3 米。超过 10 秒成绩无效，偏航目标 ±2°。第五轮复测当前最佳达标参数。</small>
+<div class="actions"><button id="trainLoop" aria-describedby="loopHelp">一键调试 · 往返五轮</button></div><div id="loopStatus" role="status" class="muted"></div>
+<div id="trialScores" aria-label="逐趟实车评分"></div></div>
+<div class="jog"><h3>直行标定</h3><div class="actions"><button id="forward">↑　沿车头前进 1 米</button></div></div><div id="actionState" role="status"></div></div></aside></div>
+<div class="subhead"><h2>模块状态</h2><span id="connection"></span></div><div class="modules" id="modules"></div>
+<div class="card raw"><div class="bar"><h3>四轮电参与扭矩调节</h3><button id="readPower" disabled>读取一次</button></div>
+<div class="tools"><label for="torqueCurrent">闭环堵转电流上限</label><div class="unit"><input id="torqueCurrent" type="number" min="1000" max="5000" step="1" value="5000" required><span>mA</span></div><button id="torqueApply" type="button" disabled>应用至四轮</button></div>
+<div class="tools"><label for="fwTarget">X 固件同步与写参</label><select id="fwTarget"><option value="all">全部四轮 (ID1~4)</option><option value="1">仅 ID1（左前）</option><option value="2">仅 ID2（左后）</option><option value="3">仅 ID3（右前）</option><option value="4">仅 ID4（右后）</option></select><button id="fwSwitchX" type="button" disabled>切 X 固件并写 5A 参数</button></div>
+<p class="muted" id="fwSyncStatus">等待底层 X 固件同步状态</p>
+<p class="muted" id="torqueStatus" role="status">待机时可调节驱动器的堵转电流上限。</p>
+<p class="muted" id="powerStatus">等候底盘状态</p><div id="wheelPower"></div>
+<div class="liveLoadBox"><div class="between"><strong>实时移动负载（JOGLOAD · ID1～ID4）</strong><span id="liveLoadStatus" class="muted">等待运行中电流/电压采样</span></div><div id="liveLoadBars" class="liveLoadGrid"></div></div></div>
+<details class="card raw"><summary>轮速、激光与驱动故障</summary><pre id="diagnostics"></pre></details>
+<div class="card raw" id="liveErrorsCard"><div class="bar"><h3>运行故障与异常同步</h3><div class="tools"><span id="errorCountTag" class="tag">无活跃故障</span><button id="clearErrors" type="button">清空记录</button></div></div><div class="pad"><div id="errorList" class="errorList"></div></div></div></section>
+<section id="static" class="page"><div class="heading"><div><h1>静态抓取与上层电机读测</h1><p id="staticRouteText">底盘静止待机 · X5 以太网直控 ID1/3/5 · 支持 CAN2 全轴读测</p></div><span class="tag" id="staticTag">待机</span></div>
+<div class="grid"><article class="card stream"><div class="bar"><h2>右相机静态瞄准</h2><div><span id="staticCamState" class="muted">等待画面</span>　<button id="staticViewDepth" type="button">深度图</button></div></div>
+<div class="viewport"><canvas width="640" height="360" id="staticCamera"></canvas><span id="staticFrameNotice">等待 X5 RGB-D 帧</span></div>
+<div class="streamInfo"><div><label>果面光轴深度</label><strong id="staticDepth">—</strong></div><div><label>果位</label><strong id="staticMarkRead">—</strong></div><div><label>预计伸出</label><strong id="staticStrokeRead">—</strong></div><div><label>距爪心</label><strong id="staticDxRead">—</strong></div></div>
+<div id="staticDecision" class="decision">等待推理</div><div id="staticTargetList"></div>
+<div class="pad"><div class="tools"><button id="staticFillTarget" type="button">填入当前识别目标</button><label for="staticDepthInput">按果面深度换算</label><div class="unit"><input id="staticDepthInput" type="number" min="100" max="800" step="0.1" placeholder="mm"><span>mm</span></div><button id="staticCalcDepth" type="button">换算外伸量</button></div><p id="staticCalcMsg" class="muted">根据相机倾角换算 ID3 外伸长度与含爪总长。</p></div></article>
+<aside class="card control"><div class="bar"><h2>静态抓取控制</h2><span id="staticArmPhase" class="mono muted">IDLE</span></div>
+<div class="controlBody"><div class="jog" style="margin-top:0;padding-top:0;border-top:0"><h3>视觉一键摘取</h3>
+<div class="actions"><button id="staticPickHigh" class="primary" type="button">高芒果一键摘取（果1）</button><button id="staticPickLow" class="primary" type="button">低芒果一键摘取（果2）</button></div>
+<small class="muted">自动取用当前视觉画面测得的有效外伸量；仅在底盘静止且 X5 在线时触发。</small></div>
+<div class="jog"><h3>手动发送摘取目标</h3>
+<div class="between"><label for="staticMark">目标果位</label><select id="staticMark"><option value="1">果1（上果 · CW 1000°）</option><option value="2">果2（下果 · CW 11000°）</option></select></div>
+<div class="between" style="margin-top:8px"><label for="staticStroke">ID3 外伸长度</label><div class="unit"><input id="staticStroke" type="number" min="0" max="200" step="0.1" value="150"><span>mm</span></div></div>
+<p id="staticReachRead" class="muted">含爪总长：390.0 mm（固定爪长 240 mm + 外伸 150.0 mm）</p>
+<div class="actions"><button id="staticSendTarget" class="primary" type="button">发送摘取目标</button><button id="staticStop" class="stop" type="button">■ 紧急停车</button></div></div>
+<div class="jog"><h3>静态抓取状态</h3><p id="staticStatus" role="status">待机</p><pre id="staticEvents" class="staticLog">暂无静态抓取事件</pre></div></div></aside></div>
+<article class="card raw"><div class="bar"><h2>上层电机读测 · CAN2 ID1～ID6</h2><div class="tools"><span id="upperCapTag" class="tag">检测固件能力</span><button id="upperReadAll" class="primary" type="button">一键巡检全轴 (ID1～ID6)</button></div></div>
+<div class="pad"><p id="upperScanStatus" class="muted">读取上层各轴位置、目标、转速、相电流、母线电压、标志位与固件版本。</p>
+<div class="scroll"><table class="upperTable"><thead><tr><th>轴位</th><th>状态</th><th>当前位置 (°)</th><th>目标位置 (°)</th><th>转速 (rpm)</th><th>相电流 (mA)</th><th>母线电压 (V)</th><th>状态标志</th><th>回零 / 固件</th><th>操作</th></tr></thead><tbody id="upperTableBody"></tbody></table></div></div></article>
+<article class="card raw"><div class="bar"><h3>运行故障与异常同步</h3><button id="staticClearErrors" type="button">清空记录</button></div><div class="pad"><div id="staticErrorList" class="errorList"></div></div></article></section>
+<section id="runs" class="page"><div class="heading"><div><h1>趟次复盘</h1><p>按趟查看识别、采摘结果和用时</p></div></div>
+<div id="runMetrics" class="metrics"></div><div class="card"><div class="bar"><h2>巡采记录</h2><span class="muted">最新在前</span></div><div class="scroll"><table><thead><tr><th>时间 / 趟号</th><th>终态</th><th>里程</th><th>有框 / 总帧</th><th>摘下 / 抓空</th><th>时长</th></tr></thead><tbody id="history"></tbody></table></div></div>
+<div class="card"><div class="bar"><h2>本趟目标</h2><span id="detailId" class="mono"></span></div><div class="pad" id="runDetail"></div></div>
+<div class="card"><div class="bar"><h2>地面位移标定</h2></div><div class="pad"><div class="tools"><label for="measureTrip">选择趟次与方向</label><select id="measureTrip"></select><label for="groundMm">沿该方向尺量</label><input type="number" id="groundMm" min="1" max="5000" placeholder="mm"><button id="measure">保存尺量</button><button id="applyScale" type="button">写入 F407 横移标定</button></div><p id="groundResult">等待地面测量</p><p id="scaleStatus" class="muted"></p></div></div></section>
+<section id="learn" class="page"><div class="heading"><div><h1>电控学习与视觉训练</h1></div></div>
+<article class="card"><div class="bar"><h2>底盘与机械臂电控学习</h2><button id="trainControl" class="primary">训练电控策略</button></div><div class="pad"><p id="motorStatus" role="status"></p><div id="motorEvidence"></div><details><summary>各动作的实测参数和独立趟次评估</summary><pre id="motorDetails"></pre></details></div></article>
+<div class="grid"><article class="card"><div class="bar"><h2>绿果样本标注</h2><button id="freeze">截取当前帧</button></div><div class="viewport"><canvas id="labelCanvas" width="640" height="360"></canvas><span id="labelHint">截帧后拖框标注每一颗绿果</span></div>
+<div class="pad"><div class="tools"><button id="undo" disabled>撤回一框</button><button id="saveLabel" disabled>保存绿果框</button><button id="negative" disabled>标为无绿果</button></div><p class="muted" id="labelStatus"></p><div class="tools"><select id="samples" aria-label="巡采自动采样"></select><button id="openSample">打开样本</button></div></div></article>
+<article class="card"><div class="bar"><h2>YOLO 候选训练</h2><span class="tag" id="jobState">读取中</span></div><div class="pad">
+<div class="between"><label for="epochs">训练轮次</label><input id="epochs" type="number" value="12" min="1" max="80"></div>
+<div class="actions"><button class="primary" id="train">开始训练</button><button id="cancelTrain" disabled>停止训练</button></div>
+<p id="jobText"></p><canvas id="curve" width="440" height="100"></canvas><small>验证集 mAP50（绿）／召回率（蓝）</small>
+<details><summary>训练日志与候选模型目录</summary><pre id="jobLog"></pre></details></div></article></div>
+<div class="grid lower"><article class="card"><div class="bar"><h2>夹取位置学习</h2></div><div class="pad"><p class="muted">按果位和果心在相机坐标中的水平位置统计，反馈以摘下果实为准。</p><div id="grasp"></div></div></article>
+<article class="card"><div class="bar"><h2>移动与采摘效率</h2></div><div class="pad"><p class="muted">比较记录了全程用时的固件策略，耗时包含行驶、等待、抓空和故障趟。</p><div id="policies"></div><details><summary>同一停车点的抓取顺序试算</summary><p id="cycleFit"></p><label>使用“趟次复盘”选中的目标记录</label><div class="tools"><label>起算位置 mm <input id="evalPos" type="number" value="0"></label><label>行驶 mm/s <input id="evalSpeed" type="number" value="100"></label><label>停车附加 s <input id="evalStop" type="number" value="1" step=".1"></label><button id="score">离线比较</button></div><p id="scoreResult"></p></details></div></article></div></section>
+</main><output id="toast" role="status"></output><script src="/app.js" defer></script></body></html>
